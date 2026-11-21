@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Velthir Ink</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="parlor.css">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+
+<!-- Camera drag area (the free space left of the window while it is open) -->
+<div id="stage" class="hidden"></div>
+
+<!-- ===================== MAIN WINDOW: kiosk (customer) and artist tablet ===================== -->
+<section id="win" class="win hidden">
+  <div class="tb-bar" aria-hidden="true"><span class="tb-time">--:--</span><span class="tb-mid">Velthir Ink</span><span class="tb-ic"><svg viewBox="0 0 16 12" width="15" height="11"><path d="M8 11.2 5.6 8.6a3.4 3.4 0 0 1 4.8 0z" fill="currentColor"/><path d="M3.4 6.4a6.5 6.5 0 0 1 9.2 0M1.2 4.2a9.6 9.6 0 0 1 13.6 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><i class="tb-bat"><i></i></i></span></div>
+  <header class="wh">
+    <div class="wh-title">
+      <h1 id="w-title">Dövme kataloğu</h1>
+      <p id="w-sub"></p>
+    </div>
+    <div class="wh-state" id="w-state"></div>
+    <div class="wh-actions">
+      <button class="btn quiet" id="w-min" title="Küçült (ESC)">Küçült</button>
+      <button class="btn quiet danger" id="w-end">Kapat</button>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <button data-tab="catalog" class="active">Katalog</button>
+    <button data-tab="studio" id="tab-studio-btn">Özel tasarım</button>
+    <button data-tab="addon" id="tab-addon-btn">Add-on tasarımlarım</button>
+    <button data-tab="owned" id="tab-owned-btn">Mevcut dövmeler</button>
+    <span class="tabs-fill"></span>
+    <button class="tabs-sum" id="tabs-sum" data-tab="catalog"></button>
+  </nav>
+
+  <div class="wbody">
+    <!-- CATALOG -->
+    <div class="tab-body" id="tab-catalog">
+      <div class="cat-main">
+        <div class="zone-bar" id="cat-zones"></div>
+        <div class="cat-tools">
+          <input type="text" id="cat-search" placeholder="Dövme ara" autocomplete="off">
+          <select id="cat-coll"></select>
+          <label class="chk"><input type="checkbox" id="cat-fade"><span>Saç / fade</span></label>
+          <label class="chk"><input type="checkbox" id="cat-incart"><span>Seçtiklerim</span></label>
+        </div>
+        <div class="cat-head" id="cat-head"></div>
+        <div class="cat-grid" id="cat-grid"></div>
+      </div>
+    </div>
+
+    <!-- CUSTOM DESIGN -->
+    <div class="tab-body hidden" id="tab-studio">
+      <div class="ed-left">
+        <div class="ed-zones" id="ed-zones"></div>
+        <div class="ed-tools" id="ed-tools">
+          <button data-tool="move" class="active" title="Taşı (V)">Taşı</button>
+          <button data-tool="brush" title="Fırça (B)">Fırça</button>
+          <button data-tool="eraser" title="Silgi (E)">Silgi</button>
+          <button data-act="text" title="Metin ekle">Metin ekle</button>
+          <button data-act="shape" title="Şekil ekle">Şekil ekle</button>
+          <button data-act="image" title="Görsel içe aktar">Görsel ekle</button>
+          <button data-act="current" title="Müşterinin mevcut dövmesini katman olarak yükle">Mevcut olanı al</button>
+          <button data-act="grid" title="Hizalama ızgarası">Izgara</button>
+        </div>
+        <input type="file" id="ed-file" accept="image/png,image/jpeg,image/webp,image/gif" class="hidden">
+      </div>
+      <div class="ed-center">
+        <div class="ed-canvas-wrap" id="ed-wrap">
+          <canvas id="ed-canvas" width="512" height="512"></canvas>
+        </div>
+        <div class="ed-bar">
+          <button class="btn quiet sm" id="ed-undo" title="Geri al (Ctrl+Z)">Geri al</button>
+          <button class="btn quiet sm" id="ed-redo" title="Yinele (Ctrl+Y)">Yinele</button>
+          <span class="sep"></span>
+          <label class="chk sm"><input type="checkbox" id="ed-skin" checked><span>Ten zemin</span></label>
+          <label class="chk sm"><input type="checkbox" id="ed-guides" checked><span>Kılavuz</span></label>
+          <span class="sep"></span>
+          <label class="chk sm"><input type="checkbox" id="ed-live" checked><span>Canlı önizleme</span></label>
+          <span class="ed-size" id="ed-size">0 KB</span>
+        </div>
+      </div>
+      <div class="ed-right">
+        <div class="panel">
+          <div class="panel-h">Katmanlar <span class="muted" id="ed-zone-name"></span></div>
+          <div class="layers" id="ed-layers"></div>
+          <div class="row gap">
+            <button class="btn quiet sm" id="ly-up" title="Yukarı al">Yukarı</button>
+            <button class="btn quiet sm" id="ly-down" title="Aşağı al">Aşağı</button>
+            <button class="btn quiet sm" id="ly-dup">Kopyala</button>
+            <button class="btn quiet sm" id="ly-flip">Aynala</button>
+            <button class="btn quiet sm danger" id="ly-del">Sil</button>
+          </div>
+        </div>
+        <div class="panel" id="ed-props"></div>
+        <div class="panel">
+          <div class="panel-h">Portfolyo</div>
+          <div class="row gap">
+            <input type="text" id="ds-name" placeholder="Tasarım adı" maxlength="48">
+            <button class="btn sm" id="ds-save">Kaydet</button>
+          </div>
+          <div class="designs" id="ds-list"></div>
+        </div>
+        <button class="btn quiet danger sm" id="ed-clear">Bu bölgeyi temizle</button>
+      </div>
+    </div>
+
+    <!-- MY ADD-ON DESIGNS -->
+    <div class="tab-body hidden col" id="tab-addon">
+      <p class="owned-note">Resim bağlantısından kendi add-on dövme tasarımlarını hazırla. Kayıtlı tasarımı müşterinin bölgesine ayrı bir dövme olarak uygularsın; müşterinin mevcut dövmeleri silinmez.</p>
+      <div class="ad-new">
+        <span class="ad-new-t">Yeni add-on tasarım · bölge seç</span>
+        <div class="ad-zones" id="ad-zones"></div>
+      </div>
+      <div class="ad-list" id="ad-list"></div>
+    </div>
+
+    <!-- EXISTING TATTOOS -->
+    <div class="tab-body hidden col" id="tab-owned">
+      <p class="owned-note" id="owned-note">Lazer silme için dövmeleri işaretle; seçimlerine eklenir.</p>
+      <div class="rm-list" id="rm-list"></div>
+    </div>
+
+    <!-- CART -->
+    <aside class="cart" id="cart">
+      <div class="cart-h"><span>Seçimlerin</span><span class="muted" id="cart-count"></span></div>
+      <div class="order-card hidden" id="order-card"></div>
+      <div class="cart-lines" id="cart-lines"></div>
+      <div class="cart-foot">
+        <div class="adjust hidden" id="cart-adjust-wrap">
+          <label for="cart-adjust">İndirim / zam <span id="cart-adjust-val">0%</span></label>
+          <input type="range" id="cart-adjust" min="-50" max="100" step="5" value="0">
+        </div>
+        <div class="total"><span>Toplam</span><b id="cart-total">$0</b></div>
+        <div class="cart-actions">
+          <button class="btn primary hidden" id="btn-order">Sipariş ver</button>
+          <button class="btn primary hidden" id="btn-propose">Teklif gönder</button>
+          <button class="btn primary hidden" id="btn-start">Dövmeye başla</button>
+        </div>
+        <div class="cart-msg" id="cart-msg"></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ===================== KIOSK (customer): body map + side list ===================== -->
+<section id="kiosk" class="hidden">
+  <div class="k-panel" id="k-panel">
+    <div class="tb-bar" aria-hidden="true"><span class="tb-time">--:--</span><span class="tb-mid">Velthir Ink</span><span class="tb-ic"><svg viewBox="0 0 16 12" width="15" height="11"><path d="M8 11.2 5.6 8.6a3.4 3.4 0 0 1 4.8 0z" fill="currentColor"/><path d="M3.4 6.4a6.5 6.5 0 0 1 9.2 0M1.2 4.2a9.6 9.6 0 0 1 13.6 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><i class="tb-bat"><i></i></i></span></div>
+    <div class="k-neon" id="k-neon" aria-hidden="true" data-label=""></div>
+    <header class="k-head">
+      <div class="k-sign" aria-hidden="true"><span>Velthir Ink</span></div>
+      <button class="k-back hidden" id="k-back" title="Bölgeler (←)"><i class="chev"></i></button>
+      <div class="k-title">
+        <h1 id="k-title">Dövme kataloğu</h1>
+        <p id="k-sub"></p>
+      </div>
+      <span class="k-count" id="k-count"></span>
+      <button class="k-x" id="k-close" title="Kapat (ESC)"></button>
+    </header>
+
+    <!-- step 1: pick a zone -->
+    <div class="k-view" id="k-map">
+      <button class="k-own-btn hidden" id="k-own-btn" type="button"><b>＋</b><span>Kendi görselim</span><small>Resim bağlantısıyla özel dövme</small></button>
+      <button class="k-own-btn k-buy-studio hidden" id="k-studio-buy" type="button"><b>⌂</b><span id="k-studio-buy-t">Bu stüdyoyu satın al</span><small id="k-studio-buy-p"></small></button>
+      <button class="k-own-btn hidden" id="k-design-btn" type="button"><b>✦</b><span>Dövmeci tasarımları</span><small>Sanatçıların hazırladığı tasarımlar</small></button>
+      <div class="map-hint" id="map-hint">Dövme yaptırmak istediğin bölgeye dokun. <b>Sağ / sol</b>, karakterinin kendi tarafıdır.</div>
+      <div class="body-wrap" data-label="Bölgeye dokun" data-stamp="şablon">
+       <div class="body-stage" id="body-stage">
+        <svg id="body-svg" viewBox="0 0 220 420" aria-label="Vücut haritası">
+          <defs>
+            <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <rect width="6" height="6" fill="rgba(255,78,78,.12)"/>
+              <line x1="0" y1="0" x2="0" y2="6" stroke="#ff4e4e" stroke-width="1.4" stroke-opacity=".55"/>
+            </pattern>
+          </defs>
+          <g class="zone" data-z="head"><path d="M110 12 C97 12 89 22 89 36 C89 47 93 56 99 61 C103 65 107 67 110 67 C113 67 117 65 121 61 C127 56 131 47 131 36 C131 22 123 12 110 12 Z"/><path d="M101 60 L101 73 C106 76 114 76 119 73 L119 60 C116 65 113 67 110 67 C107 67 104 65 101 60 Z"/></g>
+          <g class="zone" data-z="torso"><path d="M101 73 C92 78 80 79 68 85 C64 94 68 106 76 114 C79 130 82 146 80 160 C79 172 76 186 78 200 C82 210 90 216 100 218 L110 222 L120 218 C130 216 138 210 142 200 C144 186 141 172 140 160 C138 146 141 130 144 114 C152 106 156 94 152 85 C140 79 128 78 119 73 C114 76 106 76 101 73 Z"/></g>
+          <g class="zone" data-z="rightarm"><path d="M68 85 C57 87 50 98 51 113 C50 129 49 145 48 160 C47 178 45 200 43 222 C41 230 37 240 37 250 C37 260 41 268 47 268 C53 268 55 258 55 248 C56 240 57 232 57 226 C59 206 62 184 64 164 C67 148 71 132 76 114 C68 106 64 94 68 85 Z"/></g>
+          <g class="zone" data-z="leftarm"><path d="M 152 85 C 163 87 170 98 169 113 C 170 129 171 145 172 160 C 173 178 175 200 177 222 C 179 230 183 240 183 250 C 183 260 179 268 173 268 C 167 268 165 258 165 248 C 164 240 163 232 163 226 C 161 206 158 184 156 164 C 153 148 149 132 144 114 C 152 106 156 94 152 85 Z"/></g>
+          <g class="zone" data-z="rightleg"><path d="M78 200 C74 230 76 270 82 300 C84 312 80 326 82 344 C84 362 88 376 90 388 C86 394 80 400 82 404 C90 408 100 408 104 404 C104 396 100 390 100 384 C102 366 104 348 104 332 C104 318 102 310 104 300 C106 280 108 250 110 222 L100 218 C90 216 82 210 78 200 Z"/></g>
+          <g class="zone" data-z="leftleg"><path d="M 142 200 C 146 230 144 270 138 300 C 136 312 140 326 138 344 C 136 362 132 376 130 388 C 134 394 140 400 138 404 C 130 408 120 408 116 404 C 116 396 120 390 120 384 C 118 366 116 348 116 332 C 116 318 118 310 116 300 C 114 280 112 250 110 222 L 120 218 C 130 216 138 210 142 200 Z"/></g>
+          <g class="body-detail" aria-hidden="true">
+            <path d="M93 81 C99 84 104 82 108 79"/><path d="M84 116 C93 128 104 127 110 119"/><path d="M88 186 C95 196 102 204 108 211"/><path d="M87 298 C91 305 97 305 100 299"/><path d="M60 112 C63 124 66 132 70 138"/><path d="M52 162 C55 166 60 167 64 165"/><path d="M47 252 C49 256 52 256 54 252"/><path d="M86 238 C90 256 96 270 98 284"/><path d="M86 336 C90 350 92 362 94 372"/><path d="M 127 81 C 121 84 116 82 112 79"/><path d="M 136 116 C 127 128 116 127 110 119"/><path d="M 132 186 C 125 196 118 204 112 211"/><path d="M 133 298 C 129 305 123 305 120 299"/><path d="M 160 112 C 157 124 154 132 150 138"/><path d="M 168 162 C 165 166 160 167 156 165"/><path d="M 173 252 C 171 256 168 256 166 252"/><path d="M 134 238 C 130 256 124 270 122 284"/><path d="M 134 336 C 130 350 128 362 126 372"/><path d="M110 84 L110 119"/><path d="M110 132 L110 196"/><path d="M100 142 C104 144 116 144 120 142"/><path d="M101 154 C105 156 115 156 119 154"/><path d="M102 166 C105 167 115 167 118 166"/>
+            <circle cx="110" cy="176" r="1.6"/>
+          </g>
+        </svg>
+        <div class="zone-list" id="k-zones"></div>
+       </div>
+      </div>
+      <div class="k-map-actions">
+        <button class="btn quiet" id="k-owned-btn">Üstümdekiler</button>
+        <button class="btn quiet" id="k-fade-btn">Saç / fade</button>
+      </div>
+    </div>
+
+    <!-- step 2: list -->
+    <div class="k-view hidden" id="k-list-view">
+      <div class="k-tools">
+        <input type="text" id="k-search" placeholder="Desen ara" autocomplete="off">
+        <select id="k-coll"></select>
+      </div>
+      <div class="k-list" id="k-list" tabindex="-1"></div>
+    </div>
+
+    <!-- worn tattoos (laser removal) -->
+    <div class="k-view hidden" id="k-owned-view">
+      <p class="k-note" id="k-owned-note"></p>
+      <div class="k-list" id="k-owned"></div>
+    </div>
+
+    <!-- artist designs -->
+    <div class="k-view hidden" id="k-design-view">
+      <p class="k-note" id="k-design-note">Dövmecilerin hazırladığı tasarımlar. Birini seç, fişe eklenir; siparişi alan sanatçı uygular.</p>
+      <div class="dz-chips" id="k-design-chips"></div>
+      <div class="k-list" id="k-designs"></div>
+    </div>
+
+    <!-- custom image: zone-aware editing area -->
+    <div class="k-view hidden" id="k-own-view">
+      <div class="own-top">
+        <div class="own-title" id="own-title"></div>
+        <div class="own-name">
+          <label for="own-name">Dövme adı</label>
+          <input type="text" id="own-name" placeholder="Örn. Kartal (zorunlu)" autocomplete="off" maxlength="24" spellcheck="false">
+        </div>
+        <div class="own-url">
+          <input type="text" id="own-url" placeholder="Resim bağlantısı (https://...)" autocomplete="off" maxlength="500" spellcheck="false">
+          <button class="btn sm" id="own-load">Yükle</button>
+        </div>
+      </div>
+      <div class="own-body">
+        <div class="own-baseinfo hidden" id="own-baseinfo"></div>
+        <div class="own-faces hidden" id="own-faces"></div>
+        <div class="own-frame">
+          <div class="own-ruler-top" id="own-ruler-top"></div>
+          <div class="own-ruler-left" id="own-ruler-left"></div>
+          <div class="own-stage">
+            <canvas id="own-canvas" width="512" height="512"></canvas>
+            <div class="own-empty" id="own-empty">Resmin bağlantısını yapıştırıp Yükle'ye bas. Beyaz zeminli logo ve çizimler en iyi sonucu verir.</div>
+          </div>
+        </div>
+        <div class="own-hint" id="own-hint">Köşe: orantılı boyut (Shift: serbest) · kenar: tek yönde uzat · yuvarlak: döndür · içeriden sürükle: taşı. Tüm kol / bacak / çevre seçilince görsel çevrenin tamamına (iç kısım dahil) yayılır.</div>
+        <div class="own-ctl">
+          <div class="own-row"><label for="own-scale">Boyut</label><input type="range" id="own-scale" min="10" max="400" step="1" value="100"><output id="own-scale-o"></output></div>
+          <div class="own-row"><label for="own-sx">Genişlik</label><input type="range" id="own-sx" min="10" max="600" step="1" value="100"><output id="own-sx-o"></output></div>
+          <div class="own-row"><label for="own-sy">Yükseklik</label><input type="range" id="own-sy" min="10" max="600" step="1" value="100"><output id="own-sy-o"></output></div>
+          <div class="own-row"><label for="own-rot">Döndür</label><input type="range" id="own-rot" min="-180" max="180" step="1" value="0"><output id="own-rot-o"></output></div>
+          <div class="own-row"><label for="own-x">Yatay</label><input type="range" id="own-x" min="0" max="100" step="1" value="50"><output></output></div>
+          <div class="own-row"><label for="own-y">Dikey</label><input type="range" id="own-y" min="0" max="100" step="1" value="50"><output></output></div>
+          <div class="own-row"><label for="own-op">Koyuluk</label><input type="range" id="own-op" min="20" max="100" step="1" value="100"><output id="own-op-o"></output></div>
+          <div class="own-row"><label>Biçim</label>
+            <div class="own-seg" id="own-mode"><button type="button" data-m="ink">Mürekkep</button><button type="button" data-m="orig">Renkli</button></div><output></output></div>
+          <div class="own-row" id="own-thr-w"><label for="own-thr" id="own-thr-l">Siyah eşiği</label><input type="range" id="own-thr" min="20" max="240" step="1" value="150"><output id="own-thr-o"></output></div>
+          <div class="own-checks">
+            <label class="chk sm" id="own-white-w"><input type="checkbox" id="own-white" checked><span>Beyaz zemini sil</span></label>
+            <label class="chk sm"><input type="checkbox" id="own-flip"><span>Aynala</span></label>
+            <label class="chk sm"><input type="checkbox" id="own-grid"><span>Izgara (karakterde)</span></label>
+            <label class="chk sm"><input type="checkbox" id="own-skin" checked><span>Ten zemin</span></label>
+            <button class="btn quiet sm" id="own-fit" type="button" title="Orantılı sığdır, genişlik / yükseklik sıfırlanır">Sığdır</button>
+            <button class="btn quiet sm" id="own-cover" type="button" title="Görseli seçili yönün tamamına yay (kol / bacak için Tüm çevre ile tam kaplama)">Kapla</button>
+          </div>
+        </div>
+      </div>
+      <div class="own-foot">
+        <span class="own-price hand" id="own-price"></span>
+        <button class="btn quiet danger sm hidden" id="own-remove" type="button">Kaldır</button>
+        <button class="btn quiet sm" id="own-more" type="button" title="Bu görseli ekle ve aynı bölgeye bir tane daha ekle">Bir tane daha</button>
+        <button class="btn quiet" id="own-cancel" type="button">Vazgeç</button>
+        <button class="btn primary" id="own-apply" type="button" disabled>Sepete ekle</button>
+      </div>
+    </div>
+
+    <!-- cart (opens over the panel) -->
+    <div class="k-cart hidden" id="k-cart">
+      <div class="k-cart-h"><span>Sipariş fişi</span><button class="k-x" id="k-cart-close" title="Sepeti kapat"></button></div>
+      <div class="k-cart-lines" id="k-cart-lines"></div>
+    </div>
+
+    <footer class="k-foot">
+      <button class="k-cartbar" id="k-cartbar">
+        <span class="kc-n" id="kc-n">Sepet boş</span>
+        <span class="kc-t" id="kc-t"></span>
+      </button>
+      <div class="k-actions" id="k-actions"></div>
+      <div class="k-msg" id="k-msg"></div>
+    </footer>
+  </div>
+
+  <div class="k-status hidden" id="k-status"></div>
+
+  <!-- selected tattoo card: floats next to the phone -->
+  <aside class="k-side" id="k-side">
+    <div class="k-detail hidden" id="k-detail"></div>
+    <div class="k-detail hidden" id="k-design-detail"></div>
+  </aside>
+
+  <div class="camdock" id="camdock">
+    <div class="keys" id="k-keys"></div>
+    <button class="cd-btn" data-turn="-30" title="Sola döndür"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8a4.8 4.8 0 1 0 1.5-3.5"/><path d="M3.4 1.8v3h3"/></svg></button>
+    <button class="cd-btn" data-turn="30" title="Sağa döndür"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12.8 8a4.8 4.8 0 1 1-1.5-3.5"/><path d="M12.6 1.8v3h-3"/></svg></button>
+    <span class="cd-sep"></span>
+    <button class="cd-btn" data-zoom="1" title="Uzaklaş">−</button>
+    <input type="range" id="cd-zoom" min="0" max="100" step="1" value="50" title="Yakınlaştır">
+    <button class="cd-btn" data-zoom="-1" title="Yaklaş">+</button>
+    <label class="chk sm cd-strip"><input type="checkbox" id="cd-strip"><span>Üstümü çıkar</span></label>
+  </div>
+
+</section>
+
+<!-- ===================== MANAGEMENT SCREEN (artist) ===================== -->
+<section id="board" class="board hidden">
+  <div class="tb-bar" aria-hidden="true"><span class="tb-time">--:--</span><span class="tb-mid">Velthir Ink</span><span class="tb-ic"><svg viewBox="0 0 16 12" width="15" height="11"><path d="M8 11.2 5.6 8.6a3.4 3.4 0 0 1 4.8 0z" fill="currentColor"/><path d="M3.4 6.4a6.5 6.5 0 0 1 9.2 0M1.2 4.2a9.6 9.6 0 0 1 13.6 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><i class="tb-bat"><i></i></i></span></div>
+  <header class="bh">
+    <div class="k-sign" aria-hidden="true"><span>Velthir Ink</span></div>
+    <div class="bh-me">
+      <h1 id="bd-title">Stüdyo paneli</h1>
+      <p id="bd-sub"></p>
+    </div>
+    <button class="k-x" id="bd-close" title="Kapat (ESC)"></button>
+  </header>
+  <div class="bd-stats" id="bd-stats"></div>
+  <nav class="bd-tabs" id="bd-tabs">
+    <button data-bt="orders" class="active">Siparişler <span class="badge" id="bd-badge"></span></button>
+    <button data-bt="team">Ekip</button>
+    <button data-bt="history">Geçmiş</button>
+    <button data-bt="designs" id="bd-designs-tab">Tasarımlarım</button>
+    <button data-bt="boss" id="bd-boss-tab" class="hidden">İşletme</button>
+  </nav>
+  <div class="bd-body scroll" id="bd-body"></div>
+  <footer class="bd-foot">
+    <button class="btn" id="bd-new" title="Yakındaki kişiyle yüz yüze seans: özel tasarım ve silme buradan yapılır">Yüz yüze seans</button>
+    <span class="bd-hint" id="bd-hint">Stüdyoda müşterinin yanında <kbd>E</kbd> ile de sipariş alıp başlatabilirsin.</span>
+  </footer>
+</section>
+
+<!-- ===================== PROCEDURE PANEL (artist) ===================== -->
+<section id="workwin" class="hidden">
+  <div class="wcard" id="prep">
+    <div class="wc-title" id="prep-title">Koltuğa geçiliyor</div>
+    <div class="wc-sub" id="prep-sub">Müşteri koltuğa uzanınca iş başlayacak.</div>
+  </div>
+  <div class="wcard hidden" id="work">
+    <div class="wc-head">
+      <div>
+        <div class="wc-title" id="work-title">Dövme işleniyor</div>
+        <div class="wc-sub" id="work-sub">—</div>
+      </div>
+      <button class="btn quiet danger sm" id="work-stop" title="İşi bırak: ödeme alınmaz, sipariş sıraya döner">İşi bırak</button>
+    </div>
+    <div class="bar"><div id="work-bar"></div></div>
+    <div class="work-body" id="work-body"></div>
+    <div class="wc-meta"><span id="work-count">0 / 0</span><span id="work-line">—</span></div>
+    <div class="steps" id="work-steps"></div>
+    <div class="game" id="game">
+      <div class="game-msg" id="game-msg"></div>
+      <svg id="dial" class="hidden" viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="80" class="dial-bg"/>
+        <path id="dial-arc" class="dial-arc"/>
+        <line id="dial-needle" x1="100" y1="100" x2="100" y2="24" class="dial-needle"/>
+        <circle cx="100" cy="100" r="6" class="dial-hub"/>
+      </svg>
+      <div id="steady" class="steady hidden">
+        <div class="steady-lane" id="steady-lane">
+          <div class="steady-target" id="steady-target"></div>
+          <div class="steady-cursor" id="steady-cursor"></div>
+        </div>
+        <div class="bar thin"><div id="steady-bar"></div></div>
+      </div>
+      <div id="trace" class="trace hidden">
+        <canvas id="trace-canvas" width="340" height="290"></canvas>
+        <div class="bar thin"><div id="trace-bar"></div></div>
+      </div>
+      <div class="game-stats hidden" id="game-stats"><span id="game-hits">0/0</span><span id="game-miss">0</span></div>
+    </div>
+    <div class="wk-keys"><span><kbd>Basılı tut</kbd> çizgiyi izle</span><span><kbd>Space</kbd>/<kbd>Tık</kbd> iğne</span><span><kbd>Fare</kbd> sabit el</span><span><kbd>Sürükle</kbd> kamera</span></div>
+  </div>
+</section>
+
+<!-- ===================== MODALS ===================== -->
+<div id="modal" class="hidden">
+  <div class="modal-card" id="modal-card"></div>
+</div>
+
+<!-- ===================== CUSTOMER HUD ===================== -->
+<div id="hud" class="hidden">
+  <div class="hud-title" id="hud-title">Dövme seansı</div>
+  <div class="hud-sub" id="hud-artist"></div>
+  <div class="bar thin hidden" id="hud-progress-wrap"><div id="hud-progress"></div></div>
+  <div class="hud-keys"><span class="hk"><kbd>G</kbd> ayna <span id="hud-mirror"></span></span> <span class="hk"><kbd class="wide">Backspace</kbd> ×2 bitir</span></div>
+</div>
+
+<div id="ink-view" class="hidden">
+  <div class="iv-card">
+    <img id="iv-img" alt="">
+    <div class="iv-cap" id="iv-cap"></div>
+    <div class="row gap"><button class="btn" id="iv-close" type="button">Kapat</button></div>
+  </div>
+</div>
+
+<div id="toasts"></div>
+<div id="tip" class="hidden"></div>
+
+<script src="lang.js"></script>
+<script src="locales/de.js"></script>
+<script src="locales/fr.js"></script>
+<script src="locales/es.js"></script>
+<script src="locales/pt.js"></script>
+<script src="locales/pl.js"></script>
+<script src="buzz.js"></script>
+<script src="ui.js"></script>
+<script src="capture.js"></script>
+<script src="editor.js"></script>
+<script src="trace.js"></script>
+<script src="app.js"></script>
+<script src="ownink.js"></script>
+<script src="kiosk.js"></script>
+</body>
+</html>

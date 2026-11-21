@@ -1,0 +1,513 @@
+/* =====================================================================
+   PARLOR theme (Config.UI.Theme = 'parlor')
+   Idea: the shop itself. Panels are black lacquer signboards, text is gold leaf,
+   with sign-painter pinstripes on the edges. Designs are flash sheets pinned to the wall;
+   paper is used only for things that are really paper: flash, receipt, queue ticket, consent form.
+   A neon "Open" sign in the window, black-and-white checkerboard on the floor.
+   Chromium 103: no :has, color-mix, nesting or backdrop-filter.
+   ===================================================================== */
+html[data-theme=parlor]{
+  --lacquer:#15100d;
+  --lacquer-2:#1f1814;
+  --lacquer-3:#2b221c;
+  --gold:#d4aa58;
+  --gold-hi:#f6e2a6;
+  --gold-lo:#8f6a2b;
+  --gold-line:rgba(212,170,88,.55);
+  --gold-faint:rgba(212,170,88,.22);
+  --cream:#efe3c6;
+  --cream-2:#c4b293;
+  --cream-3:#8d7c66;
+  --red:#b02a22;
+  --red-hi:#cd3b2f;
+  --red-dark:#7c1b15;
+  --green:#3f7b52;
+  --yellow:#e0a72e;
+  --flash:#efe4c7;
+  --ink:#1b1512;
+  --ink-2:#4a3c31;
+  --ink-3:#7b6756;
+  --stencil:#5a49b9;
+
+  --gold-leaf:linear-gradient(180deg,#fbeab4 0%,#e3bd68 38%,#a97a2c 52%,#d9b061 70%,#f4dc96 100%);
+  --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .32 0 0 0 0 .22 0 0 0 0 .1 0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --wood:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='600'><filter id='w'><feTurbulence type='fractalNoise' baseFrequency='.003 .09' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .22 0 0 0 .13 0'/></filter><rect width='100%' height='100%' filter='url(%23w)'/></svg>");
+  --curl:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='44' height='44' fill='none' stroke='%23d4aa58' stroke-linecap='round'><path d='M3 41V18Q3 3 18 3h23' stroke-width='1.4'/><path d='M9 35V20q0-11 11-11h15' stroke-width='.9' stroke-opacity='.7'/><path d='M18 3q-7 6-2 11q4 3 7-1q2-3-1-5' stroke-width='1.2'/><circle cx='3' cy='41' r='1.6' fill='%23d4aa58' stroke='none'/><circle cx='41' cy='3' r='1.6' fill='%23d4aa58' stroke='none'/></svg>");
+
+  /* base tokens for dark surfaces (style.css uses them) */
+  --accent:#cd3b2f;--accent-hover:#dc4a3d;--accent-tint:rgba(205,59,47,.16);--accent-line:rgba(212,170,88,.5);--on-accent:#fbefd8;
+  --sunken:#0f0b09;--surface:#1a1411;--raised:#251d18;--hover:#2e241e;
+  --rule:rgba(212,170,88,.16);--rule-strong:rgba(212,170,88,.32);
+  --text:#efe3c6;--muted:#c4b293;--faint:#8d7c66;--ok:#7fbf95;--err:#ec8a7c;--warn:#e7b85a;
+}
+
+/* ---------------------------------------------------------------------
+   LACQUER SIGN: kiosk and studio panel
+   --------------------------------------------------------------------- */
+html[data-theme=parlor] .k-panel,
+html[data-theme=parlor] .board{
+  color:var(--cream);
+  background:
+    radial-gradient(ellipse 120% 55% at 50% -8%, rgba(255,214,150,.13), rgba(255,214,150,0) 60%),
+    var(--wood),
+    var(--grain),
+    linear-gradient(180deg,#1d1612,#130e0b);
+  border:0;
+  border-radius:4px;
+  padding:14px;
+  overflow:visible;
+  box-shadow:
+    inset 0 1px 0 rgba(255,225,170,.08),
+    0 0 0 1px #000,
+    0 3px 4px rgba(0,0,0,.5),
+    0 26px 50px -12px rgba(0,0,0,.8);
+}
+/* gold brush frame: thick + thin line */
+html[data-theme=parlor] .k-panel::before,
+html[data-theme=parlor] .board::before{
+  content:'';position:absolute;inset:7px;border-radius:3px;pointer-events:none;
+  box-shadow:inset 0 0 0 1.5px var(--gold-line),inset 0 0 0 5px rgba(0,0,0,0),inset 0 0 0 5.8px rgba(212,170,88,.28);
+}
+/* corner flourishes */
+html[data-theme=parlor] .k-panel::after,
+html[data-theme=parlor] .board::after{
+  content:'';position:absolute;inset:11px;pointer-events:none;opacity:.9;
+  background:
+    var(--curl) left top/44px 44px no-repeat;
+}
+html[data-theme=parlor] .k-foot::after,
+html[data-theme=parlor] .bd-foot::after{
+  content:'';position:absolute;right:-3px;bottom:-3px;width:44px;height:44px;pointer-events:none;opacity:.9;
+  background:var(--curl) center/44px 44px no-repeat;transform:rotate(180deg);
+}
+
+/* sign lettering (gold leaf) */
+.k-sign{display:none}
+html[data-theme=parlor] .k-sign{display:flex;align-items:center;justify-content:center;gap:12px;flex:0 0 100%;order:-1;pointer-events:none;margin:0 0 4px}
+html[data-theme=parlor] .k-sign span{
+  font-family:'Rye',serif;font-size:29px;line-height:1.15;letter-spacing:.5px;white-space:nowrap;
+  background:var(--gold-leaf);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(1px 1px 0 #000) drop-shadow(1.5px 1.5px 0 #6a1712);
+}
+html[data-theme=parlor] .k-sign::before,
+html[data-theme=parlor] .k-sign::after{
+  content:'';flex:1;max-width:70px;height:7px;
+  background:
+    radial-gradient(circle,var(--gold) 0 2px,rgba(0,0,0,0) 2.4px) right center/7px 7px no-repeat,
+    linear-gradient(var(--gold-line),var(--gold-line)) left center/calc(100% - 10px) 1px no-repeat;
+}
+html[data-theme=parlor] .k-sign::after{transform:scaleX(-1)}
+
+/* neon: the "Open" sign in the window, overhangs the panel corner */
+.k-neon{display:none}
+html[data-theme=parlor] .k-neon{
+  display:block;position:absolute;left:-16px;top:-20px;z-index:6;pointer-events:none;
+  padding:2px 12px 4px;border-radius:10px;transform:rotate(-7deg);
+  background:rgba(12,8,7,.82);box-shadow:0 0 0 1px #000,0 6px 14px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.05);
+  font-family:'Sacramento',cursive;font-size:30px;line-height:1.1;color:#ffe7df;
+  text-shadow:0 0 2px #fff,0 0 6px #ff6a52,0 0 12px #ff3b25,0 0 24px #ff2a14,0 0 40px rgba(255,42,20,.6);
+  animation:neon-on 1.4s steps(1,end) 1;
+}
+html[data-theme=parlor] .k-neon:empty{display:none}
+html[data-theme=parlor] .k-neon.off{color:#6d3a32;text-shadow:none;animation:none}
+html[data-theme=parlor] #kiosk.left .k-neon{left:auto;right:-16px;transform:rotate(6deg)}
+@keyframes neon-on{0%{opacity:.15}12%{opacity:1}18%{opacity:.25}26%{opacity:1}40%{opacity:.5}46%,100%{opacity:1}}
+
+/* ---------------------------------------------------------------------
+   KIOSK
+   --------------------------------------------------------------------- */
+html[data-theme=parlor] .k-panel{width:412px}
+html[data-theme=parlor] .k-head{flex-wrap:wrap;border-bottom:0;padding:16px 12px 12px 14px;position:relative;align-items:flex-end;row-gap:6px}
+html[data-theme=parlor] .k-head::after{content:'';position:absolute;left:12px;right:12px;bottom:0;height:1px;background:linear-gradient(90deg,rgba(212,170,88,0),var(--gold-line) 15%,var(--gold-line) 85%,rgba(212,170,88,0))}
+html[data-theme=parlor] .k-title h1{font-family:'Pirata One',serif;font-weight:400;font-size:28px;line-height:1;letter-spacing:.3px;color:var(--cream)}
+html[data-theme=parlor] .k-title p{color:var(--cream-3);font-size:12px;margin-top:4px}
+html[data-theme=parlor] .k-count{font-family:'Special Elite',monospace;font-size:13px;color:var(--cream-3);line-height:1;padding-bottom:3px}
+html[data-theme=parlor] .k-back,
+html[data-theme=parlor] .k-x{color:var(--gold);border:1px solid var(--gold-line);border-radius:50%;width:28px;height:28px;background:rgba(0,0,0,.25)}
+html[data-theme=parlor] .k-back:hover,
+html[data-theme=parlor] .k-x:hover{background:var(--gold);color:var(--lacquer);border-color:var(--gold)}
+html[data-theme=parlor] .k-x::before,html[data-theme=parlor] .k-x::after{left:7.5px;top:12.5px;width:11px}
+
+/* body map: purple transfer stencil pinned to the wall */
+html[data-theme=parlor] #k-map{padding:6px 6px 4px}
+html[data-theme=parlor] .body-wrap{position:relative;margin:12px auto 14px;width:72%;padding:16px 0 10px;
+  background:var(--grain),linear-gradient(176deg,#f1ecf3,#e2dbe4);
+  box-shadow:0 1px 1px rgba(0,0,0,.5),0 10px 18px -6px rgba(0,0,0,.7);transform:rotate(-1.2deg)}
+html[data-theme=parlor] .body-wrap::before{content:'';position:absolute;left:50%;top:-6px;width:13px;height:13px;margin-left:-6px;border-radius:50%;z-index:2;
+  background:radial-gradient(circle at 35% 30%,#f17a6c,#b02a22 55%,#5e110c);box-shadow:0 2px 2px rgba(0,0,0,.55)}
+html[data-theme=parlor] .body-wrap::after{content:attr(data-stamp);position:absolute;left:10px;bottom:6px;font-family:'Caveat',cursive;font-size:17px;color:var(--stencil);opacity:.7}
+html[data-theme=parlor] #body-svg{height:min(36vh,330px);filter:drop-shadow(0 0 .5px rgba(90,73,185,.5))}
+html[data-theme=parlor] #body-svg .zone>*{fill:rgba(90,73,185,.03);stroke:var(--stencil);stroke-width:1.4;transition:fill .15s,stroke .15s}
+html[data-theme=parlor] #body-svg .zone.hover>*{fill:url(#hatch);stroke:var(--ink);stroke-width:2}
+html[data-theme=parlor] #body-svg .zone.picked>*{fill:#b02a22;stroke:var(--ink);stroke-width:2.4}
+html[data-theme=parlor] #body-svg .zone.picked.hover>*{fill:#c43a2f}
+html[data-theme=parlor] #body-svg .zone.cur>*{stroke-width:2.2}
+
+html[data-theme=parlor] .zone-list{gap:6px;padding:0 4px}
+html[data-theme=parlor] .zl{position:relative;background:rgba(0,0,0,.28);border:1px solid var(--gold-faint);border-radius:3px;padding:7px 10px 6px}
+html[data-theme=parlor] .zl:hover,html[data-theme=parlor] .zl.hover{background:rgba(212,170,88,.08);border-color:var(--gold-line)}
+html[data-theme=parlor] .zl.cur{border-color:var(--gold);box-shadow:inset 0 0 0 1px rgba(212,170,88,.35)}
+html[data-theme=parlor] .zl-n{font-family:'Pirata One',serif;font-weight:400;font-size:19px;line-height:1.05;color:var(--cream)}
+html[data-theme=parlor] .zl-m{color:var(--cream-3)}
+html[data-theme=parlor] .zl-m b{color:var(--gold)}
+.zl-pick{position:absolute;right:-7px;top:-8px;width:24px;height:24px;border-radius:50%;background:var(--red,#b02a22);color:#fbefd8;border:1.5px solid #000;font-size:12px;line-height:21px;text-align:center;font-weight:500}
+html[data-theme=parlor] .k-map-actions{padding:4px 4px 6px}
+
+/* --- flash wall (grid) --- */
+html[data-theme=parlor] .k-tools{border-bottom:0;padding:10px 8px 6px}
+html[data-theme=parlor] .k-list{margin:0 2px}
+html[data-theme=parlor] .k-list.grid{padding:0 2px;margin-top:2px}
+html[data-theme=parlor] .k-list.grid .kr{right:auto;height:134px;padding:9px 7px 5px;display:block;background:none;box-shadow:none;border:0;border-radius:0}
+html[data-theme=parlor] .k-list.grid .kr:hover,html[data-theme=parlor] .k-list.grid .kr.focus{background:none;box-shadow:none}
+html[data-theme=parlor] .fl-sheet{position:relative;display:block;height:100%;
+  background:var(--grain),linear-gradient(170deg,#f3e9cf,#e4d5b1);color:var(--ink);
+  box-shadow:0 1px 1px rgba(0,0,0,.6),0 6px 10px -3px rgba(0,0,0,.65);
+  transform:rotate(var(--r,0deg));transition:transform .12s,box-shadow .12s}
+/* pushpin */
+html[data-theme=parlor] .fl-sheet::before{content:'';position:absolute;left:50%;top:-5px;width:10px;height:10px;margin-left:-5px;border-radius:50%;z-index:2;
+  background:radial-gradient(circle at 35% 30%,#fff3c4,#d4aa58 50%,#6c4f1d);box-shadow:0 2px 2px rgba(0,0,0,.6)}
+/* print frame */
+html[data-theme=parlor] .fl-sheet::after{content:'';position:absolute;inset:4px;border:1.5px solid rgba(27,21,18,.8);pointer-events:none}
+html[data-theme=parlor] .k-list.grid .kr:hover .fl-sheet{transform:rotate(0deg) translateY(-2px);box-shadow:0 1px 1px rgba(0,0,0,.6),0 12px 16px -4px rgba(0,0,0,.75)}
+html[data-theme=parlor] .k-list.grid .kr.focus .fl-sheet{transform:rotate(0deg) translateY(-3px) scale(1.04);z-index:2;
+  box-shadow:0 0 0 2px var(--gold),0 0 0 3px #000,0 14px 20px -4px rgba(0,0,0,.8)}
+html[data-theme=parlor] .k-list.grid .kr.focus{z-index:3}
+html[data-theme=parlor] .k-list.grid .kr-pic{position:absolute;left:8px;right:8px;top:9px;bottom:26px;width:auto;height:auto;padding:0;background:none;border:0;border-radius:0;box-shadow:none;transform:none;display:grid;place-items:center;overflow:hidden}
+html[data-theme=parlor] .k-list.grid .kr-pic img{width:100%;height:100%;object-fit:contain}
+html[data-theme=parlor] .k-list.grid .kr-pic.none b{font-family:'Pirata One',serif;font-weight:400;font-size:28px;color:rgba(27,21,18,.16)}
+html[data-theme=parlor] .fl-no{position:absolute;left:9px;bottom:8px;font-family:'Special Elite',monospace;font-size:10px;color:var(--ink-3);line-height:1}
+html[data-theme=parlor] .fl-p{position:absolute;right:9px;bottom:5px;line-height:1}
+html[data-theme=parlor] .fl-p .hand{font-size:20px;color:var(--red)}
+html[data-theme=parlor] .fl-p .stamp{font-size:11px;transform:rotate(-10deg) translateY(-2px);background:rgba(239,228,199,.7)}
+html[data-theme=parlor] .kr.on .fl-sheet{background:var(--grain),linear-gradient(170deg,#f6e3c6,#e8c9a6)}
+html[data-theme=parlor] .fl-own{position:absolute;right:6px;top:7px;font-family:'Special Elite',monospace;font-size:10px;line-height:1;padding:2px 4px;background:var(--green);color:#f3ead2;transform:rotate(3deg)}
+
+/* single-column rows (worn tattoos list) */
+html[data-theme=parlor] .kr{border-radius:2px}
+html[data-theme=parlor] .kr:hover{background:rgba(212,170,88,.07)}
+html[data-theme=parlor] .kr.focus{background:rgba(212,170,88,.11);box-shadow:inset 2px 0 0 var(--gold)}
+html[data-theme=parlor] .kr-pic{background:var(--flash);border-radius:1px;padding:2px;box-shadow:0 1px 2px rgba(0,0,0,.6)}
+html[data-theme=parlor] .kr-pic.none{font-family:'Special Elite',monospace;font-size:9px;color:var(--ink-3);line-height:1}
+html[data-theme=parlor] .kr-n{color:var(--cream);font-weight:500}
+html[data-theme=parlor] .kr.on .kr-n{color:var(--gold-hi)}
+html[data-theme=parlor] .kr-c{color:var(--cream-3)}
+html[data-theme=parlor] .kr-c .own,html[data-theme=parlor] .kd-c .own{color:var(--ok);font-weight:500;font-style:normal}
+html[data-theme=parlor] .kr.rm{background:rgba(176,42,34,.14)}
+html[data-theme=parlor] .kr.rm .kr-n{color:var(--err);text-decoration:line-through;text-decoration-thickness:1.5px}
+html[data-theme=parlor] .k-note{color:var(--cream-2)}
+html[data-theme=parlor] .empty{color:var(--cream-3)}
+
+.hand{font-family:'Caveat',cursive;font-weight:700;letter-spacing:.2px}
+html[data-theme=parlor] .kr-p .hand{font-size:21px;color:var(--gold);line-height:1}
+.stamp{display:inline-block;font-style:normal;font-family:'Special Elite',monospace;font-size:11px;padding:1px 6px;border:2px solid currentColor;border-radius:3px;transform:rotate(-9deg);opacity:.9}
+html[data-theme=parlor] .stamp{color:var(--red)}
+html[data-theme=parlor] .kr-p .stamp{color:var(--err)}
+
+/* selected design: large flash on the counter */
+html[data-theme=parlor] .k-detail{background:rgba(20,14,10,.95);border:1px solid #000;position:relative;padding:14px 12px 12px;margin:0;border-radius:4px;box-shadow:inset 0 0 0 1px var(--gold-faint),0 10px 30px rgba(0,0,0,.6)}
+html[data-theme=parlor] .kd-pic{width:84px;height:84px;background:var(--grain),linear-gradient(170deg,#f3e9cf,#e4d5b1);border-radius:0;padding:5px;transform:rotate(-2deg);box-shadow:0 0 0 1px #000,0 6px 10px -2px rgba(0,0,0,.7);position:relative}
+html[data-theme=parlor] .kd-pic img{object-fit:contain}
+html[data-theme=parlor] .kd-pic.none{font-family:'Special Elite',monospace;font-size:11px;color:var(--ink-3)}
+html[data-theme=parlor] .kd-n{font-family:'Pirata One',serif;font-weight:400;font-size:24px;line-height:1.05;white-space:normal;color:var(--cream)}
+html[data-theme=parlor] .kd-c{color:var(--cream-3)}
+html[data-theme=parlor] .kd-p{font-size:30px;color:var(--gold);line-height:1;margin-top:3px}
+html[data-theme=parlor] .kd-op{color:var(--cream-2)}
+
+/* --- controls --- */
+html[data-theme=parlor] .k-panel input[type=text],
+html[data-theme=parlor] .board input[type=text],
+html[data-theme=parlor] .board input[type=number],
+html[data-theme=parlor] .k-panel .sel-btn{background:rgba(0,0,0,.4);border:1px solid var(--gold-faint);color:var(--cream);border-radius:3px}
+html[data-theme=parlor] .k-panel input[type=text]::placeholder,html[data-theme=parlor] .board input::placeholder{color:var(--cream-3)}
+html[data-theme=parlor] .k-panel input[type=text]:focus,html[data-theme=parlor] .board input:focus,html[data-theme=parlor] .k-panel .sel-btn:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,170,88,.15)}
+html[data-theme=parlor] .k-panel .sel-btn::after{border-color:var(--gold)}
+html[data-theme=parlor] .sel-list{background:#1a1411;border:1px solid var(--gold-line);border-radius:3px;box-shadow:0 12px 24px rgba(0,0,0,.7)}
+html[data-theme=parlor] .sel-list button{color:var(--cream);border-radius:0}
+html[data-theme=parlor] .sel-list button:hover{background:rgba(212,170,88,.1)}
+html[data-theme=parlor] .sel-list button.on{color:var(--gold-hi);background:rgba(212,170,88,.14)}
+/* ink slider */
+html[data-theme=parlor] .k-panel input[type=range]::-webkit-slider-runnable-track,
+html[data-theme=parlor] .board input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(to right,var(--gold) 0,var(--gold) var(--fill,50%),rgba(212,170,88,.18) var(--fill,50%),rgba(212,170,88,.18) 100%)}
+html[data-theme=parlor] .k-panel input[type=range]::-webkit-slider-thumb,
+html[data-theme=parlor] .board input[type=range]::-webkit-slider-thumb{width:16px;height:16px;margin-top:-6px;background:radial-gradient(circle at 35% 30%,#e8584b,#9b2119);border:1.5px solid #000;box-shadow:0 0 0 1px var(--gold-lo)}
+html[data-theme=parlor] .k-panel input[type=checkbox],
+html[data-theme=parlor] .board input[type=checkbox]{background:rgba(0,0,0,.4);border:1px solid var(--gold-line);border-radius:2px}
+html[data-theme=parlor] .k-panel input[type=checkbox]:checked,
+html[data-theme=parlor] .board input[type=checkbox]:checked{background:var(--red);border-color:var(--gold)}
+html[data-theme=parlor] .k-panel .chk,html[data-theme=parlor] .board .chk{color:var(--cream-2)}
+html[data-theme=parlor] .k-panel .chk:hover{color:var(--cream)}
+
+/* buttons: red enamel plate with a gold brush line inside */
+html[data-theme=parlor] .k-panel .btn,
+html[data-theme=parlor] .board .btn{background:rgba(0,0,0,.3);color:var(--cream);border:1px solid var(--gold-line);border-radius:3px;transition:background .12s,border-color .12s,transform .06s}
+html[data-theme=parlor] .k-panel .btn:hover:not(:disabled),
+html[data-theme=parlor] .board .btn:hover:not(:disabled){background:rgba(212,170,88,.12);border-color:var(--gold)}
+html[data-theme=parlor] .k-panel .btn:active:not(:disabled),
+html[data-theme=parlor] .board .btn:active:not(:disabled),
+html[data-theme=parlor] .modal-card .btn:active:not(:disabled){transform:translateY(1px)}
+html[data-theme=parlor] .k-panel .btn.primary,
+html[data-theme=parlor] .board .btn.primary,
+html[data-theme=parlor] .modal-card .btn.primary{
+  background:linear-gradient(180deg,#c9372c,#9e241c);color:#fbefd8;border:1px solid #000;
+  box-shadow:inset 0 0 0 2px #a8281f,inset 0 0 0 3px rgba(246,226,166,.7),inset 0 1px 0 4px rgba(255,255,255,0),0 2px 0 #000,0 4px 10px rgba(0,0,0,.4);
+  font-family:'Pirata One',serif;font-weight:400;font-size:19px;letter-spacing:.4px;line-height:1.1;text-shadow:0 1px 0 rgba(0,0,0,.45)}
+html[data-theme=parlor] .k-panel .btn.primary:hover:not(:disabled),
+html[data-theme=parlor] .board .btn.primary:hover:not(:disabled),
+html[data-theme=parlor] .modal-card .btn.primary:hover:not(:disabled){background:linear-gradient(180deg,#d8463a,#ad2a21);border-color:#000}
+html[data-theme=parlor] .k-panel .btn.quiet,
+html[data-theme=parlor] .board .btn.quiet{background:transparent;border-color:transparent;color:var(--cream-2);text-decoration:underline;text-decoration-color:rgba(212,170,88,.4);text-underline-offset:3px}
+html[data-theme=parlor] .k-panel .btn.quiet:hover:not(:disabled),
+html[data-theme=parlor] .board .btn.quiet:hover:not(:disabled){background:transparent;border-color:transparent;color:var(--gold-hi)}
+html[data-theme=parlor] .k-panel .btn.danger,html[data-theme=parlor] .board .btn.danger{color:var(--err)}
+html[data-theme=parlor] .k-panel .btn:disabled,html[data-theme=parlor] .board .btn:disabled{opacity:.4;box-shadow:none}
+html[data-theme=parlor] .k-panel .btn.primary:disabled,html[data-theme=parlor] .board .btn.primary:disabled{background:#4a2420;color:rgba(251,239,216,.6);box-shadow:inset 0 0 0 3px rgba(246,226,166,.15);opacity:1}
+html[data-theme=parlor] kbd{background:#0f0b09;color:var(--gold-hi);border:1px solid var(--gold-faint);border-radius:2px;box-shadow:0 1px 0 #000}
+
+/* --- bottom: checkerboard strip + receipt --- */
+html[data-theme=parlor] .k-foot{background:transparent;border-top:0;padding:20px 8px 10px;position:relative}
+html[data-theme=parlor] .k-foot::before{content:'';position:absolute;left:4px;right:4px;top:4px;height:10px;opacity:.85;
+  background:conic-gradient(#ece2c8 25%,#0d0907 0 50%,#ece2c8 0 75%,#0d0907 0) 0 0/10px 10px;
+  box-shadow:0 0 0 1px rgba(0,0,0,.6)}
+html[data-theme=parlor] .k-cartbar{background:var(--grain),#f3ebd6;color:var(--ink-2);border:0;border-radius:1px;align-items:center;box-shadow:0 2px 4px rgba(0,0,0,.5)}
+html[data-theme=parlor] .k-cartbar:hover{background:var(--grain),#f8f1df}
+html[data-theme=parlor] .k-cartbar.has{color:var(--ink)}
+html[data-theme=parlor] .k-cartbar.open{box-shadow:0 0 0 2px var(--gold),0 2px 4px rgba(0,0,0,.5)}
+html[data-theme=parlor] .kc-n{font-family:'Special Elite',monospace;font-size:13px}
+html[data-theme=parlor] .kc-t{font-size:25px;color:var(--red);line-height:1}
+html[data-theme=parlor] .k-msg{color:var(--cream-3)}
+
+/* --- order receipt (thermal paper, serrated bottom edge) --- */
+html[data-theme=parlor] .k-cart{left:8px;right:8px;top:8px;bottom:8px;padding:18px 16px 140px;background:rgba(10,7,5,.72);display:flex;border-radius:3px}
+html[data-theme=parlor] .k-cart-h{background:#f7f2e6;color:var(--ink);font-family:'Special Elite',monospace;font-size:16px;padding:12px 14px 6px;border-bottom:1px dashed rgba(27,21,18,.4);box-shadow:0 -2px 8px rgba(0,0,0,.25)}
+html[data-theme=parlor] .k-cart-h .k-x{width:24px;height:24px;color:var(--ink);border-color:rgba(27,21,18,.5);background:transparent}
+html[data-theme=parlor] .k-cart-h .k-x:hover{background:var(--ink);color:#f7f2e6}
+html[data-theme=parlor] .k-cart-h .k-x::before,html[data-theme=parlor] .k-cart-h .k-x::after{left:5.5px;top:10px;width:10px}
+html[data-theme=parlor] .k-cart-lines{flex:0 1 auto;background:#f7f2e6;padding:8px 14px 22px;gap:0;font-family:'Special Elite',monospace;color:var(--ink);
+  -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 9px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/14px 9px repeat-x;
+  box-shadow:0 8px 14px rgba(0,0,0,.25)}
+html[data-theme=parlor] .rc-meta{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-3);padding:4px 0 8px;border-bottom:1px dashed rgba(27,21,18,.35)}
+html[data-theme=parlor] .rc-sum{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0 2px;border-top:2px solid var(--ink);margin-top:6px}
+html[data-theme=parlor] .rc-sum b{font-weight:400;font-size:20px}
+.rc-meta,.rc-sum{display:none}
+html[data-theme=parlor] .rc-meta,html[data-theme=parlor] .rc-sum{display:flex}
+html[data-theme=parlor] .k-cart-lines .cl{background:transparent;border-radius:0;padding:9px 0;border-bottom:1px dashed rgba(27,21,18,.3)}
+html[data-theme=parlor] .k-cart-lines .cl-name{color:var(--ink);font-size:14px}
+html[data-theme=parlor] .k-cart-lines .cl-name small{color:var(--ink-3);font-family:'IBM Plex Sans',sans-serif}
+html[data-theme=parlor] .k-cart-lines .cl-price{color:var(--ink)}
+html[data-theme=parlor] .k-cart-lines .cl-pic{border:1px solid var(--ink);border-radius:0;background:#fff}
+html[data-theme=parlor] .k-cart-lines .cl-x{color:var(--ink-3)}
+html[data-theme=parlor] .k-cart-lines .cl-x:hover{background:transparent;color:var(--red)}
+html[data-theme=parlor] .k-cart-lines .cl.rm .cl-name{color:var(--red)}
+html[data-theme=parlor] .k-cart-lines .cl-op output{color:var(--ink-3);font-family:'IBM Plex Sans',sans-serif}
+html[data-theme=parlor] .k-cart-lines input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(to right,var(--ink) 0,var(--ink) var(--fill,50%),rgba(27,21,18,.18) var(--fill,50%),rgba(27,21,18,.18) 100%)}
+html[data-theme=parlor] .k-cart-lines input[type=range]::-webkit-slider-thumb{background:var(--ink);border:0;box-shadow:none}
+
+/* --- queue ticket --- */
+html[data-theme=parlor] .k-status{right:2vh;width:412px;padding:0;gap:0;color:var(--ink);border:0;border-radius:3px;overflow:hidden;
+  background:var(--grain),linear-gradient(180deg,#f0e0b4,#e6d19c);
+  box-shadow:0 2px 3px rgba(0,0,0,.4),0 16px 30px -10px rgba(0,0,0,.6);
+  -webkit-mask:radial-gradient(circle at 86px 0,#0000 8px,#000 8.5px) top/100% 51% no-repeat,radial-gradient(circle at 86px 100%,#0000 8px,#000 8.5px) bottom/100% 51% no-repeat}
+html[data-theme=parlor] #kiosk.left .k-status{right:auto;left:2vh}
+.tk-stub{display:none}
+html[data-theme=parlor] .tk-stub{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none;width:86px;align-self:stretch;border-right:2px dashed rgba(27,21,18,.45);background:rgba(176,42,34,.08)}
+html[data-theme=parlor] .tk-stub small{font-family:'Special Elite',monospace;font-size:11px;color:var(--ink-2);line-height:1}
+html[data-theme=parlor] .tk-stub b{font-family:'Rye',serif;font-weight:400;font-size:36px;line-height:1.05;color:var(--red)}
+html[data-theme=parlor] .k-status .tk-body{flex:1;min-width:0;padding:12px 14px}
+html[data-theme=parlor] .k-status .ks-t{font-family:'Pirata One',serif;font-size:20px;font-weight:400;display:flex;align-items:center;gap:8px;line-height:1.1}
+html[data-theme=parlor] .k-status .ks-s{color:var(--ink-2)}
+html[data-theme=parlor] .k-status .ks-total{font-size:26px;color:var(--red);padding-right:16px}
+html[data-theme=parlor] .k-status.accepted .ks-t{color:#2d6b48}
+html[data-theme=parlor] .ks-dot{width:9px;height:9px;border:1.5px solid var(--ink)}
+.k-status .tk-body{flex:1;min-width:0}
+
+/* --- camera: power supply plate --- */
+html[data-theme=parlor] .camdock{border-radius:6px;border:1px solid #000;padding:9px 14px;
+  background:radial-gradient(circle at 8px 8px,#8d7a5a 0 2px,rgba(0,0,0,0) 2.5px),radial-gradient(circle at calc(100% - 8px) 8px,#8d7a5a 0 2px,rgba(0,0,0,0) 2.5px),
+    radial-gradient(circle at 8px calc(100% - 8px),#8d7a5a 0 2px,rgba(0,0,0,0) 2.5px),radial-gradient(circle at calc(100% - 8px) calc(100% - 8px),#8d7a5a 0 2px,rgba(0,0,0,0) 2.5px),
+    linear-gradient(180deg,#2c2520,#17110e);
+  box-shadow:inset 0 1px 0 rgba(255,230,190,.12),0 10px 26px rgba(0,0,0,.55)}
+html[data-theme=parlor] .cd-btn{background:radial-gradient(circle at 35% 30%,#e6c983,#9a7a3c 70%);color:#2a1e10;font-weight:500;box-shadow:0 1px 2px rgba(0,0,0,.6),inset 0 -1px 1px rgba(0,0,0,.3)}
+html[data-theme=parlor] .cd-btn:hover{background:radial-gradient(circle at 35% 30%,#f1d897,#a8863f 70%);color:#1d1408}
+html[data-theme=parlor] .camdock input[type=range]::-webkit-slider-runnable-track{height:4px;background:linear-gradient(to right,#c39a4e 0,#c39a4e var(--fill,50%),rgba(255,230,190,.15) var(--fill,50%),rgba(255,230,190,.15) 100%)}
+html[data-theme=parlor] .camdock input[type=range]::-webkit-slider-thumb{width:14px;height:22px;margin-top:-9px;border-radius:3px;background:linear-gradient(#e6c983,#9a7a3c);border:1px solid #000}
+html[data-theme=parlor] .cd-strip{color:#cdb99b;border-left-color:rgba(255,230,190,.15)}
+html[data-theme=parlor] .cd-strip input[type=checkbox]{background:#110c09;border-color:#8d7a5a}
+html[data-theme=parlor] .cd-strip input[type=checkbox]:checked{background:var(--red);border-color:#000}
+
+html[data-theme=parlor] .keys{color:rgba(239,227,198,.8);text-shadow:0 1px 2px rgba(0,0,0,.8)}
+
+/* ---------------------------------------------------------------------
+   STUDIO PANEL: lacquer board behind the counter, orders as pinned job tickets
+   --------------------------------------------------------------------- */
+html[data-theme=parlor] .board{width:min(580px,42vw)}
+html[data-theme=parlor] .bh{flex-wrap:wrap;border-bottom:0;padding:16px 12px 12px 18px;position:relative;row-gap:6px}
+html[data-theme=parlor] .bh::after{content:'';position:absolute;left:12px;right:12px;bottom:0;height:1px;background:linear-gradient(90deg,rgba(212,170,88,0),var(--gold-line) 15%,var(--gold-line) 85%,rgba(212,170,88,0))}
+html[data-theme=parlor] .bh-me h1{font-family:'Pirata One',serif;font-weight:400;font-size:28px;line-height:1;color:var(--cream)}
+html[data-theme=parlor] .bh-me p{color:var(--cream-3);margin-top:4px}
+html[data-theme=parlor] .board .bd-stats{background:transparent;border-bottom:0;gap:0;padding:8px 8px 2px}
+html[data-theme=parlor] .board .bd-stats>div{background:transparent;padding:6px 12px;border-right:1px solid var(--gold-faint)}
+html[data-theme=parlor] .board .bd-stats>div:last-child{border-right:0}
+html[data-theme=parlor] .board .bd-stats span{color:var(--cream-3);font-size:12px}
+html[data-theme=parlor] .board .bd-stats b{font-family:'Rye',serif;font-weight:400;font-size:21px;line-height:1.2;
+  background:var(--gold-leaf);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(1px 1px 0 #000)}
+/* tabs: small plates with gold lettering */
+html[data-theme=parlor] .bd-tabs{border-bottom:1px solid var(--gold-line);padding:10px 14px 0;gap:4px}
+html[data-theme=parlor] .bd-tabs button{margin-bottom:-1px;padding:6px 14px 5px;border:1px solid transparent;border-bottom:0;border-radius:4px 4px 0 0;background:transparent;color:var(--cream-3);font-family:'Pirata One',serif;font-weight:400;font-size:19px;line-height:1.1}
+html[data-theme=parlor] .bd-tabs button:hover{color:var(--cream)}
+html[data-theme=parlor] .bd-tabs button.active{color:var(--gold-hi);background:rgba(212,170,88,.08);border-color:var(--gold-line);border-bottom:1px solid #1a1411;box-shadow:inset 0 2px 0 var(--gold)}
+html[data-theme=parlor] .badge{background:var(--red);color:#fbefd8;font-family:'IBM Plex Sans',sans-serif;border:1px solid #000}
+html[data-theme=parlor] .bd-body{margin:0 4px;padding:6px 14px 18px;gap:12px}
+html[data-theme=parlor] .bd-h{border-bottom:0;margin-top:14px;padding-bottom:0;font-family:'Pirata One',serif;font-weight:400;font-size:21px;color:var(--gold)}
+html[data-theme=parlor] .bd-h span{font-family:'Special Elite',monospace;font-size:13px;color:var(--cream-3)}
+/* job ticket: paper card with a pushpin on top */
+html[data-theme=parlor] .board .od{position:relative;background:var(--grain),linear-gradient(172deg,#f2e8cd,#e3d3ae);color:var(--ink);border-radius:1px;padding:12px 14px 10px;gap:5px;
+  box-shadow:0 1px 1px rgba(0,0,0,.6),0 8px 14px -4px rgba(0,0,0,.7);transform:rotate(-.4deg)}
+html[data-theme=parlor] .board .od:nth-child(even){transform:rotate(.35deg)}
+html[data-theme=parlor] .board .od::before{content:'';position:absolute;left:50%;top:-5px;width:11px;height:11px;margin-left:-5px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#f17a6c,#b02a22 55%,#5e110c);box-shadow:0 2px 2px rgba(0,0,0,.55)}
+html[data-theme=parlor] .board .od.mine::before{background:radial-gradient(circle at 35% 30%,#fff3c4,#d4aa58 50%,#6c4f1d)}
+html[data-theme=parlor] .board .od.mine{box-shadow:0 0 0 2px var(--gold),0 1px 1px rgba(0,0,0,.6),0 8px 14px -4px rgba(0,0,0,.7)}
+html[data-theme=parlor] .board .od-no{font-family:'Rye',serif;font-size:16px;color:var(--ink-3);min-width:34px}
+html[data-theme=parlor] .board .od-who{color:var(--ink);font-weight:500}
+html[data-theme=parlor] .board .od-who small{color:var(--ink-3);font-weight:400}
+html[data-theme=parlor] .board .od-total{font-family:'Caveat',cursive;font-weight:700;font-size:23px;color:var(--red);line-height:1}
+html[data-theme=parlor] .board .od-st{font-family:'Special Elite',monospace;font-size:11px;min-width:0;padding:1px 6px;border:1.6px solid currentColor;border-radius:3px;transform:rotate(-4deg);color:var(--ink-3)}
+html[data-theme=parlor] .board .od-st.pending{color:#9a6a14}
+html[data-theme=parlor] .board .od-st.accepted,html[data-theme=parlor] .board .od-st.working{color:#2d6b48}
+html[data-theme=parlor] .board .od-lines{padding-left:46px;color:var(--ink-2);border-top:1px dashed rgba(27,21,18,.3);padding-top:5px}
+html[data-theme=parlor] .board .od-lines .muted{color:var(--ink-3)}
+html[data-theme=parlor] .board .od-why{color:var(--ink-3);font-style:italic}
+html[data-theme=parlor] .board .od .btn{background:transparent;color:var(--ink);border-color:rgba(27,21,18,.45)}
+html[data-theme=parlor] .board .od .btn:hover:not(:disabled){background:rgba(27,21,18,.07);border-color:var(--ink)}
+html[data-theme=parlor] .board .od .btn.quiet{border-color:transparent;color:var(--ink-2);text-decoration-color:rgba(27,21,18,.35)}
+html[data-theme=parlor] .board .od .btn.quiet:hover:not(:disabled){color:var(--ink);background:transparent}
+html[data-theme=parlor] .board .od .btn.danger{color:var(--red)}
+html[data-theme=parlor] .board .od .btn.primary{color:#fbefd8;border-color:#000}
+/* team, history: rows with gold dots on the sign */
+html[data-theme=parlor] .board .tm{background:transparent;border-radius:0;border-bottom:1px dotted var(--gold-faint);padding:9px 2px}
+html[data-theme=parlor] .board .tm.me{box-shadow:inset 2px 0 0 var(--gold);padding-left:10px;background:rgba(212,170,88,.06)}
+html[data-theme=parlor] .board .tm-name{color:var(--cream);font-weight:500}
+html[data-theme=parlor] .board .tm-name small,html[data-theme=parlor] .board .tm-where{color:var(--cream-3);font-weight:400}
+html[data-theme=parlor] .board .tm-st{font-family:'Special Elite',monospace;font-size:12px}
+html[data-theme=parlor] .board .tm-st.idle{color:var(--ok)}
+html[data-theme=parlor] .board .tm-st.order,html[data-theme=parlor] .board .tm-st.session{color:var(--warn)}
+html[data-theme=parlor] .board .tm-st.working{color:var(--err)}
+html[data-theme=parlor] .board .hist{background:transparent;border-radius:0;border-bottom:1px dotted var(--gold-faint);color:var(--cream-2);padding:7px 2px}
+html[data-theme=parlor] .board .hist .when{color:var(--cream-3);font-family:'Special Elite',monospace;font-size:12px}
+html[data-theme=parlor] .board .hist .amt{color:var(--gold);font-family:'Caveat',cursive;font-weight:700;font-size:20px;line-height:1}
+html[data-theme=parlor] .board .kpi>div{background:rgba(0,0,0,.3);border:1px solid var(--gold-faint);border-radius:3px}
+html[data-theme=parlor] .board .kpi span{color:var(--cream-3)}
+html[data-theme=parlor] .board .kpi b{font-family:'Caveat',cursive;font-weight:700;font-size:22px;color:var(--gold-hi)}
+html[data-theme=parlor] .board .boss-card{background:rgba(0,0,0,.3);border:1px solid var(--gold-line);border-radius:3px;box-shadow:inset 0 0 0 3px rgba(0,0,0,0),inset 0 0 0 4px var(--gold-faint)}
+html[data-theme=parlor] .board .boss-card h3,html[data-theme=parlor] .board .boss-card h4{font-family:'Pirata One',serif;font-weight:400;font-size:20px;color:var(--gold)}
+html[data-theme=parlor] .board .boss-card p{color:var(--cream-2)}
+html[data-theme=parlor] .board .mg-row output{font-family:'Caveat',cursive;font-weight:700;font-size:28px;color:var(--gold-hi)}
+html[data-theme=parlor] .board .mg-ex{background:rgba(0,0,0,.25);border:1px dashed var(--gold-faint);border-radius:3px;color:var(--cream-2)}
+html[data-theme=parlor] .board .mg-ex b{color:var(--cream)}
+html[data-theme=parlor] .board .cash-bal b{font-family:'Rye',serif;font-weight:400;font-size:28px;background:var(--gold-leaf);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(1px 1px 0 #000)}
+html[data-theme=parlor] .board .empty{padding:18px 4px;text-align:left;font-style:italic}
+html[data-theme=parlor] .bd-foot{position:relative;background:transparent;border-top:0;margin:0 4px;padding:22px 10px 6px}
+html[data-theme=parlor] .bd-foot::before{content:'';position:absolute;left:0;right:0;top:4px;height:10px;opacity:.85;
+  background:conic-gradient(#ece2c8 25%,#0d0907 0 50%,#ece2c8 0 75%,#0d0907 0) 0 0/10px 10px;box-shadow:0 0 0 1px rgba(0,0,0,.6)}
+html[data-theme=parlor] .bd-foot::after{right:-9px;bottom:-9px}
+html[data-theme=parlor] .bd-hint{color:var(--cream-3)}
+
+/* ---------------------------------------------------------------------
+   PROCEDURE: tattoo machine power supply
+   --------------------------------------------------------------------- */
+html[data-theme=parlor] .wcard{border:1px solid #000;border-radius:8px;color:#efe4cf;padding:18px;
+  background:radial-gradient(circle at 10px 10px,#8d7a5a 0 2.5px,rgba(0,0,0,0) 3px),radial-gradient(circle at calc(100% - 10px) 10px,#8d7a5a 0 2.5px,rgba(0,0,0,0) 3px),
+    radial-gradient(circle at 10px calc(100% - 10px),#8d7a5a 0 2.5px,rgba(0,0,0,0) 3px),radial-gradient(circle at calc(100% - 10px) calc(100% - 10px),#8d7a5a 0 2.5px,rgba(0,0,0,0) 3px),
+    var(--grain),linear-gradient(180deg,#2d2520,#16100d);
+  box-shadow:inset 0 1px 0 rgba(255,230,190,.12),0 18px 40px rgba(0,0,0,.6)}
+html[data-theme=parlor] .wc-title{font-family:'Pirata One',serif;font-weight:400;font-size:26px;line-height:1;color:#f1e4c8}
+html[data-theme=parlor] .wc-sub,html[data-theme=parlor] .wc-meta{color:#b4a48f}
+html[data-theme=parlor] .wcard .bar{background:rgba(255,230,190,.12);height:7px}
+html[data-theme=parlor] .wcard .bar>div{background:linear-gradient(90deg,#c39a4e,#e6c983)}
+html[data-theme=parlor] .wcard .step{color:#857463}
+html[data-theme=parlor] .wcard .step.cur{background:rgba(200,70,60,.16);color:#f1b8ae}
+html[data-theme=parlor] .wcard .step.done span:last-child{color:#7fc4b0}
+html[data-theme=parlor] .game{background:#0f0b09;border:1px solid #000;box-shadow:inset 0 2px 10px rgba(0,0,0,.8)}
+html[data-theme=parlor] .game-msg{color:#cdb99b;font-family:'Special Elite',monospace}
+html[data-theme=parlor] #dial{filter:drop-shadow(0 2px 4px rgba(0,0,0,.7))}
+html[data-theme=parlor] .dial-bg{stroke:#e8dbbe;stroke-width:16}
+html[data-theme=parlor] .dial-arc{stroke:#2d766b;stroke-width:16;stroke-linecap:butt}
+html[data-theme=parlor] .dial-needle{stroke:#b3322b;stroke-width:4}
+html[data-theme=parlor] .dial-hub{fill:#c39a4e;stroke:#000;stroke-width:1.5}
+html[data-theme=parlor] #dial.hit .dial-bg{stroke:#c7dccf}
+html[data-theme=parlor] #dial.miss .dial-bg{stroke:#e9b8b0}
+html[data-theme=parlor] .steady-lane{background:var(--grain),radial-gradient(ellipse at 50% 40%,#d3a17d,#b98463);border:1px solid #000;border-radius:6px}
+html[data-theme=parlor] .steady-target{border:2px dashed #5a49b9;background:rgba(90,73,185,.12)}
+html[data-theme=parlor] .steady-target.out{border-color:#b3322b;background:rgba(179,50,43,.14)}
+html[data-theme=parlor] .steady-cursor{background:#1d1613;box-shadow:0 0 0 3px rgba(29,22,19,.25)}
+html[data-theme=parlor] #steady-bar{background:#1d1613}
+html[data-theme=parlor] .wk-keys{color:#857463}
+html[data-theme=parlor] .wcard kbd{background:#3a302a;color:#efe4cf;border-color:#000;box-shadow:none}
+
+/* ---------------------------------------------------------------------
+   MODAL: consent form clipped to the board
+   --------------------------------------------------------------------- */
+html[data-theme=parlor] .modal-card{position:relative;overflow:visible;padding:26px 24px 20px;border:0;border-radius:2px;color:var(--ink);
+  background:var(--grain),radial-gradient(ellipse at 50% 30%,rgba(255,250,236,.5),rgba(255,250,236,0) 65%),linear-gradient(175deg,#f1e7cf,#e3d4b2);
+  box-shadow:0 0 0 1px rgba(0,0,0,.4),0 3px 4px rgba(0,0,0,.4),0 26px 50px -10px rgba(0,0,0,.8)}
+html[data-theme=parlor] .modal-card::before{content:'';position:absolute;left:50%;top:-13px;width:120px;height:26px;margin-left:-60px;border-radius:5px 5px 3px 3px;
+  background:linear-gradient(180deg,#d7d2c8,#8f8a80 55%,#5d5952);box-shadow:0 0 0 1px #000,inset 0 1px 0 rgba(255,255,255,.6),0 4px 6px rgba(0,0,0,.5)}
+html[data-theme=parlor] .modal-card::after{content:'';position:absolute;left:50%;top:-5px;width:44px;height:8px;margin-left:-22px;border-radius:4px;background:#2b2724;box-shadow:inset 0 1px 2px #000}
+html[data-theme=parlor] .modal-card h2{font-family:'Pirata One',serif;font-weight:400;font-size:28px;line-height:1;color:var(--ink);padding-bottom:8px;border-bottom:2px solid var(--ink)}
+html[data-theme=parlor] .modal-card p{color:var(--ink-2)}
+html[data-theme=parlor] .modal-card .muted{color:var(--ink-3)}
+html[data-theme=parlor] .modal-card .offer-line{border-bottom:1px dashed rgba(27,21,18,.35)}
+html[data-theme=parlor] .modal-card .offer-line .pr{font-family:'Caveat',cursive;font-weight:700;font-size:20px;color:var(--ink);line-height:1}
+html[data-theme=parlor] .modal-card .offer-total b{font-family:'Caveat',cursive;font-weight:700;font-size:34px;color:var(--red)}
+html[data-theme=parlor] .modal-card .timer{background:rgba(27,21,18,.15)}
+html[data-theme=parlor] .modal-card .timer div{background:var(--ink)}
+html[data-theme=parlor] .modal-card .btn{background:transparent;color:var(--ink);border:1px solid rgba(27,21,18,.5);border-radius:3px}
+html[data-theme=parlor] .modal-card .btn:hover:not(:disabled){background:rgba(27,21,18,.06);border-color:var(--ink)}
+html[data-theme=parlor] .modal-card .btn.quiet{border-color:transparent;color:var(--ink-2);text-decoration:underline;text-decoration-color:rgba(27,21,18,.3);text-underline-offset:3px}
+html[data-theme=parlor] .modal-card .btn.quiet:hover:not(:disabled){background:transparent;color:var(--ink)}
+html[data-theme=parlor] .modal-card .btn.danger{color:var(--red)}
+html[data-theme=parlor] .modal-card input[type=checkbox]{background:rgba(255,250,236,.7);border:1.5px solid var(--ink);border-radius:2px}
+html[data-theme=parlor] .modal-card input[type=range]::-webkit-slider-runnable-track{height:5px;border-radius:3px;background:linear-gradient(to right,var(--ink) 0,var(--ink) var(--fill,50%),rgba(27,21,18,.18) var(--fill,50%),rgba(27,21,18,.18) 100%)}
+html[data-theme=parlor] .modal-card .pick-list button{background:rgba(255,250,236,.5);border:1px solid rgba(27,21,18,.5);border-radius:2px;color:var(--ink)}
+html[data-theme=parlor] .modal-card .pick-list button:hover{background:#f7f0dc;border-color:var(--ink)}
+
+/* ---------------------------------------------------------------------
+   CUSTOMER HUD and NOTIFICATIONS: small lacquer plates
+   --------------------------------------------------------------------- */
+html[data-theme=parlor] #hud{color:var(--cream);border:0;border-radius:4px;
+  background:var(--wood),var(--grain),linear-gradient(180deg,#1d1612,#130e0b);
+  box-shadow:inset 0 0 0 1px var(--gold-line),inset 0 0 0 4px rgba(0,0,0,0),0 0 0 1px #000,0 14px 26px -10px rgba(0,0,0,.7)}
+html[data-theme=parlor] .hud-title{font-family:'Pirata One',serif;font-weight:400;font-size:22px;line-height:1;color:var(--gold-hi)}
+html[data-theme=parlor] .hud-sub{color:var(--cream-2)}
+html[data-theme=parlor] .hud-keys{color:var(--cream-3)}
+html[data-theme=parlor] #hud .bar{background:rgba(212,170,88,.15)}
+html[data-theme=parlor] #hud .bar>div{background:var(--gold)}
+html[data-theme=parlor] .toast{color:var(--cream);border:0;border-radius:3px;
+  background:var(--grain),linear-gradient(180deg,#1f1814,#15100d);
+  box-shadow:inset 3px 0 0 var(--gold),inset 0 0 0 1px var(--gold-faint),0 0 0 1px #000,0 10px 20px -8px rgba(0,0,0,.6)}
+html[data-theme=parlor] .toast.error{color:#f2b0a6;box-shadow:inset 3px 0 0 var(--red-hi),inset 0 0 0 1px rgba(205,59,47,.3),0 0 0 1px #000,0 10px 20px -8px rgba(0,0,0,.6)}
+html[data-theme=parlor] .toast.success{color:#bfe0c6;box-shadow:inset 3px 0 0 var(--green),inset 0 0 0 1px rgba(63,123,82,.35),0 0 0 1px #000,0 10px 20px -8px rgba(0,0,0,.6)}
+
+/* artist tablet (editor) */
+html[data-theme=parlor] .win{background:var(--grain),var(--surface)}
+html[data-theme=parlor] .wh-title h1{font-family:'Pirata One',serif;font-weight:400;font-size:24px;line-height:1.1}
+
+@media (max-width:1400px){
+  html[data-theme=parlor] .k-panel,html[data-theme=parlor] .k-status{width:380px}
+  html[data-theme=parlor] .board{width:min(560px,50vw)}
+}
+@media (prefers-reduced-motion:reduce){
+  .ks-dot{animation:none}
+  html[data-theme=parlor] .k-neon{animation:none}
+  html[data-theme=parlor] .fl-sheet{transition:none}
+}
+
+/* small red buttons (job tickets, boss card): sign lettering only on the large button */
+html[data-theme=parlor] .board .btn.primary{font-family:'IBM Plex Sans',sans-serif;font-weight:500;font-size:13px;letter-spacing:.2px;text-shadow:none;
+  box-shadow:inset 0 0 0 1px #a8281f,inset 0 0 0 2px rgba(246,226,166,.55),0 1px 0 #000}
+/* "selected" stamp: pressed onto the center of the flash sheet */
+html[data-theme=parlor] .kr.on .fl-p{right:50%;bottom:44%;transform:translate(50%,50%)}
+html[data-theme=parlor] .kr.on .fl-p .stamp{font-size:15px;padding:2px 9px;border-width:2.5px;transform:rotate(-14deg);background:rgba(246,233,205,.75)}
+html[data-theme=parlor] .k-cart{z-index:8}
+html[data-theme=parlor] .k-foot{z-index:9}
+html[data-theme=parlor] .body-detail{color:#5a49b9;opacity:.45}

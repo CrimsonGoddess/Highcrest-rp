@@ -1,0 +1,1 @@
+fingerprint_scanner = {name = "fingerprint_scanner", label = "Fingerprint Scanner", weight = 1200, type = "item", image = "fingerprint_scanner.png", unique = true, useable = true, shouldClose = true, combinable = nil, description = "A fingerprint scanner for identifying fingerprints."},

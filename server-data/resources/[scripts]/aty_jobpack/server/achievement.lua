@@ -1,0 +1,6 @@
+-- Achievements are granted exclusively by server-side logic in helpers.lua
+-- (TriggerAchievementByID / AddAchievementProgress).
+--
+-- The old "addAchievement" callback and the unused AddAchievement() helper were
+-- removed: the callback let any client unlock any achievement (and claim its cash
+-- reward) by calling it with an arbitrary id/progress.

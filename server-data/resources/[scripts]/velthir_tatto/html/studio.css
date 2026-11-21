@@ -1,0 +1,372 @@
+/* =====================================================================
+   STUDIO theme (Config.UI.Theme = 'studio')
+   Idea: today's tattoo artist runs everything from a tablet. The catalog the customer browses,
+   the artist's order panel and the session screen are all apps open on the same studio tablet.
+   Matte black casing, front camera, status bar. The app interior is plain and dark; the accent is
+   the transfer stencil purple, red only for delete and warnings. Dividers are pin dots.
+   Chromium 103: no :has, color-mix or nesting.
+   ===================================================================== */
+.tb-bar{display:none}
+
+html[data-theme=studio]{
+  --accent:#69ffec;
+  --accent-hover:#8affef;
+  --accent-tint:rgba(105,255,236,.15);
+  --accent-line:rgba(105,255,236,.4);
+  --on-accent:#000000;
+  --sunken:#020202;
+  --surface:#070707;
+  --raised:#111111;
+  --hover:#1a1a1a;
+  --rule:rgba(255,255,255,.05);
+  --rule-strong:rgba(255,255,255,.1);
+  --text:#ffffff;
+  --muted:rgba(255,255,255,.6);
+  --faint:rgba(255,255,255,.35);
+  --ok:#35d979;
+  --err:#ff4e4e;
+  --warn:#ffd166;
+  --r:10px;
+  --r-win:18px;
+  --ink-red:#ff4e4e;
+  --print:#ece8e2;
+  --bezel:#000000;
+  --needle:radial-gradient(circle,rgba(255,255,255,.2) 0 1px,rgba(0,0,0,0) 1.4px) 0 50%/6px 3px repeat-x;
+  --shadow:0 30px 60px -18px rgba(0,0,0,.85),0 4px 10px rgba(0,0,0,.4);
+}
+html[data-theme=studio] body{font-variant-numeric:tabular-nums}
+
+/* ---------------------------------------------------------------------
+   TABLET CASING: kiosk (portrait), order panel and session screen (landscape)
+   --------------------------------------------------------------------- */
+html[data-theme=studio] .k-panel,
+html[data-theme=studio] .board,
+html[data-theme=studio] .win{
+  background:var(--surface);
+  border:13px solid var(--bezel);
+  border-radius:30px;
+  overflow:hidden;
+  box-shadow:
+    0 0 0 1px #262626,
+    0 0 0 2.5px #0a0a0a,
+    0 0 0 3.5px rgba(255,255,255,.08),
+    var(--shadow);
+}
+/* front camera */
+html[data-theme=studio] .k-panel::before,
+html[data-theme=studio] .board::before,
+html[data-theme=studio] .win::before{
+  content:'';position:absolute;z-index:20;pointer-events:none;width:6px;height:6px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#3a3a3a,#0a0a0a 60%);box-shadow:0 0 0 1px #111111;
+}
+html[data-theme=studio] .k-panel::before{left:50%;top:-10px;margin-left:-3px}
+html[data-theme=studio] .board::before,
+html[data-theme=studio] .win::before{left:-10px;top:50%;margin-top:-3px}
+/* home indicator line */
+html[data-theme=studio] .k-panel::after,
+html[data-theme=studio] .board::after,
+html[data-theme=studio] .win::after{
+  content:'';position:absolute;z-index:20;left:50%;bottom:6px;width:120px;height:4px;margin-left:-60px;border-radius:3px;background:rgba(255,255,255,.28);pointer-events:none;
+}
+
+/* status bar */
+html[data-theme=studio] .tb-bar{display:flex;align-items:center;flex:none;height:26px;padding:0 18px;font-size:12px;font-weight:600;color:var(--text);position:relative;z-index:4;background:var(--surface)}
+html[data-theme=studio] .tb-time{flex:1}
+html[data-theme=studio] .tb-mid{font-family:'UnifrakturMaguntia',serif;font-weight:400;font-size:14px;color:var(--muted);letter-spacing:.2px}
+html[data-theme=studio] .tb-ic{flex:1;display:flex;justify-content:flex-end;align-items:center;gap:7px;color:var(--text)}
+html[data-theme=studio] .tb-bat{display:inline-block;position:relative;width:22px;height:11px;border:1.4px solid rgba(255,255,255,.55);border-radius:3px;padding:1.2px}
+html[data-theme=studio] .tb-bat::after{content:'';position:absolute;right:-3.5px;top:3px;width:2px;height:3.5px;border-radius:0 1px 1px 0;background:rgba(255,255,255,.55)}
+html[data-theme=studio] .tb-bat i{display:block;height:100%;width:78%;border-radius:1px;background:var(--text)}
+
+/* artist availability indicator: centered in the status bar */
+html[data-theme=studio] .k-neon{display:flex;align-items:center;gap:6px;position:absolute;top:0;left:50%;height:26px;transform:translateX(-50%);z-index:6;pointer-events:none;
+  font-size:0;color:var(--ok)}
+html[data-theme=studio] .k-neon::before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 0 3px rgba(53,217,121,.18),0 0 10px rgba(53,217,121,.6)}
+html[data-theme=studio] .k-neon::after{content:attr(data-label);font-size:11.5px;font-weight:600}
+html[data-theme=studio] .k-neon.off{color:var(--muted)}
+html[data-theme=studio] .k-neon.off::before{box-shadow:none}
+html[data-theme=studio] .k-neon:empty{display:none}
+html[data-theme=studio] .k-panel .tb-mid{visibility:hidden}
+
+/* ---------------------------------------------------------------------
+   KIOSK APP (portrait tablet)
+   --------------------------------------------------------------------- */
+html[data-theme=studio] .k-panel{width:424px;top:2.5vh;bottom:calc(2.5vh + 96px)}
+html[data-theme=studio] .k-head{flex-wrap:wrap;row-gap:2px;padding:10px 16px 12px;border-bottom:0;position:relative}
+html[data-theme=studio] .k-head::after,
+html[data-theme=studio] .bh::after{content:'';position:absolute;left:16px;right:16px;bottom:0;height:3px;background:var(--needle)}
+html[data-theme=studio] .k-sign{display:block;flex:0 0 100%;order:-1;pointer-events:none}
+html[data-theme=studio] .k-sign span{font-family:'UnifrakturMaguntia',serif;font-size:19px;color:var(--text);letter-spacing:.2px}
+html[data-theme=studio] .k-title h1{font-size:22px;font-weight:600;letter-spacing:-.2px;line-height:1.2}
+html[data-theme=studio] .k-title p{font-size:12px;color:var(--faint)}
+html[data-theme=studio] .k-count{font-size:12px;color:var(--faint);align-self:flex-end;padding-bottom:4px}
+html[data-theme=studio] .k-back,
+html[data-theme=studio] .k-x{width:32px;height:32px;border-radius:50%;background:var(--raised);border:0;color:var(--text)}
+html[data-theme=studio] .k-back:hover,
+html[data-theme=studio] .k-x:hover{background:var(--hover)}
+html[data-theme=studio] .k-x::before,html[data-theme=studio] .k-x::after{left:10px;top:15px;width:12px}
+
+/* body map: purple stencil on a drawing-app canvas */
+html[data-theme=studio] #k-map{padding:12px 14px 6px;gap:12px}
+html[data-theme=studio] .body-wrap{position:relative;border-radius:16px;padding:16px 0 10px;
+  background:radial-gradient(circle,rgba(255,255,255,.07) 0 1px,rgba(0,0,0,0) 1.3px) 0 0/14px 14px,radial-gradient(ellipse at 50% 40%,#0b0b0b,#030303 70%);
+  box-shadow:inset 0 0 0 1px var(--rule)}
+html[data-theme=studio] .body-wrap::after{content:attr(data-label);position:absolute;left:14px;top:12px;font-size:11px;font-weight:600;color:var(--faint)}
+html[data-theme=studio] #body-svg{height:min(34vh,320px)}
+html[data-theme=studio] #body-svg .zone>*{fill:rgba(105,255,236,.04);stroke:#69ffec;stroke-width:1.3;transition:fill .15s,stroke .15s}
+html[data-theme=studio] #body-svg .zone.hover>*{fill:rgba(105,255,236,.22);stroke:#b4fff5;stroke-width:1.8}
+html[data-theme=studio] #body-svg .zone.picked>*{fill:rgba(105,255,236,.55);stroke:#fff;stroke-width:1.6}
+html[data-theme=studio] #body-svg .zone.cur>*{stroke:#fff;stroke-width:2}
+html[data-theme=studio] .zone-list{gap:8px}
+html[data-theme=studio] .zl{position:relative;background:var(--raised);border-radius:12px;padding:10px 12px}
+html[data-theme=studio] .zl:hover,html[data-theme=studio] .zl.hover{background:var(--hover)}
+html[data-theme=studio] .zl.cur{box-shadow:inset 0 0 0 1.5px var(--accent)}
+html[data-theme=studio] .zl-n{font-weight:600}
+html[data-theme=studio] .zl-pick{right:8px;top:50%;margin-top:-11px;width:22px;height:22px;line-height:21px;border:0;background:var(--accent);color:#000;font-weight:600}
+html[data-theme=studio] .k-map-actions{padding:0 0 4px}
+html[data-theme=studio] .k-map-actions .btn{background:var(--raised);text-decoration:none;color:var(--text);border-radius:10px}
+
+/* catalog: portfolio grid on the tablet */
+html[data-theme=studio] .k-tools{padding:12px 14px 8px;border-bottom:0}
+html[data-theme=studio] .k-tools input[type=text]{border-radius:12px;padding-left:34px;
+  background:var(--raised) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='none' stroke='%23a3a1ad' stroke-width='1.7' stroke-linecap='round'><circle cx='6' cy='6' r='4.6'/><path d='m9.6 9.6 3.2 3.2'/></svg>") 12px 50% no-repeat}
+html[data-theme=studio] .k-tools .sel-btn{border-radius:12px;background:var(--raised)}
+html[data-theme=studio] .k-list.grid{padding:0 8px;margin:0}
+html[data-theme=studio] .k-list.grid .kr{right:auto;height:128px;padding:5px;display:block;background:none;box-shadow:none;border-radius:0}
+html[data-theme=studio] .k-list.grid .kr:hover,html[data-theme=studio] .k-list.grid .kr.focus{background:none;box-shadow:none}
+html[data-theme=studio] .fl-sheet{position:relative;display:block;height:100%;border-radius:14px;background:var(--raised);overflow:hidden}
+html[data-theme=studio] .k-list.grid .kr:hover .fl-sheet{background:var(--hover)}
+html[data-theme=studio] .k-list.grid .kr.focus .fl-sheet{box-shadow:0 0 0 2px var(--accent),0 8px 20px -6px rgba(105,255,236,.45)}
+html[data-theme=studio] .k-list.grid .kr-pic{position:absolute;left:6px;right:6px;top:6px;bottom:28px;width:auto;height:auto;border-radius:10px;background:var(--print);display:grid;place-items:center;overflow:hidden;padding:0}
+html[data-theme=studio] .k-list.grid .kr-pic img{width:100%;height:100%;object-fit:contain}
+html[data-theme=studio] .k-list.grid .kr-pic.none{background:linear-gradient(135deg,#161616,#0e0e0e)}
+html[data-theme=studio] .k-list.grid .kr-pic.none b{font-weight:600;font-size:15px;color:var(--faint);letter-spacing:1px}
+html[data-theme=studio] .fl-no{position:absolute;left:10px;bottom:8px;font-size:10.5px;color:var(--faint);line-height:1}
+html[data-theme=studio] .fl-p{position:absolute;right:10px;bottom:7px;line-height:1;font-size:12.5px;font-weight:600;color:var(--text)}
+html[data-theme=studio] .kr.on .fl-p{position:absolute;right:auto;left:auto;top:11px;right:11px;bottom:auto}
+html[data-theme=studio] .kr.on .fl-sheet{box-shadow:inset 0 0 0 1.5px var(--accent-line)}
+html[data-theme=studio] .kr.on.focus .fl-sheet{box-shadow:0 0 0 2px var(--accent),0 8px 20px -6px rgba(105,255,236,.45)}
+html[data-theme=studio] .kr.on .fl-no::after{content:'';position:absolute}
+html[data-theme=studio] .fl-own{position:absolute;left:11px;top:11px;font-size:10px;font-weight:600;line-height:1;padding:3px 6px;border-radius:999px;background:rgba(2,2,2,.78);color:var(--ok)}
+
+html[data-theme=studio] .hand{font-family:inherit;font-weight:600;letter-spacing:0}
+html[data-theme=studio] .stamp{display:inline-flex;align-items:center;gap:4px;transform:none;opacity:1;border:0;border-radius:999px;padding:3px 8px 3px 6px;background:var(--accent);color:#000;font-family:inherit;font-style:normal;font-size:10.5px;font-weight:600;line-height:1;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+html[data-theme=studio] .stamp::before{content:'';width:8px;height:4px;border-left:1.6px solid #000;border-bottom:1.6px solid #000;transform:rotate(-45deg) translateY(-1px)}
+
+/* single-column rows (existing tattoos) */
+html[data-theme=studio] .kr-pic{border-radius:8px;background:var(--print)}
+html[data-theme=studio] .kr.focus{box-shadow:inset 0 0 0 1.5px var(--accent);background:var(--raised)}
+html[data-theme=studio] .kr.rm{background:rgba(255,78,78,.1)}
+html[data-theme=studio] .kr.rm .kr-n{color:var(--ink-red);text-decoration:line-through}
+
+/* selected design: bottom sheet */
+html[data-theme=studio] .k-detail{margin:0;border:1px solid var(--rule-strong);border-radius:18px;background:rgba(7,7,7,.94);padding:14px;gap:12px}
+html[data-theme=studio] .kd-pic{width:96px;height:96px;border-radius:12px;background:var(--print)}
+html[data-theme=studio] .kd-pic img{object-fit:contain}
+html[data-theme=studio] .kd-pic.none{background:linear-gradient(135deg,#1a1a1a,#111111);color:var(--faint)}
+html[data-theme=studio] .kd-n{font-size:16px;font-weight:600}
+html[data-theme=studio] .kd-p{font-size:20px;font-weight:600;color:var(--text)}
+html[data-theme=studio] .kd-op{color:var(--muted)}
+
+/* --- controls --- */
+html[data-theme=studio] input[type=text],
+html[data-theme=studio] input[type=number],
+html[data-theme=studio] .sel-btn{border-radius:10px}
+/* ink drop slider */
+html[data-theme=studio] input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(to right,var(--accent) 0,var(--accent) var(--fill,50%),rgba(255,255,255,.1) var(--fill,50%),rgba(255,255,255,.1) 100%)}
+html[data-theme=studio] .k-panel input[type=range]::-webkit-slider-thumb,
+html[data-theme=studio] .board input[type=range]::-webkit-slider-thumb,
+html[data-theme=studio] .win input[type=range]::-webkit-slider-thumb{width:15px;height:15px;margin-top:-6px;border:2px solid #fff;background:var(--accent);border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 2px 6px rgba(0,0,0,.5)}
+
+/* buttons */
+html[data-theme=studio] .btn{border-radius:12px}
+html[data-theme=studio] .btn.primary{font-weight:600;box-shadow:0 6px 16px -6px rgba(105,255,236,.7)}
+html[data-theme=studio] .btn.primary:disabled{box-shadow:none}
+html[data-theme=studio] .btn.danger{color:var(--ink-red)}
+html[data-theme=studio] kbd{border-radius:5px}
+
+/* --- bottom: payment bar --- */
+html[data-theme=studio] .k-foot{border-top:0;padding:14px 14px 20px;position:relative;background:var(--surface)}
+html[data-theme=studio] .k-foot::before{content:'';position:absolute;left:16px;right:16px;top:4px;height:3px;background:var(--needle)}
+html[data-theme=studio] .k-cartbar{border-radius:12px;background:var(--raised);padding:11px 14px;align-items:center}
+html[data-theme=studio] .k-cartbar:hover{background:var(--hover)}
+html[data-theme=studio] .k-cartbar.open{box-shadow:inset 0 0 0 1.5px var(--accent)}
+html[data-theme=studio] .kc-n{font-weight:500}
+html[data-theme=studio] .kc-t{font-size:17px;font-weight:600;color:var(--text)}
+html[data-theme=studio] .k-actions .btn{padding:13px 16px;font-size:15px;border-radius:14px}
+html[data-theme=studio] .k-msg{color:var(--faint);text-align:center}
+
+/* --- order summary: sheet sliding up from the bottom --- */
+html[data-theme=studio] .k-cart{left:0;right:0;top:auto;bottom:0;max-height:calc(100% - 40px);padding:0 0 150px;z-index:8;display:flex;flex-direction:column;
+  background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.55) 30%);}
+html[data-theme=studio] .k-foot{z-index:9}
+html[data-theme=studio] .k-cart-h{background:var(--raised);border-radius:22px 22px 0 0;padding:20px 18px 8px;font-size:17px;font-weight:600;border-bottom:0;position:relative}
+html[data-theme=studio] .k-cart-h::before{content:'';position:absolute;left:50%;top:7px;width:36px;height:4px;margin-left:-18px;border-radius:2px;background:rgba(255,255,255,.2)}
+html[data-theme=studio] .k-cart-lines{flex:0 1 auto;background:var(--raised);padding:4px 18px 16px;gap:0}
+.rc-meta,.rc-sum{display:none}
+html[data-theme=studio] .rc-meta{display:flex;justify-content:space-between;font-size:12px;color:var(--faint);padding:0 0 10px}
+html[data-theme=studio] .rc-sum{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0 0;margin-top:2px;background:var(--needle);background-position:0 0;background-size:6px 3px;background-repeat:repeat-x;font-weight:600}
+html[data-theme=studio] .rc-sum b{font-size:18px;font-weight:600}
+html[data-theme=studio] .k-cart-lines .cl{background:var(--surface);border-radius:12px;margin-bottom:6px}
+
+/* --- queue ticket: digital queue card --- */
+.tk-stub{display:none}
+html[data-theme=studio] .k-status{right:2vh;width:424px;padding:0;gap:0;border:0;border-radius:18px;overflow:hidden;background:var(--surface);
+  box-shadow:0 0 0 1px var(--rule-strong),var(--shadow);
+  -webkit-mask:radial-gradient(circle at 84px 0,#0000 8px,#000 8.5px) top/100% 51% no-repeat,radial-gradient(circle at 84px 100%,#0000 8px,#000 8.5px) bottom/100% 51% no-repeat}
+html[data-theme=studio] #kiosk.left .k-status{right:auto;left:2vh}
+html[data-theme=studio] .tk-stub{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none;width:84px;align-self:stretch;background:var(--accent);color:#000;
+  background-image:linear-gradient(rgba(255,255,255,0),rgba(255,255,255,0)),radial-gradient(circle,rgba(0,0,0,.35) 0 1px,rgba(0,0,0,0) 1.5px);background-size:auto,6px 6px;background-position:0 0,100% 0;background-repeat:no-repeat,repeat-y}
+html[data-theme=studio] .tk-stub small{font-size:10.5px;font-weight:600;opacity:.8;line-height:1}
+html[data-theme=studio] .tk-stub b{font-size:32px;font-weight:700;line-height:1.1}
+html[data-theme=studio] .k-status .tk-body{flex:1;min-width:0;padding:12px 14px}
+html[data-theme=studio] .k-status .ks-t{font-weight:600}
+html[data-theme=studio] .k-status .ks-total{font-size:16px;font-weight:600;padding-right:16px}
+
+/* --- camera control --- */
+html[data-theme=studio] .camdock{background:rgba(7,7,7,.92);border:1px solid var(--rule-strong)}
+html[data-theme=studio] .cd-btn{background:var(--raised);border-radius:50%}
+html[data-theme=studio] .camdock input[type=range]::-webkit-slider-thumb{border-radius:50%;transform:none;width:14px;height:14px;margin-top:-5px;background:#fff;border:0}
+
+/* ---------------------------------------------------------------------
+   ORDER PANEL (landscape tablet: menu on the left, content on the right)
+   --------------------------------------------------------------------- */
+html[data-theme=studio] .board{
+  right:auto;top:50%;left:50%;bottom:auto;
+  width:min(1100px,78vw);height:min(720px,88vh);
+  transform:translate(-50%,-50%);
+  display:grid;
+  grid-template-columns:236px minmax(0,1fr);
+  grid-template-rows:auto auto minmax(0,1fr) auto;
+  grid-template-areas:"bar bar" "bh stats" "tabs body" "foot body";
+}
+html[data-theme=studio] .board>.tb-bar{grid-area:bar;background:var(--sunken)}
+html[data-theme=studio] .board>.bh,
+html[data-theme=studio] .board>.bd-tabs,
+html[data-theme=studio] .board>.bd-foot{background:var(--sunken);border-right:1px solid var(--rule)}
+html[data-theme=studio] .bh{grid-area:bh;flex-wrap:wrap;align-items:flex-start;padding:12px 18px 16px;border-bottom:0;position:relative;row-gap:2px}
+html[data-theme=studio] .board .bh::after{display:none}
+html[data-theme=studio] .bh .k-sign span{font-size:22px}
+html[data-theme=studio] .bh-me{flex:1 1 100%;order:1}
+html[data-theme=studio] .bh-me h1{font-size:15px;font-weight:600}
+html[data-theme=studio] .bh-me p{font-size:12px;color:var(--faint);white-space:normal}
+html[data-theme=studio] .bh .k-x{position:absolute;right:12px;top:10px}
+html[data-theme=studio] .bd-tabs{grid-area:tabs;flex-direction:column;align-items:stretch;gap:2px;padding:8px 12px;border-bottom:0}
+html[data-theme=studio] .bd-tabs button{display:flex;align-items:center;justify-content:space-between;text-align:left;margin:0;padding:10px 12px;border:0;border-radius:10px;font-weight:500;color:var(--muted)}
+html[data-theme=studio] .bd-tabs button:hover{background:var(--raised);color:var(--text)}
+html[data-theme=studio] .bd-tabs button.active{background:var(--accent-tint);color:var(--text);border:0;box-shadow:inset 3px 0 0 var(--accent)}
+html[data-theme=studio] .badge{background:var(--ink-red);color:#000;border:0}
+html[data-theme=studio] .bd-foot{grid-area:foot;flex-direction:column;align-items:stretch;gap:8px;padding:14px 14px 22px;border-top:0}
+html[data-theme=studio] .bd-foot .btn{width:100%}
+html[data-theme=studio] .bd-hint{font-size:11.5px;line-height:1.45}
+html[data-theme=studio] .board .bd-stats{grid-area:stats;display:flex;align-items:flex-start;gap:10px;padding:16px 22px 6px;background:transparent;border:0}
+html[data-theme=studio] .board .bd-stats>div{flex:1;background:var(--raised);border-radius:14px;padding:12px 16px}
+html[data-theme=studio] .board .bd-stats span{font-size:12px;color:var(--faint)}
+html[data-theme=studio] .board .bd-stats b{font-size:22px;font-weight:600;letter-spacing:-.3px}
+html[data-theme=studio] .bd-body{grid-area:body;padding:4px 22px 26px;gap:8px}
+html[data-theme=studio] .bd-h{border-bottom:0;margin-top:16px;padding-bottom:4px;font-size:13px;font-weight:600;color:var(--muted)}
+html[data-theme=studio] .bd-h span{background:var(--raised);border-radius:999px;padding:1px 8px;font-size:11.5px}
+html[data-theme=studio] .board .od{background:var(--raised);border-radius:14px;padding:14px 16px 12px;box-shadow:inset 3px 0 0 var(--faint)}
+html[data-theme=studio] .board .od.mine{box-shadow:inset 3px 0 0 var(--accent),inset 0 0 0 1px var(--accent-line)}
+html[data-theme=studio] .board .od-no{color:var(--faint);font-weight:600}
+html[data-theme=studio] .board .od-who{font-weight:600}
+html[data-theme=studio] .board .od-total{font-weight:600}
+html[data-theme=studio] .board .od-st{min-width:0;font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.06)}
+html[data-theme=studio] .board .od-st.pending{color:var(--warn);background:rgba(255,209,102,.12)}
+html[data-theme=studio] .board .od-st.accepted{color:#b4fff5;background:var(--accent-tint)}
+html[data-theme=studio] .board .od-st.working{color:var(--ok);background:rgba(53,217,121,.12)}
+html[data-theme=studio] .board .od-lines{border-top:3px solid transparent;background:var(--needle);background-position:0 0;background-size:6px 3px;background-repeat:repeat-x;padding-top:9px}
+html[data-theme=studio] .board .tm,
+html[data-theme=studio] .board .hist{background:var(--raised);border-radius:12px}
+html[data-theme=studio] .board .tm.me{box-shadow:inset 0 0 0 1.5px var(--accent-line)}
+html[data-theme=studio] .board .tm-st.idle{color:var(--ok)}
+html[data-theme=studio] .board .tm-st.order,html[data-theme=studio] .board .tm-st.session{color:var(--warn)}
+html[data-theme=studio] .board .tm-st.working{color:#b4fff5}
+html[data-theme=studio] .board .kpi>div,
+html[data-theme=studio] .board .boss-card{background:var(--raised);border-radius:14px;border:0}
+html[data-theme=studio] .board .mg-ex{border-radius:10px;background:var(--surface)}
+html[data-theme=studio] .board .cash-bal b{font-size:26px;font-weight:600}
+
+/* ---------------------------------------------------------------------
+   SESSION SCREEN (artist's tablet): casing and status bar only
+   --------------------------------------------------------------------- */
+html[data-theme=studio] .win .wh{background:var(--surface);padding-top:6px}
+html[data-theme=studio] .win .wh-title h1{font-weight:600}
+html[data-theme=studio] .win .tabs button.active{box-shadow:inset 0 -2px 0 var(--accent)}
+html[data-theme=studio] .win .cat-grid .pic,
+html[data-theme=studio] .win .rm-list .pic{background:var(--print)}
+
+/* ---------------------------------------------------------------------
+   PROCEDURE, OFFER, HUD, NOTIFICATION
+   --------------------------------------------------------------------- */
+html[data-theme=studio] .wcard{border-radius:20px;border:1px solid var(--rule-strong);background:var(--surface)}
+html[data-theme=studio] .wcard .bar>div{background:var(--accent)}
+html[data-theme=studio] .wcard .step.cur{background:var(--accent-tint);color:var(--text)}
+html[data-theme=studio] .game{border-radius:14px}
+html[data-theme=studio] .dial-bg{stroke:rgba(255,255,255,.08)}
+html[data-theme=studio] .dial-arc{stroke:var(--accent)}
+html[data-theme=studio] .dial-needle{stroke:#fff}
+html[data-theme=studio] .dial-hub{fill:#fff}
+html[data-theme=studio] #dial.hit .dial-arc{stroke:var(--ok)}
+html[data-theme=studio] #dial.miss .dial-bg{stroke:rgba(255,78,78,.35)}
+html[data-theme=studio] .modal-card{position:relative;overflow:visible;border-radius:26px;border:11px solid var(--bezel);background:var(--surface);padding:22px;box-shadow:0 0 0 1px #262626,0 0 0 2.5px #0a0a0a,0 0 0 3.5px rgba(255,255,255,.08),var(--shadow)}
+html[data-theme=studio] .modal-card::before{content:'';position:absolute;left:50%;top:-8.5px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#3a3a3a,#0a0a0a 60%)}
+html[data-theme=studio] .modal-card h2{font-size:18px;font-weight:600}
+html[data-theme=studio] .modal-card .offer-line{border-bottom:0;background:var(--needle);background-position:0 100%;background-size:6px 3px;background-repeat:repeat-x}
+html[data-theme=studio] .modal-card .offer-total b{font-size:24px;font-weight:600}
+html[data-theme=studio] #hud{border-radius:16px;border:1px solid var(--rule-strong);background:var(--surface)}
+html[data-theme=studio] .hud-title{font-weight:600}
+html[data-theme=studio] .toast{border-radius:14px;background:var(--raised);border:1px solid var(--rule-strong)}
+html[data-theme=studio] .toast.success{box-shadow:inset 3px 0 0 var(--ok),var(--shadow)}
+html[data-theme=studio] .toast.error{box-shadow:inset 3px 0 0 var(--ink-red),var(--shadow)}
+
+
+/* ---------------------------------------------------------------------
+   BACKGROUND MOTIFS: thin line tattoos on the tablet wallpaper
+   (img/*.svg are white lines; the --veil layer on top reduces them to 6-8%)
+   --------------------------------------------------------------------- */
+html[data-theme=studio]{--veil:rgba(7,7,7,.93);--veil-dark:rgba(2,2,2,.92)}
+html[data-theme=studio] .k-panel{background:
+  linear-gradient(var(--veil),var(--veil)),
+  url(img/swallow.svg) right -34px top 34px/190px auto no-repeat,
+  url(img/rose.svg) left -46px bottom 150px/220px auto no-repeat,
+  url(img/stars.svg) 70% 62%/230px auto no-repeat,
+  var(--surface)}
+html[data-theme=studio] .k-panel>.tb-bar{background:transparent}
+html[data-theme=studio] .k-foot{background:linear-gradient(rgba(7,7,7,.0),var(--surface) 22px)}
+html[data-theme=studio] .bd-body{background:
+  linear-gradient(var(--veil),var(--veil)),
+  url(img/moth.svg) right -50px bottom -30px/320px auto no-repeat,
+  url(img/stars.svg) 30% 92%/260px auto no-repeat,
+  var(--surface)}
+html[data-theme=studio] .board>.bd-tabs{background:
+  linear-gradient(var(--veil-dark),var(--veil-dark)),
+  url(img/rose.svg) center bottom -10px/190px auto no-repeat,
+  var(--sunken)}
+html[data-theme=studio] .board>.bd-foot{background:linear-gradient(var(--veil-dark),var(--veil-dark)),url(img/rose.svg) center top -200px/190px auto no-repeat,var(--sunken)}
+html[data-theme=studio] .win .cart{background:
+  linear-gradient(var(--veil-dark),var(--veil-dark)),
+  url(img/dagger.svg) right -30px bottom 170px/170px auto no-repeat,
+  url(img/swallow.svg) left -40px top 330px/180px auto no-repeat,
+  var(--sunken)}
+html[data-theme=studio] .win .cat-main{background:
+  linear-gradient(var(--veil),var(--veil)),
+  url(img/machine.svg) right -40px bottom -40px/300px auto no-repeat,
+  var(--surface)}
+html[data-theme=studio] .modal-card{background:
+  linear-gradient(var(--veil),var(--veil)),
+  url(img/stars.svg) right -30px top -20px/200px auto no-repeat,
+  var(--surface)}
+html[data-theme=studio] #k-map .body-wrap{background:
+  radial-gradient(circle,rgba(255,255,255,.07) 0 1px,rgba(0,0,0,0) 1.3px) 0 0/14px 14px,
+  radial-gradient(ellipse at 50% 40%,#0b0b0b,#030303 70%)}
+
+@media (max-width:1400px){
+  html[data-theme=studio] .k-panel,html[data-theme=studio] .k-status{width:388px}
+  html[data-theme=studio] .board{width:min(1000px,86vw);grid-template-columns:210px minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  html[data-theme=studio] .fl-sheet{transition:none}
+}
+html[data-theme=studio] .body-detail{color:#a8fff3;opacity:.38}
+html[data-theme=studio] #body-svg .zone>*{stroke-width:1.2}

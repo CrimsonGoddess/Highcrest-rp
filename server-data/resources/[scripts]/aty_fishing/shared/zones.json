@@ -1,0 +1,200 @@
+[
+    {
+        "coordinates": [
+            {
+                "x": -1860.3,
+                "y": -1231.1,
+                "z": 7.6
+            },
+            {
+                "x": -1866.1,
+                "y": -1237.7,
+                "z": 7.9
+            },
+            {
+                "x": -1826.4,
+                "y": -1271,
+                "z": 7.8
+            },
+            {
+                "x": -1801.8,
+                "y": -1241.6,
+                "z": 7.8
+            },
+            {
+                "x": -1803.3,
+                "y": -1240.3,
+                "z": 7.8
+            },
+            {
+                "x": -1826.1,
+                "y": -1267.5,
+                "z": 7.6
+            },
+            {
+                "x": -1862.7,
+                "y": -1236.7,
+                "z": 7.6
+            },
+            {
+                "x": -1858.7,
+                "y": -1232.3,
+                "z": 7.9
+            }
+        ],
+        "isIllegal": false,
+        "showBlip": true,
+        "items": [
+            {
+                "chance": 45,
+                "id": "fish_bass"
+            },
+            {
+                "chance": 40,
+                "id": "fish_mackerel"
+            },
+            {
+                "chance": 35,
+                "id": "fish_salmon"
+            },
+            {
+                "chance": 30,
+                "id": "fish_trout"
+            },
+            {
+                "chance": 25,
+                "id": "fish_cod"
+            },
+            {
+                "chance": 22,
+                "id": "fish_catfish"
+            },
+            {
+                "chance": 20,
+                "id": "fish_pufferfish"
+            },
+            {
+                "chance": 18,
+                "id": "fish_squid"
+            },
+            {
+                "chance": 25,
+                "id": "old_boot"
+            },
+            {
+                "chance": 20,
+                "id": "seaweed"
+            },
+            {
+                "chance": 15,
+                "id": "worm"
+            },
+            {
+                "chance": 6,
+                "id": "fish_tuna"
+            },
+            {
+                "chance": 5,
+                "id": "fish_barracuda"
+            },
+            {
+                "chance": 4,
+                "id": "fish_swordfish"
+            },
+            {
+                "chance": 3,
+                "id": "fish_octopus"
+            },
+            {
+                "chance": 2,
+                "id": "fish_seahorse"
+            },
+            {
+                "chance": 1,
+                "id": "fish_goldfish"
+            },
+            {
+                "chance": 0.8,
+                "id": "fish_marlin"
+            },
+            {
+                "chance": 0.5,
+                "id": "fish_stingray"
+            },
+            {
+                "chance": 0.3,
+                "id": "fish_anglerfish"
+            },
+            {
+                "chance": 0.1,
+                "id": "fish_shark"
+            },
+            {
+                "chance": 0.05,
+                "id": "treasure_chest"
+            }
+        ],
+        "isPublicZone": true,
+        "isBoatAccess": false,
+        "id": "zone_1",
+        "zoneType": "poly",
+        "name": "Fishing Zone",
+        "isDiving": false
+    },
+    {
+        "coordinates": [
+            {
+                "x": 1288.8,
+                "y": 4083.3,
+                "z": 30.2
+            }
+        ],
+        "name": "Diving Zone",
+        "showBlip": true,
+        "radius": 100,
+        "items": [
+            {
+                "chance": 40,
+                "id": "antique_coin"
+            },
+            {
+                "chance": 30,
+                "id": "rusty_anchor"
+            },
+            {
+                "chance": 20,
+                "id": "pearl"
+            },
+            {
+                "chance": 12,
+                "id": "fish_octopus"
+            },
+            {
+                "chance": 10,
+                "id": "fish_squid"
+            },
+            {
+                "chance": 6,
+                "id": "gold_bar"
+            },
+            {
+                "chance": 5,
+                "id": "fish_seahorse"
+            },
+            {
+                "chance": 3,
+                "id": "fish_stingray"
+            },
+            {
+                "chance": 2,
+                "id": "fish_anglerfish"
+            }
+        ],
+        "isPublicZone": false,
+        "isBoatAccess": false,
+        "id": "diving",
+        "isIllegal": false,
+        "zoneType": "circle",
+        "isDiving": true
+    }
+]

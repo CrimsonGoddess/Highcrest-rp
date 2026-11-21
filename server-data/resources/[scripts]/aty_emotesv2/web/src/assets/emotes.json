@@ -1,0 +1,3592 @@
+{
+  "Expressions": {
+    "emotes": {
+      "Grumpy3": ["pose_angry_1", "Grumpy 3"],
+      "Grumpy": ["effort_1"],
+      "Smug": ["mood_smug_1"],
+      "Frustrated": ["mood_frustrated_1"],
+      "Electrocuted": ["electrocuted_1"],
+      "Stressed": ["mood_stressed_1"],
+      "Burning": ["burning_1"],
+      "Crying": ["console_wasnt_fun_end_loop_floyd_facial"],
+      "Dead": ["dead_1"],
+      "Oneeye": ["pose_aiming_1", "One Eye"],
+      "Weird2": ["effort_3", "Weird 2"],
+      "Neverblink": ["pose_normal_1", "Never Blink"],
+      "Weird": ["effort_2"],
+      "Joyful2": ["mood_dancing_low_2", "Joyful 2"],
+      "Excited": ["mood_excited_1"],
+      "Angry": ["mood_angry_1"],
+      "Weird3": ["melee_effort_1", "Weird 3"],
+      "Scheme": ["mood_dancing_high_2"],
+      "Aiming": ["mood_aiming_1"],
+      "Shocked2": ["shocked_2", "Shocked 2"],
+      "Sleeping": ["mood_sleeping_1"],
+      "Sleeping3": ["dead_2", "Sleeping 3"],
+      "Shocked": ["shocked_1"],
+      "Drunk": ["mood_drunk_1"],
+      "Sleeping2": ["dead_1", "Sleeping 2"],
+      "Speculative": ["mood_aiming_1"],
+      "Sulking": ["mood_sulk_1"],
+      "Happy": ["mood_happy_1"],
+      "Joyful": ["mood_dancing_low_1"],
+      "Dumb": ["pose_injured_1"],
+      "Injured": ["mood_injured_1"],
+      "Mouthbreather": ["smoking_hold_1"],
+      "Grumpy2": ["mood_drivefast_1", "Grumpy 2"],
+      "Mouthbreather2": ["smoking_inhale_1", "Mouthbreather 2"]
+    },
+    "name": "Expressions",
+    "description": "Set your expression",
+    "id": "expression"
+  },
+  "PropEmotes": {
+    "emotes": {
+      "smoke2": {
+        "1": "amb@world_human_aa_smoke@male@idle_a",
+        "2": "idle_c",
+        "3": "Smoke 2",
+        "AnimationOptions": {
+          "Prop": "prop_cs_ciggy_01",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "cup": {
+        "1": "amb@world_human_drinking@coffee@male@idle_a",
+        "2": "idle_c",
+        "3": "Cup",
+        "AnimationOptions": {
+          "Prop": "prop_plastic_cup_02",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "box": {
+        "1": "anim@heists@box_carry@",
+        "2": "idle",
+        "3": "Box",
+        "AnimationOptions": {
+          "Prop": "hei_prop_heist_box",
+          "PropBone": 60309,
+          "PropPlacement": [0.025, 0.08, 0.255, -145.0, 290.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "burger": {
+        "1": "mp_player_inteat@burger",
+        "2": "mp_player_int_eat_burger",
+        "3": "Burger",
+        "AnimationOptions": {
+          "PropPlacement": [0.13, 0.05, 0.02, -50.0, 16.0, 60.0],
+          "EmoteMoving": true,
+          "Prop": "prop_cs_burger_01",
+          "PropBone": 18905
+        }
+      },
+      "whiskey": {
+        "1": "amb@world_human_drinking@coffee@male@idle_a",
+        "2": "idle_c",
+        "3": "Whiskey",
+        "AnimationOptions": {
+          "Prop": "prop_drink_whisky",
+          "PropBone": 28422,
+          "PropPlacement": [0.01, -0.01, -0.06, 0.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "bong": {
+        "1": "anim@safehouse@bong",
+        "2": "bong_stage3",
+        "3": "Bong",
+        "AnimationOptions": {
+          "PropPlacement": [0.1, -0.25, 0.0, 95.0, 190.0, 180.0],
+          "Prop": "hei_heist_sh_bong_01",
+          "PropBone": 18905
+        }
+      },
+      "rose": {
+        "1": "anim@heists@humane_labs@finale@keycards",
+        "2": "ped_a_enter_loop",
+        "3": "Rose",
+        "AnimationOptions": {
+          "Prop": "prop_single_rose",
+          "PropBone": 18905,
+          "PropPlacement": [0.13, 0.15, 0.0, -100.0, 0.0, -20.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "notepad": {
+        "1": "missheistdockssetup1clipboard@base",
+        "2": "base",
+        "3": "Notepad",
+        "AnimationOptions": {
+          "SecondPropPlacement": [0.11, -0.02, 0.001, -120.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "Prop": "prop_notepad_01",
+          "PropBone": 18905,
+          "PropPlacement": [0.1, 0.02, 0.05, 10.0, 0.0, 0.0],
+          "SecondProp": "prop_pencil_01",
+          "SecondPropBone": 58866,
+          "EmoteLoop": true
+        }
+      },
+      "egobar": {
+        "1": "mp_player_inteat@burger",
+        "2": "mp_player_int_eat_burger",
+        "3": "Ego Bar",
+        "AnimationOptions": {
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "Prop": "prop_choc_ego",
+          "PropBone": 60309
+        }
+      },
+      "cig": {
+        "1": "amb@world_human_smoking@male@male_a@enter",
+        "2": "enter",
+        "3": "Cig",
+        "AnimationOptions": {
+          "Prop": "prop_amb_ciggy_01",
+          "PropBone": 47419,
+          "PropPlacement": [0.015, -0.009, 0.003, 55.0, 0.0, 110.0],
+          "EmoteDuration": 2600,
+          "EmoteMoving": true
+        }
+      },
+      "clean2": {
+        "1": "amb@world_human_maid_clean@",
+        "2": "base",
+        "3": "Clean 2",
+        "AnimationOptions": {
+          "Prop": "prop_sponge_01",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, 0.0, -0.01, 90.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "umbrella": {
+        "1": "amb@world_human_drinking@coffee@male@base",
+        "2": "base",
+        "3": "Umbrella",
+        "AnimationOptions": {
+          "Prop": "p_amb_brolly_01",
+          "PropBone": 57005,
+          "PropPlacement": [0.15, 0.005, 0.0, 87.0, -20.0, 180.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "teddy": {
+        "1": "impexp_int-0",
+        "2": "mp_m_waremech_01_dual-0",
+        "3": "Teddy",
+        "AnimationOptions": {
+          "Prop": "v_ilev_mr_rasberryclean",
+          "PropBone": 24817,
+          "PropPlacement": [-0.2, 0.46, -0.016, -180.0, -90.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "smoke4": {
+        "1": "amb@world_human_smoking@female@idle_a",
+        "2": "idle_b",
+        "3": "Smoke 4",
+        "AnimationOptions": {
+          "Prop": "prop_cs_ciggy_01",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "backpack": {
+        "1": "move_p_m_zero_rucksack",
+        "2": "idle",
+        "3": "Backpack",
+        "AnimationOptions": {
+          "Prop": "p_michael_backpack_s",
+          "PropBone": 24818,
+          "PropPlacement": [0.07, -0.11, -0.05, 0.0, 90.0, 175.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "brief3": {
+        "1": "missheistdocksprep1hold_cellphone",
+        "2": "static",
+        "3": "Brief 3",
+        "AnimationOptions": {
+          "Prop": "prop_ld_case_01",
+          "PropBone": 57005,
+          "PropPlacement": [0.1, 0.0, 0.0, 0.0, 280.0, 53.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "clean": {
+        "1": "timetable@floyd@clean_kitchen@base",
+        "2": "base",
+        "3": "Clean",
+        "AnimationOptions": {
+          "Prop": "prop_sponge_01",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, 0.0, -0.01, 90.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "suitcase": {
+        "1": "missheistdocksprep1hold_cellphone",
+        "2": "static",
+        "3": "Suitcase",
+        "AnimationOptions": {
+          "Prop": "prop_ld_suitcase_01",
+          "PropBone": 57005,
+          "PropPlacement": [0.39, 0.0, 0.0, 0.0, 266.0, 60.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "map": {
+        "1": "amb@world_human_tourist_map@male@base",
+        "2": "base",
+        "3": "Map",
+        "AnimationOptions": {
+          "Prop": "prop_tourist_map_01",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "smoke3": {
+        "1": "amb@world_human_aa_smoke@male@idle_a",
+        "2": "idle_b",
+        "3": "Smoke 3",
+        "AnimationOptions": {
+          "Prop": "prop_cs_ciggy_01",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "phonecall": {
+        "1": "cellphone@",
+        "2": "cellphone_call_listen_base",
+        "3": "Phone Call",
+        "AnimationOptions": {
+          "Prop": "prop_npc_phone_02",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "makeitrain": {
+        "1": "anim@mp_player_intupperraining_cash",
+        "2": "idle_a",
+        "3": "Make It Rain",
+        "AnimationOptions": {
+          "Prop": "prop_anim_cash_pile_01",
+          "PtfxWait": 500,
+          "PropPlacement": [0.0, 0.0, 0.0, 180.0, 0.0, 70.0],
+          "PtfxAsset": "scr_xs_celebration",
+          "PropBone": 60309,
+          "EmoteMoving": true,
+          "PtfxName": "scr_xs_money_rain",
+          "PtfxPlacement": [0.0, 0.0, -0.09, -80.0, 0.0, 0.0, 1.0],
+          "EmoteLoop": true
+        }
+      },
+      "suitcase2": {
+        "1": "missheistdocksprep1hold_cellphone",
+        "2": "static",
+        "3": "Suitcase 2",
+        "AnimationOptions": {
+          "Prop": "prop_security_case_01",
+          "PropBone": 57005,
+          "PropPlacement": [0.1, 0.0, 0.0, 0.0, 280.0, 53.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "guitar": {
+        "1": "amb@world_human_musician@guitar@male@idle_a",
+        "2": "idle_b",
+        "3": "Guitar",
+        "AnimationOptions": {
+          "Prop": "prop_acc_guitar_01",
+          "PropBone": 24818,
+          "PropPlacement": [-0.1, 0.31, 0.1, 0.0, 20.0, 150.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "guitarelectric2": {
+        "1": "amb@world_human_musician@guitar@male@idle_a",
+        "2": "idle_b",
+        "3": "Guitar Electric 2",
+        "AnimationOptions": {
+          "Prop": "prop_el_guitar_03",
+          "PropBone": 24818,
+          "PropPlacement": [-0.1, 0.31, 0.1, 0.0, 20.0, 150.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "tablet2": {
+        "1": "amb@code_human_in_bus_passenger_idles@female@tablet@idle_a",
+        "2": "idle_a",
+        "3": "Tablet 2",
+        "AnimationOptions": {
+          "Prop": "prop_cs_tablet",
+          "PropBone": 28422,
+          "PropPlacement": [-0.05, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "mugshot": {
+        "1": "mp_character_creation@customise@male_a",
+        "2": "loop",
+        "3": "Mugshot",
+        "AnimationOptions": {
+          "Prop": "prop_police_id_board",
+          "PropBone": 58868,
+          "PropPlacement": [0.12, 0.24, 0.0, 5.0, 0.0, 70.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "tablet": {
+        "1": "amb@world_human_tourist_map@male@base",
+        "2": "base",
+        "3": "Tablet",
+        "AnimationOptions": {
+          "Prop": "prop_cs_tablet",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, -0.03, 0.0, 20.0, -90.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "camera": {
+        "1": "amb@world_human_paparazzi@male@base",
+        "2": "base",
+        "3": "Camera",
+        "AnimationOptions": {
+          "Prop": "prop_pap_camera_01",
+          "PtfxWait": 200,
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "PtfxAsset": "scr_bike_business",
+          "PropBone": 28422,
+          "EmoteMoving": true,
+          "PtfxName": "scr_bike_cfid_camera_flash",
+          "PtfxPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0],
+          "EmoteLoop": true
+        }
+      },
+      "wine": {
+        "1": "anim@heists@humane_labs@finale@keycards",
+        "2": "ped_a_enter_loop",
+        "3": "Wine",
+        "AnimationOptions": {
+          "Prop": "prop_drink_redwine",
+          "PropBone": 18905,
+          "PropPlacement": [0.1, -0.03, 0.03, -100.0, 0.0, -10.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "sandwich": {
+        "1": "mp_player_inteat@burger",
+        "2": "mp_player_int_eat_burger",
+        "3": "Sandwich",
+        "AnimationOptions": {
+          "PropPlacement": [0.13, 0.05, 0.02, -50.0, 16.0, 60.0],
+          "EmoteMoving": true,
+          "Prop": "prop_sandwich_01",
+          "PropBone": 18905
+        }
+      },
+      "joint": {
+        "1": "amb@world_human_smoking@male@male_a@enter",
+        "2": "enter",
+        "3": "Joint",
+        "AnimationOptions": {
+          "Prop": "p_cs_joint_02",
+          "PropBone": 47419,
+          "PropPlacement": [0.015, -0.009, 0.003, 55.0, 0.0, 110.0],
+          "EmoteDuration": 2600,
+          "EmoteMoving": true
+        }
+      },
+      "champagnespray": {
+        "1": "anim@mp_player_intupperspray_champagne",
+        "2": "idle_a",
+        "3": "Champagne Spray",
+        "AnimationOptions": {
+          "Prop": "ba_prop_battle_champ_open",
+          "PtfxWait": 500,
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "PtfxAsset": "scr_ba_club",
+          "PropBone": 28422,
+          "EmoteMoving": true,
+          "PtfxName": "scr_ba_club_champagne_spray",
+          "PtfxPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteLoop": true
+        }
+      },
+      "beg": {
+        "1": "amb@world_human_bum_freeway@male@base",
+        "2": "base",
+        "3": "Beg",
+        "AnimationOptions": {
+          "Prop": "prop_beggers_sign_03",
+          "PropBone": 58868,
+          "PropPlacement": [0.19, 0.18, 0.0, 5.0, 0.0, 40.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "phone": {
+        "1": "cellphone@",
+        "2": "cellphone_text_read_base",
+        "3": "Phone",
+        "AnimationOptions": {
+          "Prop": "prop_npc_phone_02",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "clipboard": {
+        "1": "missfam4",
+        "2": "base",
+        "3": "Clipboard",
+        "AnimationOptions": {
+          "Prop": "p_amb_clipboard_01",
+          "PropBone": 36029,
+          "PropPlacement": [0.16, 0.08, 0.1, -130.0, -50.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "coffee": {
+        "1": "amb@world_human_drinking@coffee@male@idle_a",
+        "2": "idle_c",
+        "3": "Coffee",
+        "AnimationOptions": {
+          "Prop": "p_amb_coffeecup_01",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "book": {
+        "1": "cellphone@",
+        "2": "cellphone_text_read_base",
+        "3": "Book",
+        "AnimationOptions": {
+          "Prop": "prop_novel_01",
+          "PropBone": 6286,
+          "PropPlacement": [0.15, 0.03, -0.065, 0.0, 180.0, 90.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "flute": {
+        "1": "anim@heists@humane_labs@finale@keycards",
+        "2": "ped_a_enter_loop",
+        "3": "Flute",
+        "AnimationOptions": {
+          "Prop": "prop_champ_flute",
+          "PropBone": 18905,
+          "PropPlacement": [0.1, -0.03, 0.03, -100.0, 0.0, -10.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "soda": {
+        "1": "amb@world_human_drinking@coffee@male@idle_a",
+        "2": "idle_c",
+        "3": "Soda",
+        "AnimationOptions": {
+          "Prop": "prop_ecola_can",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 130.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "cigar": {
+        "1": "amb@world_human_smoking@male@male_a@enter",
+        "2": "enter",
+        "3": "Cigar",
+        "AnimationOptions": {
+          "Prop": "prop_cigar_02",
+          "PropBone": 47419,
+          "PropPlacement": [0.01, 0.0, 0.0, 50.0, 0.0, -80.0],
+          "EmoteDuration": 2600,
+          "EmoteMoving": true
+        }
+      },
+      "guitarelectric": {
+        "1": "amb@world_human_musician@guitar@male@idle_a",
+        "2": "idle_b",
+        "3": "Guitar Electric",
+        "AnimationOptions": {
+          "Prop": "prop_el_guitar_01",
+          "PropBone": 24818,
+          "PropPlacement": [-0.1, 0.31, 0.1, 0.0, 20.0, 150.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "champagne": {
+        "1": "anim@heists@humane_labs@finale@keycards",
+        "2": "ped_a_enter_loop",
+        "3": "Champagne",
+        "AnimationOptions": {
+          "Prop": "prop_drink_champ",
+          "PropBone": 18905,
+          "PropPlacement": [0.1, -0.03, 0.03, -100.0, 0.0, -10.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "beer": {
+        "1": "amb@world_human_drinking@coffee@male@idle_a",
+        "2": "idle_c",
+        "3": "Beer",
+        "AnimationOptions": {
+          "Prop": "prop_amb_beer_bottle",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "bouquet": {
+        "1": "impexp_int-0",
+        "2": "mp_m_waremech_01_dual-0",
+        "3": "Bouquet",
+        "AnimationOptions": {
+          "Prop": "prop_snow_flower_02",
+          "PropBone": 24817,
+          "PropPlacement": [-0.29, 0.4, -0.02, -90.0, -90.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "guitar2": {
+        "1": "switch@trevor@guitar_beatdown",
+        "2": "001370_02_trvs_8_guitar_beatdown_idle_busker",
+        "3": "Guitar 2",
+        "AnimationOptions": {
+          "Prop": "prop_acc_guitar_01",
+          "PropBone": 24818,
+          "PropPlacement": [-0.05, 0.31, 0.1, 0.0, 20.0, 150.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "donut": {
+        "1": "mp_player_inteat@burger",
+        "2": "mp_player_int_eat_burger",
+        "3": "Donut",
+        "AnimationOptions": {
+          "PropPlacement": [0.13, 0.05, 0.02, -50.0, 16.0, 60.0],
+          "EmoteMoving": true,
+          "Prop": "prop_amb_donut",
+          "PropBone": 18905
+        }
+      },
+      "cigar2": {
+        "1": "amb@world_human_smoking@male@male_a@enter",
+        "2": "enter",
+        "3": "Cigar 2",
+        "AnimationOptions": {
+          "Prop": "prop_cigar_01",
+          "PropBone": 47419,
+          "PropPlacement": [0.01, 0.0, 0.0, 50.0, 0.0, -80.0],
+          "EmoteDuration": 2600,
+          "EmoteMoving": true
+        }
+      }
+    },
+    "name": "Prop Emotes",
+    "description": "Play a prop emote",
+    "id": "prop_emote"
+  },
+  "Dances": {
+    "emotes": {
+      "danceslow3": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@female@var_a@",
+        "2": "low_center_down",
+        "3": "Dance Slow 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancesilly7": {
+        "1": "anim@amb@casino@mini@dance@dance_solo@female@var_b@",
+        "2": "high_center",
+        "3": "Dance Silly 7",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancef6": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@female@var_a@",
+        "2": "high_center_up",
+        "3": "Dance F6",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancesilly": {
+        "1": "special_ped@mountain_dancer@monologue_3@monologue_3a",
+        "2": "mnt_dnc_buttwag",
+        "3": "Dance Silly",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "danceshy": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@male@var_a@",
+        "2": "low_center",
+        "3": "Dance Shy",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancesilly8": {
+        "1": "anim@mp_player_intcelebrationfemale@the_woogie",
+        "2": "the_woogie",
+        "3": "Dance Silly 8",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancef5": {
+        "1": "anim@amb@nightclub@dancers@crowddance_facedj@hi_intensity",
+        "2": "hi_dance_facedj_09_v2_female^3",
+        "3": "Dance F5",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dance3": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@male@var_a@",
+        "2": "high_center",
+        "3": "Dance 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dance4": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@male@var_b@",
+        "2": "high_center_up",
+        "3": "Dance 4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "danceslow2": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@female@var_a@",
+        "2": "low_center",
+        "3": "Dance Slow 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancef3": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@female@var_a@",
+        "2": "high_center_up",
+        "3": "Dance F3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dance6": {
+        "1": "misschinese2_crystalmazemcs1_cs",
+        "2": "dance_loop_tao",
+        "3": "Dance 6",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "danceglowstick2": {
+        "1": "anim@amb@nightclub@lazlow@hi_railing@",
+        "2": "ambclub_12_mi_hi_bootyshake_laz",
+        "3": "Dance Glowsticks 2",
+        "AnimationOptions": {
+          "SecondPropPlacement": [0.07, 0.09, 0.0, -120.0, -20.0],
+          "Prop": "ba_prop_battle_glowstick_01",
+          "PropBone": 28422,
+          "PropPlacement": [0.07, 0.14, 0.0, -80.0, 20.0],
+          "SecondProp": "ba_prop_battle_glowstick_01",
+          "SecondPropBone": 60309,
+          "EmoteLoop": true
+        }
+      },
+      "danceupper2": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@female@var_b@",
+        "2": "high_center_up",
+        "3": "Dance Upper 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "danceupper": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@female@var_b@",
+        "2": "high_center",
+        "3": "Dance Upper",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "dancesilly6": {
+        "1": "timetable@tracy@ig_8@idle_b",
+        "2": "idle_d",
+        "3": "Dance Silly 6",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancehorse3": {
+        "1": "anim@amb@nightclub@lazlow@hi_dancefloor@",
+        "2": "dancecrowd_li_11_hu_shimmy_laz",
+        "3": "Dance Horse 3",
+        "AnimationOptions": {
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteLoop": true,
+          "Prop": "ba_prop_battle_hobby_horse",
+          "PropBone": 28422
+        }
+      },
+      "danceshy2": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@female@var_b@",
+        "2": "low_center_down",
+        "3": "Dance Shy 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancef4": {
+        "1": "anim@amb@nightclub@dancers@crowddance_facedj@hi_intensity",
+        "2": "hi_dance_facedj_09_v2_female^1",
+        "3": "Dance F4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dance9": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@female@var_a@",
+        "2": "med_center_up",
+        "3": "Dance 9",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "danceslow4": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@female@var_b@",
+        "2": "low_center",
+        "3": "Dance Slow 4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dance7": {
+        "1": "misschinese2_crystalmazemcs1_ig",
+        "2": "dance_loop_tao",
+        "3": "Dance 7",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancehorse": {
+        "1": "anim@amb@nightclub@lazlow@hi_dancefloor@",
+        "2": "dancecrowd_li_15_handup_laz",
+        "3": "Dance Horse",
+        "AnimationOptions": {
+          "Prop": "ba_prop_battle_hobby_horse",
+          "PropBone": 28422,
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "dance8": {
+        "1": "missfbi3_sniping",
+        "2": "dance_m_default",
+        "3": "Dance 8",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancesilly9": {
+        "1": "rcmnigel1bnmt_1b",
+        "2": "dance_loop_tyler",
+        "3": "Dance Silly 9",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dance5": {
+        "1": "anim@amb@casino@mini@dance@dance_solo@female@var_a@",
+        "2": "med_center",
+        "3": "Dance 5",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancehorse2": {
+        "1": "anim@amb@nightclub@lazlow@hi_dancefloor@",
+        "2": "crowddance_hi_11_handup_laz",
+        "3": "Dance Horse 2",
+        "AnimationOptions": {
+          "PropPlacement": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+          "EmoteLoop": true,
+          "Prop": "ba_prop_battle_hobby_horse",
+          "PropBone": 28422
+        }
+      },
+      "dancesilly5": {
+        "1": "timetable@tracy@ig_5@idle_a",
+        "2": "idle_a",
+        "3": "Dance Silly 5",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancef2": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@female@var_a@",
+        "2": "high_center",
+        "3": "Dance F2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancesilly3": {
+        "1": "move_clown@p_m_two_idles@",
+        "2": "fidget_short_dance",
+        "3": "Dance Silly 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancesilly4": {
+        "1": "anim@amb@nightclub@lazlow@hi_podium@",
+        "2": "danceidle_hi_11_buttwiggle_b_laz",
+        "3": "Dance Silly 4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dancesilly2": {
+        "1": "move_clown@p_m_zero_idles@",
+        "2": "fidget_short_dance",
+        "3": "Dance Silly 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "danceglowstick3": {
+        "1": "anim@amb@nightclub@lazlow@hi_railing@",
+        "2": "ambclub_09_mi_hi_bellydancer_laz",
+        "3": "Dance Glowsticks 3",
+        "AnimationOptions": {
+          "SecondPropPlacement": [0.07, 0.09, 0.0, -120.0, -20.0],
+          "Prop": "ba_prop_battle_glowstick_01",
+          "PropBone": 28422,
+          "PropPlacement": [0.07, 0.14, 0.0, -80.0, 20.0],
+          "SecondProp": "ba_prop_battle_glowstick_01",
+          "SecondPropBone": 60309,
+          "EmoteLoop": true
+        }
+      },
+      "danceglowstick": {
+        "1": "anim@amb@nightclub@lazlow@hi_railing@",
+        "2": "ambclub_13_mi_hi_sexualgriding_laz",
+        "3": "Dance Glowsticks",
+        "AnimationOptions": {
+          "SecondPropPlacement": [0.07, 0.09, 0.0, -120.0, -20.0],
+          "EmoteMoving": true,
+          "Prop": "ba_prop_battle_glowstick_01",
+          "PropBone": 28422,
+          "PropPlacement": [0.07, 0.14, 0.0, -80.0, 20.0],
+          "SecondProp": "ba_prop_battle_glowstick_01",
+          "SecondPropBone": 60309,
+          "EmoteLoop": true
+        }
+      },
+      "dancef": {
+        "1": "anim@amb@nightclub@dancers@solomun_entourage@",
+        "2": "mi_dance_facedj_17_v1_female^1",
+        "3": "Dance F",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "danceslow": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@male@var_b@",
+        "2": "low_center",
+        "3": "Dance Slow",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dance2": {
+        "1": "anim@amb@nightclub@mini@dance@dance_solo@male@var_b@",
+        "2": "high_center_down",
+        "3": "Dance 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "dance": {
+        "1": "anim@amb@nightclub@dancers@podium_dancers@",
+        "2": "hi_dance_facedj_17_v2_male^5",
+        "3": "Dance",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      }
+    },
+    "name": "Dances",
+    "description": "Play dance emote",
+    "id": "dance_emote"
+  },
+  "Shared": {
+    "emotes": {
+      "hug": {
+        "1": "mp_ped_interaction",
+        "2": "kisses_guy_a",
+        "3": "Hug",
+        "4": "hug2",
+        "AnimationOptions": {
+          "EmoteMoving": false,
+          "SyncOffsetFront": 1.05,
+          "EmoteDuration": 5000
+        }
+      },
+      "headbutt": [
+        "melee@unarmed@streamed_variations",
+        "plyr_takedown_front_headbutt",
+        "Headbutt",
+        "headbutted"
+      ],
+      "slap": {
+        "1": "melee@unarmed@streamed_variations",
+        "2": "plyr_takedown_front_slap",
+        "3": "Slap",
+        "4": "slapped",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 2000,
+          "EmoteLoop": true
+        }
+      },
+      "handshake": {
+        "1": "mp_ped_interaction",
+        "2": "handshake_guy_a",
+        "3": "Handshake",
+        "4": "handshake2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "SyncOffsetFront": 0.9,
+          "EmoteDuration": 3000
+        }
+      },
+      "hug2": {
+        "1": "mp_ped_interaction",
+        "2": "kisses_guy_b",
+        "3": "Hug 2",
+        "4": "hug",
+        "AnimationOptions": {
+          "EmoteMoving": false,
+          "SyncOffsetFront": 1.13,
+          "EmoteDuration": 5000
+        }
+      },
+      "stickup": {
+        "1": "random@countryside_gang_fight",
+        "2": "biker_02_stickup_loop",
+        "3": "Stick Up",
+        "4": "stickupscared",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "punch": [
+        "melee@unarmed@streamed_variations",
+        "plyr_takedown_rear_lefthook",
+        "Punch",
+        "punched"
+      ],
+      "baseballthrow": [
+        "anim@arena@celeb@flat@paired@no_props@",
+        "baseball_a_player_b",
+        "Baseball Throw",
+        "baseball"
+      ],
+      "give": {
+        "1": "mp_common",
+        "2": "givetake1_a",
+        "3": "Give",
+        "4": "give2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 2000
+        }
+      },
+      "slapped": [
+        "melee@unarmed@streamed_variations",
+        "victim_takedown_front_slap",
+        "Slapped",
+        "slap"
+      ],
+      "baseball": [
+        "anim@arena@celeb@flat@paired@no_props@",
+        "baseball_a_player_a",
+        "Baseball",
+        "baseballthrow"
+      ],
+      "slap2": {
+        "1": "melee@unarmed@streamed_variations",
+        "2": "plyr_takedown_front_backslap",
+        "3": "Slap 2",
+        "4": "slapped2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 2000,
+          "EmoteLoop": true
+        }
+      },
+      "headbutted": [
+        "melee@unarmed@streamed_variations",
+        "victim_takedown_front_headbutt",
+        "Headbutted",
+        "headbutt"
+      ],
+      "handshake2": {
+        "1": "mp_ped_interaction",
+        "2": "handshake_guy_b",
+        "3": "Handshake 2",
+        "4": "handshake",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 3000
+        }
+      },
+      "punched": [
+        "melee@unarmed@streamed_variations",
+        "victim_takedown_front_cross_r",
+        "Punched",
+        "punch"
+      ],
+      "stickupscared": {
+        "1": "missminuteman_1ig_2",
+        "2": "handsup_base",
+        "3": "Stickup Scared",
+        "4": "stickup",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "slapped2": [
+        "melee@unarmed@streamed_variations",
+        "victim_takedown_front_backslap",
+        "Slapped 2",
+        "slap2"
+      ],
+      "give2": {
+        "1": "mp_common",
+        "2": "givetake1_b",
+        "3": "Give 2",
+        "4": "give",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 2000
+        }
+      },
+      "bro": {
+        "1": "mp_ped_interaction",
+        "2": "hugs_guy_a",
+        "3": "Bro",
+        "4": "bro2",
+        "AnimationOptions": {
+          "SyncOffsetFront": 1.14
+        }
+      },
+      "bro2": {
+        "1": "mp_ped_interaction",
+        "2": "hugs_guy_b",
+        "3": "Bro 2",
+        "4": "bro",
+        "AnimationOptions": {
+          "SyncOffsetFront": 1.14
+        }
+      }
+    },
+    "name": "Shared",
+    "description": "Play emote with other players",
+    "id": "shared_emote"
+  },
+  "Emotes": {
+    "emotes": {
+      "wait9": {
+        "1": "rcmjosh2",
+        "2": "josh_2_intp1_base",
+        "3": "Wait 9",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "leanbar2": {
+        "1": "amb@prop_human_bum_shopping_cart@male@idle_a",
+        "2": "idle_c",
+        "3": "Lean Bar 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "cop": ["Scenario", "WORLD_HUMAN_COP_IDLES", "Cop"],
+      "wait3": {
+        "1": "amb@world_human_hang_out_street@female_hold_arm@idle_a",
+        "2": "idle_a",
+        "3": "Wait 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "slap": {
+        "1": "melee@unarmed@streamed_variations",
+        "2": "plyr_takedown_front_slap",
+        "3": "Slap",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 2000,
+          "EmoteLoop": true
+        }
+      },
+      "superhero2": {
+        "1": "rcmbarry",
+        "2": "base",
+        "3": "Superhero 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "finger": {
+        "1": "anim@mp_player_intselfiethe_bird",
+        "2": "idle_a",
+        "3": "Finger",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "statue3": {
+        "1": "club_intro2-0",
+        "2": "csb_englishdave_dual-0",
+        "3": "Statue 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "surrender": {
+        "1": "random@arrests@busted",
+        "2": "idle_a",
+        "3": "Surrender",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "adjust": {
+        "1": "missmic4",
+        "2": "michael_tux_fidget",
+        "3": "Adjust",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 4000
+        }
+      },
+      "clap": {
+        "1": "amb@world_human_cheering@male_a",
+        "2": "base",
+        "3": "Clap",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "wait4": {
+        "1": "amb@world_human_hang_out_street@Female_arm_side@idle_a",
+        "2": "idle_a",
+        "3": "Wait 4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "petting": {
+        "1": "creatures@rottweiler@tricks@",
+        "2": "petting_franklin",
+        "3": "Petting",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "think": {
+        "1": "misscarsteal4@aliens",
+        "2": "rehearsal_base_idle_director",
+        "3": "Think",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "flip": ["anim@arena@celeb@flat@solo@no_props@", "flip_a_player_a", "Flip"],
+      "clapangry": {
+        "1": "anim@arena@celeb@flat@solo@no_props@",
+        "2": "angry_clap_a_player_a",
+        "3": "Clap Angry",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "crossarms6": {
+        "1": "random@shop_gunstore",
+        "2": "_idle",
+        "3": "Crossarms 6",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "pushup": {
+        "1": "amb@world_human_push_ups@male@idle_a",
+        "2": "idle_d",
+        "3": "Pushup",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "idle2": {
+        "1": "anim@heists@heist_corona@team_idles@female_a",
+        "2": "idle",
+        "3": "Idle 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "whistle2": {
+        "1": "rcmnigel1c",
+        "2": "hailing_whistle_waive_a",
+        "3": "Whistle 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 2000
+        }
+      },
+      "no": {
+        "1": "anim@heists@ornate_bank@chat_manager",
+        "2": "fail",
+        "3": "No",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "wait7": {
+        "1": "rcmnigel1cnmt_1c",
+        "2": "base",
+        "3": "Wait 7",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "bow2": {
+        "1": "anim@arena@celeb@podium@no_prop@",
+        "2": "regal_a_1st",
+        "3": "Bow 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "sleep": {
+        "1": "timetable@tracy@sleep@",
+        "2": "idle_c",
+        "3": "Sleep",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "leanhigh2": {
+        "1": "anim@mp_ferris_wheel",
+        "2": "idle_a_player_two",
+        "3": "Lean High 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "t2": {
+        "1": "mp_sleep",
+        "2": "bind_pose_180",
+        "3": "T 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "jazzhands": {
+        "1": "anim@mp_player_intcelebrationfemale@jazz_hands",
+        "2": "jazz_hands",
+        "3": "Jazzhands",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 6000
+        }
+      },
+      "guard": ["Scenario", "WORLD_HUMAN_GUARD_STAND", "Guard"],
+      "keyfob": {
+        "1": "anim@mp_player_intmenu@key_fob@",
+        "2": "fob_click",
+        "3": "Key Fob",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 1000,
+          "EmoteLoop": false
+        }
+      },
+      "crossarms2": {
+        "1": "amb@world_human_hang_out_street@male_c@idle_a",
+        "2": "idle_b",
+        "3": "Crossarms 2",
+        "AnimationOptions": {
+          "EmoteMoving": true
+        }
+      },
+      "think3": {
+        "1": "timetable@tracy@ig_8@base",
+        "2": "base",
+        "3": "Think 3",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "lean5": {
+        "1": "amb@world_human_leaning@male@wall@back@hands_together@idle_b",
+        "2": "idle_b",
+        "3": "Lean 5",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "inspect": ["random@train_tracks", "idle_e", "Inspect"],
+      "meditate3": {
+        "1": "rcmepsilonism3",
+        "2": "base_loop",
+        "3": "Meditiate 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "idle6": {
+        "1": "anim@mp_corona_idles@male_c@idle_a",
+        "2": "idle_a",
+        "3": "Idle 6",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "fallover2": ["mp_suicide", "pistol", "Fall Over 2"],
+      "hug": ["mp_ped_interaction", "kisses_guy_a", "Hug"],
+      "threaten": {
+        "1": "random@atmrobberygen",
+        "2": "b_atm_mugging",
+        "3": "Threaten",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "drink": {
+        "1": "mp_player_inteat@pnq",
+        "2": "loop",
+        "3": "Drink",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 2500
+        }
+      },
+      "leanhigh": {
+        "1": "anim@mp_ferris_wheel",
+        "2": "idle_a_player_one",
+        "3": "Lean High",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "fightme2": ["anim@deathmatch_intros@unarmed", "intro_male_unarmed_e", "Fight Me 2"],
+      "hug2": ["mp_ped_interaction", "kisses_guy_b", "Hug 2"],
+      "airsynth": ["anim@mp_player_intcelebrationfemale@air_synth", "air_synth", "Air Synth"],
+      "knock": {
+        "1": "timetable@jimmy@doorknock@",
+        "2": "knockdoor_idle",
+        "3": "Knock",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "chill": {
+        "1": "switch@trevor@scares_tramp",
+        "2": "trev_scares_tramp_idle_tramp",
+        "3": "Chill",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "warmth": {
+        "1": "amb@world_human_stand_fire@male@idle_a",
+        "2": "idle_a",
+        "3": "Warmth",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "salute2": {
+        "1": "anim@mp_player_intincarsalutestd@ps@",
+        "2": "idle_a",
+        "3": "Salute 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "idle3": {
+        "1": "anim@heists@humane_labs@finale@strip_club",
+        "2": "ped_b_celebrate_loop",
+        "3": "Idle 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "sitchair2": {
+        "1": "timetable@ron@ig_5_p3",
+        "2": "ig_5_p3_base",
+        "3": "Sit Chair 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "sitscared3": {
+        "1": "anim@heists@ornate_bank@hostages@ped_e@",
+        "2": "flinch_loop",
+        "3": "Sit Scared 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "clown3": {
+        "1": "rcm_barry2",
+        "2": "clown_idle_2",
+        "3": "Clown 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "texting": ["Scenario", "WORLD_HUMAN_STAND_MOBILE", "Texting"],
+      "comeatmebro": {
+        "1": "mini@triathlon",
+        "2": "want_some_of_this",
+        "3": "Come at me bro",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 2000
+        }
+      },
+      "damn2": {
+        "1": "anim@am_hold_up@male",
+        "2": "shoplift_mid",
+        "3": "Damn 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 1000
+        }
+      },
+      "ledge": {
+        "1": "missfbi1",
+        "2": "ledge_loop",
+        "3": "Ledge",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "thumbsup2": {
+        "1": "anim@mp_player_intselfiethumbs_up",
+        "2": "idle_a",
+        "3": "Thumbs Up 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "prone": {
+        "1": "missfbi3_sniping",
+        "2": "prone_dave",
+        "3": "Prone",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "blowkiss2": {
+        "1": "anim@mp_player_intselfieblow_kiss",
+        "2": "exit",
+        "3": "Blow Kiss 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 2000
+        }
+      },
+      "scared2": {
+        "1": "random@homelandsecurity",
+        "2": "knees_loop_girl",
+        "3": "Scared 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "smoke": ["Scenario", "WORLD_HUMAN_SMOKING", "Smoke"],
+      "scared": {
+        "1": "random@domestic",
+        "2": "f_distressed_loop",
+        "3": "Scared",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "boi": {
+        "1": "special_ped@jane@monologue_5@monologue_5c",
+        "2": "brotheradrianhasshown_2",
+        "3": "BOI",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 3000
+        }
+      },
+      "wave7": {
+        "1": "friends@frj@ig_1",
+        "2": "wave_d",
+        "3": "Wave 7",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "flipoff": {
+        "1": "anim@arena@celeb@podium@no_prop@",
+        "2": "flip_off_a_1st",
+        "3": "Flip Off",
+        "AnimationOptions": {
+          "EmoteMoving": true
+        }
+      },
+      "hug3": ["mp_ped_interaction", "hugs_guy_a", "Hug 3"],
+      "fallover3": ["mp_suicide", "pill", "Fall Over 3"],
+      "sitchair": ["ScenarioObject", "PROP_HUMAN_SEAT_CHAIR_MP_PLAYER", "Sit Chair"],
+      "cutthroat2": [
+        "anim@mp_player_intcelebrationfemale@cut_throat",
+        "cut_throat",
+        "Cut Throat 2"
+      ],
+      "kneel2": {
+        "1": "rcmextreme3",
+        "2": "idle",
+        "3": "Kneel 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "flex": ["Scenario", "WORLD_HUMAN_MUSCLE_FLEX", "Flex"],
+      "pickup": ["random@domestic", "pickup_low", "Pickup"],
+      "noway": {
+        "1": "gestures@m@standing@casual",
+        "2": "gesture_no_way",
+        "3": "No Way",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 1500
+        }
+      },
+      "lean4": {
+        "1": "amb@world_human_leaning@male@wall@back@foot_up@idle_a",
+        "2": "idle_a",
+        "3": "Lean 4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "sunbathe": {
+        "1": "amb@world_human_sunbathe@male@back@base",
+        "2": "base",
+        "3": "Sunbathe",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "passout2": {
+        "1": "missarmenian2",
+        "2": "corpse_search_exit_ped",
+        "3": "Passout 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "handshake": {
+        "1": "mp_ped_interaction",
+        "2": "handshake_guy_a",
+        "3": "Handshake",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 3000
+        }
+      },
+      "argue2": {
+        "1": "oddjobs@assassinate@vice@hooker",
+        "2": "argue_a",
+        "3": "Argue 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "think5": {
+        "1": "mp_cp_welcome_tutthink",
+        "2": "b_think",
+        "3": "Think 5",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 2000
+        }
+      },
+      "adjusttie": {
+        "1": "clothingtie",
+        "2": "try_tie_positive_a",
+        "3": "Adjust Tie",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 5000
+        }
+      },
+      "hiking": {
+        "1": "move_m@hiking",
+        "2": "idle",
+        "3": "Hiking",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "crossarmsside": {
+        "1": "rcmnigel1a_band_groupies",
+        "2": "base_m2",
+        "3": "Crossarms Side",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "sitsad": {
+        "1": "anim@amb@business@bgen@bgen_no_work@",
+        "2": "sit_phone_phoneputdown_sleeping-noworkfemale",
+        "3": "Sit Sad",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "mechanic2": {
+        "1": "amb@world_human_vehicle_mechanic@male@base",
+        "2": "idle_a",
+        "3": "Mechanic 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "cutthroat": ["anim@mp_player_intcelebrationmale@cut_throat", "cut_throat", "Cut Throat"],
+      "sitlean": {
+        "1": "timetable@tracy@ig_14@",
+        "2": "ig_14_base_tracy",
+        "3": "Sit Lean",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "sitchairside": {
+        "1": "timetable@ron@ron_ig_2_alt1",
+        "2": "ig_2_alt1_base",
+        "3": "Sit Chair Side",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "spiderman": {
+        "1": "missexile3",
+        "2": "ex03_train_roof_idle",
+        "3": "Spider-Man",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "wait13": {
+        "1": "rcmnigel1a",
+        "2": "base",
+        "3": "Wait 13",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "karate2": ["anim@mp_player_intcelebrationmale@karate_chops", "karate_chops", "Karate 2"],
+      "stretch4": {
+        "1": "rcmfanatic1maryann_stretchidle_b",
+        "2": "idle_e",
+        "3": "Stretch 4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "type3": {
+        "1": "mp_prison_break",
+        "2": "hack_loop",
+        "3": "Type 3",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "type4": {
+        "1": "mp_fbi_heist",
+        "2": "loop",
+        "3": "Type 4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "shakeoff": {
+        "1": "move_m@_idles@shake_off",
+        "2": "shakeoff_1",
+        "3": "Shake Off",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 3500
+        }
+      },
+      "argue": {
+        "1": "misscarsteal4@actor",
+        "2": "actor_berating_loop",
+        "3": "Argue",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "chicken": {
+        "1": "random@peyote@chicken",
+        "2": "wakeup",
+        "3": "Chicken",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "clown": {
+        "1": "rcm_barry2",
+        "2": "clown_idle_0",
+        "3": "Clown",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "cloudgaze": {
+        "1": "switch@trevor@annoys_sunbathers",
+        "2": "trev_annoys_sunbathers_loop_girl",
+        "3": "Cloudgaze",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "reaching": {
+        "1": "move_m@intimidation@cop@unarmed",
+        "2": "idle",
+        "3": "Reaching",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "handsup": {
+        "1": "missminuteman_1ig_2",
+        "2": "handsup_base",
+        "3": "Hands Up",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "windowshop": ["Scenario", "WORLD_HUMAN_WINDOW_SHOP_BROWSE", "Window Shop"],
+      "type2": {
+        "1": "anim@heists@prison_heistig1_p1_guard_checks_bus",
+        "2": "loop",
+        "3": "Type 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "idle5": {
+        "1": "anim@mp_corona_idles@female_b@idle_a",
+        "2": "idle_a",
+        "3": "Idle 5",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "atm": ["Scenario", "PROP_HUMAN_ATM", "ATM"],
+      "foldarms": {
+        "1": "anim@amb@business@bgen@bgen_no_work@",
+        "2": "stand_phone_phoneputdown_idle_nowork",
+        "3": "Fold Arms",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "wave4": {
+        "1": "random@mugging5",
+        "2": "001445_01_gangintimidation_1_female_idle_b",
+        "3": "Wave 4",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 3000
+        }
+      },
+      "shrug": {
+        "1": "gestures@f@standing@casual",
+        "2": "gesture_shrug_hard",
+        "3": "Shrug",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 1000
+        }
+      },
+      "pullover": {
+        "1": "misscarsteal3pullover",
+        "2": "pull_over_right",
+        "3": "Pullover",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 1300
+        }
+      },
+      "lean3": {
+        "1": "amb@world_human_leaning@female@wall@back@holding_elbow@idle_a",
+        "2": "idle_a",
+        "3": "Lean 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "boxing": {
+        "1": "anim@mp_player_intcelebrationmale@shadow_boxing",
+        "2": "shadow_boxing",
+        "3": "Boxing",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 4000
+        }
+      },
+      "record": ["Scenario", "WORLD_HUMAN_MOBILE_FILM_SHOCKING", "Record"],
+      "nosepick": {
+        "1": "anim@mp_player_intcelebrationfemale@nose_pick",
+        "2": "nose_pick",
+        "3": "Nose Pick",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "idle11": {
+        "1": "random@countrysiderobbery",
+        "2": "idle_a",
+        "3": "Idle 11",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "crossarms3": {
+        "1": "anim@heists@heist_corona@single_team",
+        "2": "single_team_loop_boss",
+        "3": "Crossarms 3",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "beast": {
+        "1": "anim@mp_fm_event@intro",
+        "2": "beast_transform",
+        "3": "Beast",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 5000
+        }
+      },
+      "finger2": {
+        "1": "anim@mp_player_intupperfinger",
+        "2": "idle_a_fp",
+        "3": "Finger 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "crossarms5": {
+        "1": "anim@amb@nightclub@peds@",
+        "2": "rcmme_amanda1_stand_loop_cop",
+        "3": "Crossarms 5",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "leanbar3": {
+        "1": "anim@amb@nightclub@lazlow@ig1_vip@",
+        "2": "clubvip_base_laz",
+        "3": "Lean Bar 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "wait10": {
+        "1": "timetable@amanda@ig_3",
+        "2": "ig_3_base_tracy",
+        "3": "Wait 10",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "mindcontrol": {
+        "1": "rcmbarry",
+        "2": "mind_control_b_loop",
+        "3": "Mind Control",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "sitscared2": {
+        "1": "anim@heists@ornate_bank@hostages@ped_c@",
+        "2": "flinch_loop",
+        "3": "Sit Scared 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "idledrunk3": {
+        "1": "missarmenian2",
+        "2": "standing_idle_loop_drunk",
+        "3": "Idle Drunk 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "superhero": {
+        "1": "rcmbarry",
+        "2": "base",
+        "3": "Superhero",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "me": {
+        "1": "gestures@f@standing@casual",
+        "2": "gesture_me_hard",
+        "3": "Me",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 1000
+        }
+      },
+      "slide2": ["anim@arena@celeb@flat@solo@no_props@", "slide_b_player_a", "Slide 2"],
+      "crossarms": {
+        "1": "amb@world_human_hang_out_street@female_arms_crossed@idle_a",
+        "2": "idle_a",
+        "3": "Crossarms",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "idledrunk": {
+        "1": "random@drunk_driver_1",
+        "2": "drunk_driver_stand_loop_dd1",
+        "3": "Idle Drunk",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "karate": ["anim@mp_player_intcelebrationfemale@karate_chops", "karate_chops", "Karate"],
+      "jog2": {
+        "1": "amb@world_human_jog_standing@male@idle_a",
+        "2": "idle_a",
+        "3": "Jog 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "shrug2": {
+        "1": "gestures@m@standing@casual",
+        "2": "gesture_shrug_hard",
+        "3": "Shrug 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 1000
+        }
+      },
+      "mindblown": {
+        "1": "anim@mp_player_intcelebrationmale@mind_blown",
+        "2": "mind_blown",
+        "3": "Mind Blown",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 4000
+        }
+      },
+      "sit7": {
+        "1": "anim@amb@nightclub@lazlow@lo_alone@",
+        "2": "lowalone_base_laz",
+        "3": "Sit 7",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "lean": ["Scenario", "WORLD_HUMAN_LEANING", "Lean"],
+      "passout3": {
+        "1": "anim@gangops@morgue@table@",
+        "2": "body_search",
+        "3": "Passout 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "leanside3": {
+        "1": "misscarstealfinalecar_5_ig_1",
+        "2": "waitloop_lamar",
+        "3": "Leanside 3",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "jog": ["Scenario", "WORLD_HUMAN_JOG_STANDING", "Jog"],
+      "peace": {
+        "1": "mp_player_int_upperpeace_sign",
+        "2": "mp_player_int_peace_sign",
+        "3": "Peace",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "push2": {
+        "1": "missfinale_c2ig_11",
+        "2": "pushcar_offcliff_m",
+        "3": "Push 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "curtsy": ["anim@mp_player_intcelebrationpaired@f_f_sarcastic", "sarcastic_left", "Curtsy"],
+      "slowclap": {
+        "1": "anim@mp_player_intcelebrationfemale@slow_clap",
+        "2": "slow_clap",
+        "3": "Slow Clap",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "metal": {
+        "1": "anim@mp_player_intincarrockstd@ps@",
+        "2": "idle_a",
+        "3": "Metal",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "mechanic": {
+        "1": "mini@repair",
+        "2": "fixing_a_ped",
+        "3": "Mechanic",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "airplane": {
+        "1": "missfbi1",
+        "2": "ledge_loop",
+        "3": "Air Plane",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "jog3": {
+        "1": "amb@world_human_jog_standing@female@idle_a",
+        "2": "idle_a",
+        "3": "Jog 3",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "hammer": ["Scenario", "WORLD_HUMAN_HAMMERING", "Hammer"],
+      "lapdance": ["mp_safehouse", "lap_dance_girl", "Lapdance"],
+      "bbq": ["MaleScenario", "PROP_HUMAN_BBQ", "BBQ"],
+      "clown4": {
+        "1": "rcm_barry2",
+        "2": "clown_idle_3",
+        "3": "Clown 4",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "puddle": ["Scenario", "WORLD_HUMAN_BUM_WASH", "Puddle"],
+      "knock2": {
+        "1": "missheistfbi3b_ig7",
+        "2": "lift_fibagent_loop",
+        "3": "Knock 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "wave": {
+        "1": "friends@frj@ig_1",
+        "2": "wave_a",
+        "3": "Wave",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "sitdrunk": {
+        "1": "timetable@amanda@drunk@base",
+        "2": "base",
+        "3": "Sit Drunk",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "pull": {
+        "1": "random@mugging4",
+        "2": "struggle_loop_b_thief",
+        "3": "Pull",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "sunbathe3": ["Scenario", "WORLD_HUMAN_SUNBATHE", "Sunbathe 3"],
+      "sitscared": {
+        "1": "anim@heists@ornate_bank@hostages@hit",
+        "2": "hit_loop_ped_b",
+        "3": "Sit Scared",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "sit3": {
+        "1": "amb@world_human_picnic@male@idle_a",
+        "2": "idle_a",
+        "3": "Sit 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "wait2": {
+        "1": "missbigscore2aig_3",
+        "2": "wait_for_van_c",
+        "3": "Wait 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "pointright": {
+        "1": "mp_gun_shop_tut",
+        "2": "indicate_right",
+        "3": "Point Right",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "nervous2": {
+        "1": "mp_missheist_countrybank@nervous",
+        "2": "nervous_idle",
+        "3": "Nervous 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "lapdance3": {
+        "1": "mini@strip_club@private_dance@part2",
+        "2": "priv_dance_p2",
+        "3": "Lapdance 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "peace2": {
+        "1": "anim@mp_player_intupperpeace",
+        "2": "idle_a",
+        "3": "Peace 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "idle9": {
+        "1": "friends@fra@ig_1",
+        "2": "base_idle",
+        "3": "Idle 9",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "kneel3": {
+        "1": "amb@world_human_bum_wash@male@low@idle_a",
+        "2": "idle_a",
+        "3": "Kneel 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "sit2": {
+        "1": "rcm_barry3",
+        "2": "barry_3_sit_loop",
+        "3": "Sit 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "slide3": ["anim@arena@celeb@flat@solo@no_props@", "slide_c_player_a", "Slide 3"],
+      "crawl": {
+        "1": "move_injured_ground",
+        "2": "front_loop",
+        "3": "Crawl",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "stretch2": {
+        "1": "mini@triathlon",
+        "2": "idle_f",
+        "3": "Stretch 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "meditate2": {
+        "1": "rcmepsilonism3",
+        "2": "ep_3_rcm_marnie_meditating",
+        "3": "Meditiate 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "impatient": ["Scenario", "WORLD_HUMAN_STAND_IMPATIENT", "Impatient"],
+      "handshake2": {
+        "1": "mp_ped_interaction",
+        "2": "handshake_guy_b",
+        "3": "Handshake 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 3000
+        }
+      },
+      "gangsign2": {
+        "1": "mp_player_int_uppergang_sign_b",
+        "2": "mp_player_int_gang_sign_b",
+        "3": "Gang Sign 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "wait6": {
+        "1": "timetable@amanda@ig_2",
+        "2": "ig_2_base_amanda",
+        "3": "Wait 6",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "jog5": {
+        "1": "move_m@joy@a",
+        "2": "walk",
+        "3": "Jog 5",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "cloudgaze2": {
+        "1": "switch@trevor@annoys_sunbathers",
+        "2": "trev_annoys_sunbathers_loop_guy",
+        "3": "Cloudgaze 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "stink": {
+        "1": "anim@mp_player_intcelebrationfemale@stinker",
+        "2": "stinker",
+        "3": "Stink",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "radio": {
+        "1": "random@arrests",
+        "2": "generic_radio_chatter",
+        "3": "Radio",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "idle10": {
+        "1": "mp_move@prostitute@m@french",
+        "2": "idle",
+        "3": "Idle 10",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "think2": {
+        "1": "missheist_jewelleadinout",
+        "2": "jh_int_outro_loop_a",
+        "3": "Think 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "yoga": ["Scenario", "WORLD_HUMAN_YOGA", "Yoga"],
+      "wave3": {
+        "1": "friends@fra@ig_1",
+        "2": "over_here_idle_a",
+        "3": "Wave 3",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "wait": {
+        "1": "random@shop_tattoo",
+        "2": "_idle_a",
+        "3": "Wait",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "cop3": {
+        "1": "amb@code_human_police_investigate@idle_a",
+        "2": "idle_b",
+        "3": "Cop 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "bringiton": {
+        "1": "misscommon@response",
+        "2": "bring_it_on",
+        "3": "Bring It On",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 3000
+        }
+      },
+      "eat": {
+        "1": "mp_player_inteat@burger",
+        "2": "mp_player_int_eat_burger",
+        "3": "Eat",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 3000
+        }
+      },
+      "leanflirt": {
+        "1": "random@street_race",
+        "2": "_car_a_flirt_girl",
+        "3": "Lean Flirt",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "sunbatheback": ["Scenario", "WORLD_HUMAN_SUNBATHE_BACK", "Sunbathe Back"],
+      "salute3": {
+        "1": "anim@mp_player_intuppersalute",
+        "2": "idle_a",
+        "3": "Salute 3",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "statue": ["Scenario", "WORLD_HUMAN_HUMAN_STATUE", "Statue"],
+      "smokeweed": ["MaleScenario", "WORLD_HUMAN_DRUG_DEALER", "Smoke Weed"],
+      "prostlow": ["Scenario", "WORLD_HUMAN_PROSTITUTE_LOW_CLASS", "Prostitue Low"],
+      "prosthigh": ["Scenario", "WORLD_HUMAN_PROSTITUTE_HIGH_CLASS", "Prostitue High"],
+      "situp": {
+        "1": "amb@world_human_sit_ups@male@idle_a",
+        "2": "idle_a",
+        "3": "Sit Up",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "party": ["Scenario", "WORLD_HUMAN_PARTYING", "Party"],
+      "crossarms4": {
+        "1": "random@street_race",
+        "2": "_car_b_lookout",
+        "3": "Crossarms 4",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "passout4": {
+        "1": "mini@cpr@char_b@cpr_def",
+        "2": "cpr_pumpchest_idle",
+        "3": "Passout 4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "notepad2": ["Scenario", "CODE_HUMAN_MEDIC_TIME_OF_DEATH", "Notepad 2"],
+      "musician": ["MaleScenario", "WORLD_HUMAN_MUSICIAN", "Musician"],
+      "dj": {
+        "1": "anim@amb@nightclub@djs@dixon@",
+        "2": "dixn_dance_cntr_open_dix",
+        "3": "DJ",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "wait8": {
+        "1": "rcmjosh1",
+        "2": "idle",
+        "3": "Wait 8",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "medic": ["Scenario", "CODE_HUMAN_MEDIC_TEND_TO_DEAD", "Medic"],
+      "maid": ["Scenario", "WORLD_HUMAN_MAID_CLEAN", "Maid"],
+      "fallover4": ["friends@frf@ig_2", "knockout_plyr", "Fall Over 4"],
+      "fallasleep": {
+        "1": "mp_sleep",
+        "2": "sleep_loop",
+        "3": "Fall Asleep",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "fishdance": {
+        "1": "anim@mp_player_intupperfind_the_fish",
+        "2": "idle_a",
+        "3": "Fish Dance",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "punching": {
+        "1": "rcmextreme2",
+        "2": "loop_punching",
+        "3": "Punching",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "lookout": ["Scenario", "CODE_HUMAN_CROSS_ROAD_WAIT", "Lookout"],
+      "fallover": ["random@drunk_driver_1", "drunk_fall_over", "Fall Over"],
+      "uncuff": {
+        "1": "mp_arresting",
+        "2": "a_uncuff",
+        "3": "Uncuff",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "no2": {
+        "1": "mp_player_int_upper_nod",
+        "2": "mp_player_int_nod_no",
+        "3": "No 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "filmshocking": ["Scenario", "WORLD_HUMAN_MOBILE_FILM_SHOCKING", "Film Shocking"],
+      "leafblower": ["MaleScenario", "WORLD_HUMAN_GARDENER_LEAF_BLOWER", "Leafblower"],
+      "kneel": ["Scenario", "CODE_HUMAN_MEDIC_KNEEL", "Kneel"],
+      "meditate": {
+        "1": "rcmcollect_paperleadinout@",
+        "2": "meditiate_idle",
+        "3": "Meditiate",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "twerk": {
+        "1": "switch@trevor@mocks_lapdance",
+        "2": "001443_01_trvs_28_idle_stripper",
+        "3": "Twerk",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "thumbsup3": {
+        "1": "anim@mp_player_intincarthumbs_uplow@ds@",
+        "2": "enter",
+        "3": "Thumbs Up 3",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 3000
+        }
+      },
+      "cough": {
+        "1": "timetable@gardener@smoking_joint",
+        "2": "idle_cough",
+        "3": "Cough",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "tryclothes2": {
+        "1": "mp_clothing@female@shirt",
+        "2": "try_shirt_positive_a",
+        "3": "Try Clothes 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "copbeacon": ["MaleScenario", "WORLD_HUMAN_CAR_PARK_ATTENDANT", "Cop Beacon"],
+      "mechanic4": {
+        "1": "anim@amb@clubhouse@tutorial@bkr_tut_ig3@",
+        "2": "machinic_loop_mechandplayer",
+        "3": "Mechanic 4",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "leanbar4": {
+        "1": "anim@heists@prison_heist",
+        "2": "ped_b_loop_a",
+        "3": "Lean Bar 4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "clipboard2": ["MaleScenario", "WORLD_HUMAN_CLIPBOARD", "Clipboard 2"],
+      "chinup": ["Scenario", "PROP_HUMAN_MUSCLE_CHIN_UPS", "Chinup"],
+      "wave8": {
+        "1": "friends@frj@ig_1",
+        "2": "wave_e",
+        "3": "Wave 8",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "cheer": ["Scenario", "WORLD_HUMAN_CHEERING", "Cheer"],
+      "slugger": ["anim@arena@celeb@flat@solo@no_props@", "slugger_a_player_a", "Slugger"],
+      "bumsleep": ["Scenario", "WORLD_HUMAN_BUM_SLUMPED", "Bum Sleep"],
+      "bumbin": ["Scenario", "PROP_HUMAN_BUM_BIN", "Bum Bin"],
+      "pee": {
+        "1": "misscarsteal2peeing",
+        "2": "peeing_loop",
+        "3": "Pee",
+        "AnimationOptions": {
+          "EmoteStuck": true,
+          "PtfxWait": 3000,
+          "PtfxNoProp": true,
+          "PtfxAsset": "scr_amb_chop",
+          "PtfxPlacement": [-0.05, 0.3, 0.0, 0.0, 90.0, 90.0, 1.0],
+          "PtfxName": "ent_anim_dog_peeing"
+        }
+      },
+      "rabbit": ["random@peyote@rabbit", "wakeup", "Rabbit"],
+      "facepalm2": {
+        "1": "anim@mp_player_intcelebrationfemale@face_palm",
+        "2": "face_palm",
+        "3": "Facepalm 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 8000
+        }
+      },
+      "cpr": {
+        "1": "mini@cpr@char_a@cpr_str",
+        "2": "cpr_pumpchest",
+        "3": "CPR",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "tryclothes": {
+        "1": "mp_clothing@female@trousers",
+        "2": "try_trousers_neutral_a",
+        "3": "Try Clothes",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "idle7": {
+        "1": "anim@mp_corona_idles@male_d@idle_a",
+        "2": "idle_a",
+        "3": "Idle 7",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "bird": ["random@peyote@bird", "wakeup", "Bird"],
+      "smell": {
+        "1": "move_p_m_two_idles@generic",
+        "2": "fidget_sniff_fingers",
+        "3": "Smell",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "boxing2": {
+        "1": "anim@mp_player_intcelebrationfemale@shadow_boxing",
+        "2": "shadow_boxing",
+        "3": "Boxing 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 4000
+        }
+      },
+      "namaste": {
+        "1": "timetable@amanda@ig_4",
+        "2": "ig_4_base",
+        "3": "Namaste",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "nervous3": {
+        "1": "rcmme_tracey1",
+        "2": "nervous_loop",
+        "3": "Nervous 3",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "idle": {
+        "1": "anim@heists@heist_corona@team_idles@male_a",
+        "2": "idle",
+        "3": "Idle",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "nervous": {
+        "1": "amb@world_human_bum_standing@twitchy@idle_a",
+        "2": "idle_c",
+        "3": "Nervous",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "tryclothes3": {
+        "1": "mp_clothing@female@shoes",
+        "2": "try_shoes_positive_a",
+        "3": "Try Clothes 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "hangout": ["Scenario", "WORLD_HUMAN_HANG_OUT_STREET", "Hangout"],
+      "sit8": {
+        "1": "timetable@jimmy@mics3_ig_15@",
+        "2": "mics3_15_base_jimmy",
+        "3": "Sit 8",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "t": {
+        "1": "missfam5_yoga",
+        "2": "a2_pose",
+        "3": "T",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "leanside5": {
+        "1": "rcmjosh2",
+        "2": "josh_2_intp1_base",
+        "3": "Leanside 5",
+        "AnimationOptions": {
+          "EmoteMoving": false,
+          "EmoteLoop": true
+        }
+      },
+      "countdown": {
+        "1": "random@street_race",
+        "2": "grid_girl_race_start",
+        "3": "Countdown",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "leanside": {
+        "1": "timetable@mime@01_gc",
+        "2": "idle_a",
+        "3": "Leanside",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "bark": ["random@peyote@dog", "wakeup", "Bark"],
+      "clown5": {
+        "1": "rcm_barry2",
+        "2": "clown_idle_6",
+        "3": "Clown 5",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "clown2": {
+        "1": "rcm_barry2",
+        "2": "clown_idle_1",
+        "3": "Clown 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "mindcontrol2": {
+        "1": "rcmbarry",
+        "2": "bar_1_attack_idle_aln",
+        "3": "Mind Control 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "ok": {
+        "1": "anim@mp_player_intselfiedock",
+        "2": "idle_a",
+        "3": "OK",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "airguitar": ["anim@mp_player_intcelebrationfemale@air_guitar", "air_guitar", "Air Guitar"],
+      "celebrate": {
+        "1": "rcmfanatic1celebrate",
+        "2": "celebrate",
+        "3": "Celebrate",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "gangsign": {
+        "1": "mp_player_int_uppergang_sign_a",
+        "2": "mp_player_int_gang_sign_a",
+        "3": "Gang Sign",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "stretch3": {
+        "1": "mini@triathlon",
+        "2": "idle_d",
+        "3": "Stretch 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "stretch": {
+        "1": "mini@triathlon",
+        "2": "idle_e",
+        "3": "Stretch",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "whistle": {
+        "1": "taxi_hail",
+        "2": "hail_taxi",
+        "3": "Whistle",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 1300
+        }
+      },
+      "flip2": ["anim@arena@celeb@flat@solo@no_props@", "cap_a_player_a", "Flip 2"],
+      "headbutt": ["melee@unarmed@streamed_variations", "plyr_takedown_front_headbutt", "Headbutt"],
+      "damn": {
+        "1": "gestures@m@standing@casual",
+        "2": "gesture_damn",
+        "3": "Damn",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 1000
+        }
+      },
+      "sitchair5": {
+        "1": "timetable@jimmy@mics3_ig_15@",
+        "2": "mics3_15_base_tracy",
+        "3": "Sit Chair 5",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "bartender": {
+        "1": "anim@amb@clubhouse@bar@drink@idle_a",
+        "2": "idle_a_bartender",
+        "3": "Bartender",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "fightme": ["anim@deathmatch_intros@unarmed", "intro_male_unarmed_c", "Fight Me"],
+      "sitchair3": {
+        "1": "timetable@reunited@ig_10",
+        "2": "base_amanda",
+        "3": "Sit Chair 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "janitor": ["Scenario", "WORLD_HUMAN_JANITOR", "Janitor"],
+      "lapdance4": {
+        "1": "mini@strip_club@private_dance@part3",
+        "2": "priv_dance_p3",
+        "3": "Lapdance 4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "sunbathe2": {
+        "1": "amb@world_human_sunbathe@female@back@base",
+        "2": "base",
+        "3": "Sunbathe 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "lapdance2": {
+        "1": "mini@strip_club@private_dance@idle",
+        "2": "priv_dance_idle",
+        "3": "Lapdance 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "wave9": {
+        "1": "gestures@m@standing@casual",
+        "2": "gesture_hello",
+        "3": "Wave 9",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "golfswing": ["rcmnigel1d", "swing_a_mark", "Golf Swing"],
+      "bow": {
+        "1": "anim@arena@celeb@podium@no_prop@",
+        "2": "regal_c_1st",
+        "3": "Bow",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "flipoff2": {
+        "1": "anim@arena@celeb@podium@no_prop@",
+        "2": "flip_off_c_1st",
+        "3": "Flip Off 2",
+        "AnimationOptions": {
+          "EmoteMoving": true
+        }
+      },
+      "salute": {
+        "1": "anim@mp_player_intincarsalutestd@ds@",
+        "2": "idle_a",
+        "3": "Salute",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "slide": ["anim@arena@celeb@flat@solo@no_props@", "slide_a_player_a", "Slide"],
+      "foldarms2": {
+        "1": "anim@amb@nightclub@peds@",
+        "2": "rcmme_amanda1_stand_loop_cop",
+        "3": "Fold Arms 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "cpr2": {
+        "1": "mini@cpr@char_a@cpr_str",
+        "2": "cpr_pumpchest",
+        "3": "CPR 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "blowkiss": ["anim@mp_player_intcelebrationfemale@blow_kiss", "blow_kiss", "Blow Kiss"],
+      "passout5": {
+        "1": "random@mugging4",
+        "2": "flee_backward_loop_shopkeeper",
+        "3": "Passout 5",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "wait5": {
+        "1": "missclothing",
+        "2": "idle_storeclerk",
+        "3": "Wait 5",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "stickup": {
+        "1": "random@countryside_gang_fight",
+        "2": "biker_02_stickup_loop",
+        "3": "Stick Up",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "sit4": {
+        "1": "amb@world_human_picnic@female@idle_a",
+        "2": "idle_a",
+        "3": "Sit 4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "thumbsup": {
+        "1": "anim@mp_player_intupperthumbs_up",
+        "2": "idle_a",
+        "3": "Thumbs Up",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "medic2": {
+        "1": "amb@medic@standing@tendtodead@base",
+        "2": "base",
+        "3": "Medic 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "lift": {
+        "1": "random@hitch_lift",
+        "2": "idle_f",
+        "3": "Lift",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "parkingmeter": ["Scenario", "PROP_HUMAN_PARKING_METER", "Parking Meter"],
+      "passout": {
+        "1": "missarmenian2",
+        "2": "drunk_loop",
+        "3": "Passout",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "knucklecrunch": {
+        "1": "anim@mp_player_intcelebrationfemale@knuckle_crunch",
+        "2": "knuckle_crunch",
+        "3": "Knuckle Crunch",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "statue2": {
+        "1": "fra_0_int-1",
+        "2": "cs_lamardavis_dual-1",
+        "3": "Statue 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "lol2": {
+        "1": "anim@arena@celeb@flat@solo@no_props@",
+        "2": "giggle_a_player_b",
+        "3": "LOL 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "lol": {
+        "1": "anim@arena@celeb@flat@paired@no_props@",
+        "2": "laugh_a_player_b",
+        "3": "LOL",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "yeah": {
+        "1": "anim@mp_player_intupperair_shagging",
+        "2": "idle_a",
+        "3": "Yeah",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "peek": {
+        "1": "random@paparazzi@peek",
+        "2": "left_peek_a",
+        "3": "Peek",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "wait12": {
+        "1": "rcmjosh1",
+        "2": "idle",
+        "3": "Wait 12",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "wave6": {
+        "1": "friends@frj@ig_1",
+        "2": "wave_c",
+        "3": "Wave 6",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "sit9": {
+        "1": "amb@world_human_stupor@male@idle_a",
+        "2": "idle_a",
+        "3": "Sit 9",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "idle8": ["amb@world_human_hang_out_street@male_b@idle_a", "idle_b", "Idle 8"],
+      "wave5": {
+        "1": "friends@frj@ig_1",
+        "2": "wave_b",
+        "3": "Wave 5",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "weld": ["Scenario", "WORLD_HUMAN_WELDING", "Weld"],
+      "idledrunk2": {
+        "1": "random@drunk_driver_1",
+        "2": "drunk_driver_stand_loop_dd2",
+        "3": "Idle Drunk 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "wave2": {
+        "1": "anim@mp_player_intcelebrationfemale@wave",
+        "2": "wave",
+        "3": "Wave 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "push": {
+        "1": "missfinale_c2ig_11",
+        "2": "pushcar_offcliff_f",
+        "3": "Push",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "mindblown2": {
+        "1": "anim@mp_player_intcelebrationfemale@mind_blown",
+        "2": "mind_blown",
+        "3": "Mind Blown 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 4000
+        }
+      },
+      "point": {
+        "1": "gestures@f@standing@casual",
+        "2": "gesture_point",
+        "3": "Point",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "stunned": {
+        "1": "stungun@standing",
+        "2": "damage",
+        "3": "Stunned",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "stumble": {
+        "1": "misscarsteal4@actor",
+        "2": "stumble",
+        "3": "Stumble",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "slowclap2": {
+        "1": "anim@mp_player_intcelebrationmale@slow_clap",
+        "2": "slow_clap",
+        "3": "Slow Clap 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "slowclap3": {
+        "1": "anim@mp_player_intupperslow_clap",
+        "2": "idle_a",
+        "3": "Slow Clap 3",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "sitchair6": {
+        "1": "timetable@maid@couch@",
+        "2": "base",
+        "3": "Sit Chair 6",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "sitchair4": {
+        "1": "timetable@ron@ig_3_couch",
+        "2": "base",
+        "3": "Sit Chair 4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "sit6": {
+        "1": "timetable@jimmy@mics3_ig_15@",
+        "2": "idle_a_jimmy",
+        "3": "Sit 6",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "type": {
+        "1": "anim@heists@prison_heiststation@cop_reactions",
+        "2": "cop_b_idle",
+        "3": "Type",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "jog4": {
+        "1": "amb@world_human_power_walker@female@idle_a",
+        "2": "idle_a",
+        "3": "Jog 4",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "sit": {
+        "1": "anim@amb@business@bgen@bgen_no_work@",
+        "2": "sit_phone_phoneputdown_idle_nowork",
+        "3": "Sit",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "shot": {
+        "1": "random@dealgonewrong",
+        "2": "idle_a",
+        "3": "Shot",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "screwyou": {
+        "1": "misscommon@response",
+        "2": "screw_you",
+        "3": "Screw You",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "sit5": {
+        "1": "anim@heists@fleeca_bank@ig_7_jetski_owner",
+        "2": "owner_idle",
+        "3": "Sit 5",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "outofbreath": {
+        "1": "re@construction",
+        "2": "out_of_breath",
+        "3": "Out of Breath",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "mechanic3": {
+        "1": "anim@amb@clubhouse@tutorial@bkr_tut_ig3@",
+        "2": "machinic_loop_mechandplayer",
+        "3": "Mechanic 3",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "leanside4": {
+        "1": "misscarstealfinalecar_5_ig_1",
+        "2": "waitloop_lamar",
+        "3": "Leanside 4",
+        "AnimationOptions": {
+          "EmoteMoving": false,
+          "EmoteLoop": true
+        }
+      },
+      "leanside2": {
+        "1": "misscarstealfinale",
+        "2": "packer_idle_1_trevor",
+        "3": "Leanside 2",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "lean2": {
+        "1": "amb@world_human_leaning@female@wall@back@hand_up@idle_a",
+        "2": "idle_a",
+        "3": "Lean 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "idle4": {
+        "1": "anim@mp_celebration@idles@female",
+        "2": "celebration_idle_f_a",
+        "3": "Idle 4",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "facepalm4": {
+        "1": "anim@mp_player_intupperface_palm",
+        "2": "idle_a",
+        "3": "Facepalm 4",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "facepalm3": {
+        "1": "missminuteman_1ig_2",
+        "2": "tasered_2",
+        "3": "Facepalm 3",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 8000
+        }
+      },
+      "think4": {
+        "1": "anim@amb@casino@hangout@ped_male@stand@02b@idles",
+        "2": "idle_a",
+        "3": "Think 4",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "wait11": {
+        "1": "misshair_shop@hair_dressers",
+        "2": "keeper_base",
+        "3": "Wait 11",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteLoop": true
+        }
+      },
+      "fallover5": ["anim@gangops@hostage@", "victim_fail", "Fall Over 5"],
+      "cop2": {
+        "1": "anim@amb@nightclub@peds@",
+        "2": "rcmme_amanda1_stand_loop_cop",
+        "3": "Cop 2",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      },
+      "leanbar": ["Scenario", "PROP_HUMAN_BUM_SHOPPING_CART", "Lean Bar"],
+      "facepalm": {
+        "1": "random@car_thief@agitated@idle_a",
+        "2": "agitated_idle_a",
+        "3": "Facepalm",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 8000
+        }
+      },
+      "pointdown": {
+        "1": "gestures@f@standing@casual",
+        "2": "gesture_hand_down",
+        "3": "Point Down",
+        "AnimationOptions": {
+          "EmoteMoving": true,
+          "EmoteDuration": 1000
+        }
+      },
+      "jumpingjacks": {
+        "1": "timetable@reunited@ig_2",
+        "2": "jimmy_getknocked",
+        "3": "Jumping Jacks",
+        "AnimationOptions": {
+          "EmoteLoop": true
+        }
+      }
+    },
+    "name": "Emotes",
+    "description": "Play an emote",
+    "id": "emote"
+  },
+  "Walks": {
+    "emotes": {
+      "Brave2": ["move_m@brave@a", "Brave 2"],
+      "Hurry3": ["move_f@hurry@b", "Hurry Female 2"],
+      "Injured": ["move_m@injured", "Injured"],
+      "Depressed": ["move_m@depressed@a"],
+      "Fat": ["move_m@fat@a", "Fat Male"],
+      "Gangstere": ["move_m@gangster@var_b", "Gangster 5"],
+      "Scared": ["move_f@scared"],
+      "Gangsterc": ["move_m@gangster@ng", "Gangster 3"],
+      "Runner": ["female_fast_runner"],
+      "Drunk6": ["move_m@drunk@verydrunk", "Drunk 6 - Very Drunk"],
+      "Gangstern": ["move_m@gangster@var_k", "Gangster 14"],
+      "Guard": ["move_m@prison_gaurd"],
+      "Jimmy": ["move_characters@jimmy"],
+      "Bigfoot": ["move_characters@orleans@core@"],
+      "Drunk3": ["move_m@drunk@moderatedrunk", "Drunk 3 - Moderate"],
+      "Arrogant": ["move_f@arrogant@a"],
+      "Cop2": ["move_m@business@b", "Cop 2"],
+      "Gangsterd": ["move_m@gangster@var_a", "Gangster 4"],
+      "Defaultfemale": ["move_f@multiplayer", "Default Female"],
+      "Gangster": ["move_m@gangster@generic"],
+      "Femme": ["move_f@femme@"],
+      "Lester2": ["move_lester_caneup", "Lester 2"],
+      "Gangsterj": ["move_m@gangster@var_g", "Gangster 10"],
+      "Drunk5": ["move_m@drunk@slightlydrunk", "Drunk 5 - Slightly Drunk"],
+      "Posh": ["move_m@posh@"],
+      "Jog": ["move_m@jog@"],
+      "Casual5": ["move_m@casual@e", "Casual 5"],
+      "Chubbyfemale": ["move_f@chubby@a", "Chubby Female"],
+      "Coward": ["move_m@coward"],
+      "Gangsterk": ["move_m@gangster@var_h", "Gangster 11"],
+      "Flee5": ["move_m@flee@c", "Flee 5"],
+      "Swagger2": ["move_m@swagger@b", "Swagger 2"],
+      "Sad3": ["move_m@sad@c", "Sad Male 3"],
+      "Cop3": ["move_m@business@c", "Cop 3"],
+      "Grooving": ["anim@move_m@grooving@", "Grooving Male"],
+      "Swagger": ["move_m@swagger"],
+      "Intimidation": ["move_m@intimidation@1h", "Intimidation"],
+      "Brave": ["move_m@brave"],
+      "Fat2": ["move_f@fat@a", "Fat Female"],
+      "Dave": ["move_characters@dave_n"],
+      "Tracey": ["move_characters@tracey"],
+      "Alien": ["move_m@alien"],
+      "Trash2": ["missfbi4prepp1_garbageman", "Trash 2"],
+      "Defaultmale": ["move_m@multiplayer", "Default Male"],
+      "Flee": ["move_f@flee@a"],
+      "Heels2": ["move_f@heels@d", "Heels 2"],
+      "Depressed4": ["move_f@depressed@c", "Depressed 4"],
+      "Drunk": ["move_m@drunk@a"],
+      "Hipster": ["move_m@hipster@a"],
+      "Lamar2": ["anim_group_move_lemar_alley", "Lamar 2"],
+      "Sad2": ["move_m@sad@b", "Sad Male 2"],
+      "Tough": ["move_m@tough_guy@"],
+      "Gangsterf": ["move_m@gangster@var_c", "Gangster 6"],
+      "Chubbymale": ["move_chubby", "Chubby Male"],
+      "Hobo": ["move_m@hobo@a", "Hobo"],
+      "Hurry": ["move_m@hurry@a", "Hurry Male"],
+      "Casey": ["move_casey"],
+      "Intimidation2": ["move_m@intimidation@cop@unarmed", "Intimidation 2"],
+      "Casual3": ["move_m@casual@c", "Casual 3"],
+      "Confident": ["move_m@confident"],
+      "Michael": ["move_ped_bucket"],
+      "Dreyfuss": ["move_dreyfuss"],
+      "Sad4": ["move_f@sad@a", "Sad Female"],
+      "Shady": ["move_m@shadyped@a"],
+      "Tough2": ["move_f@tough_guy@", "Tough 2"],
+      "Grooving2": ["anim@move_f@grooving@", "Grooving Female"],
+      "Patricia": ["move_characters@patricia"],
+      "Floyd": ["move_characters@floyd"],
+      "Casual2": ["move_m@casual@b", "Casual 2"],
+      "Butch": ["move_m@hurry_butch@a"],
+      "Casual4": ["move_m@casual@d", "Casual 4"],
+      "Hurry2": ["move_f@hurry@a", "Hurry Female"],
+      "Fat4": ["move_f@fat@a_no_add", "Fat Female 2"],
+      "Butch2": ["move_m@hurry_butch@b", "Butch 2"],
+      "Drunk4": ["move_m@drunk@moderatedrunk_head_up", "Drunk 4 - Moderate 2"],
+      "Stripper": ["move_f@stripper@a"],
+      "Muscle": ["move_m@muscle@a"],
+      "Flee2": ["move_f@flee@c", "Flee 2"],
+      "Slow": ["move_characters@jimmy@slow@"],
+      "Wide": ["move_m@bag"],
+      "Intimidation3": ["move_m@intimidation@unarmed", "Intimidation 3"],
+      "Chichi": ["move_f@chichi"],
+      "Gangsteri": ["move_m@gangster@var_f", "Gangster 9"],
+      "Veryslow": ["move_m@leaf_blower", "Very Slow"],
+      "Generic2": ["move_f@generic", "Generic Female"],
+      "Maneater": ["move_f@maneater"],
+      "Armored": ["anim_group_move_ballistic"],
+      "Trevor": ["move_p_m_two"],
+      "Trash": ["clipset@move@trash_fast_turn"],
+      "Toolbelt2": ["move_f@tool_belt@a", "Toolbelt Female"],
+      "Toolbelt": ["move_m@tool_belt@a", "Toolbelt Male"],
+      "Sassy2": ["move_f@sassy", "Sassy 2"],
+      "Casual6": ["move_m@casual@f", "Casual 6"],
+      "Butch3": ["move_m@hurry_butch@c", "Butch 3"],
+      "Injured2": ["move_f@injured", "Injured 2 - Female"],
+      "Sexy": ["move_f@sexy@a"],
+      "Sad5": ["move_f@sad@b", "Sad Female 2"],
+      "Sassy": ["move_m@sassy"],
+      "Sad": ["move_m@sad@a", "Sad Male"],
+      "Paramedic": ["move_paramedic"],
+      "Quick": ["move_m@quick"],
+      "Posh2": ["move_f@posh@", "Posh 2"],
+      "Lamar": ["move_characters@lamar"],
+      "Ron": ["move_characters@ron"],
+      "Cop": ["move_m@business@a"],
+      "Nervous": ["move_characters@jimmy@nervous@"],
+      "Money": ["move_m@money"],
+      "Lester": ["move_heist_lester"],
+      "Janitor2": ["move_p_m_zero_slow", "Janitor 2"],
+      "Janitor": ["move_p_m_zero_janitor"],
+      "Hobo2": ["move_m@hobo@b", "Hobo 2"],
+      "Hiking2": ["move_f@hiking", "Hiking 2"],
+      "Casual": ["move_m@casual@a"],
+      "Depressed3": ["move_f@depressed@a", "Depressed 3"],
+      "Heels": ["move_f@heels@c"],
+      "Handcuffs": ["move_m@prisoner_cuffed"],
+      "Generic": ["move_m@generic", "Generic Male"],
+      "Gangsterm": ["move_m@gangster@var_j", "Gangster 13"],
+      "Hiking": ["move_m@hiking"],
+      "Depressed2": ["move_m@depressed@b", "Depressed 2"],
+      "Gangsterh": ["move_m@gangster@var_e", "Gangster 8"],
+      "Gangsterg": ["move_m@gangster@var_d", "Gangster 7"],
+      "Flee4": ["move_m@flee@b", "Flee 4"],
+      "Franklin": ["move_p_m_one"],
+      "Gangsterb": ["move_gangster", "Gangster 2"],
+      "Buzzed": ["move_m@buzzed"],
+      "Flee3": ["move_m@flee@a", "Flee 3"],
+      "Fire": ["move_characters@franklin@fire"],
+      "Fire3": ["move_m@fire", "Fire 3"],
+      "Fire2": ["move_characters@michael@fire", "Fire 2"],
+      "Femme2": ["move_m@femme@", "Femme 2"],
+      "Drunk2": ["move_m@buzzed", "Drunk 2 - Buzzed"],
+      "Fat3": ["move_m@fat@bulky", "Fat & Bulky"],
+      "Gangsterl": ["move_m@gangster@var_i", "Gangster 12"]
+    },
+    "name": "Walks",
+    "description": "Set your walk style",
+    "id": "walk_style"
+  }
+}

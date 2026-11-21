@@ -3,6 +3,23 @@ local relieveCount = 0
 local healing = false
 local smokingWeed = false
 
+-- Highcrest: emotes come from aty_emotesv2 (scully_emotemenu is disabled). Falls back to scully if that is running.
+local function playEmote(name)
+    if GetResourceState('aty_emotesv2') == 'started' then
+        pcall(function() exports.aty_emotesv2:PlayEmote(name) end)
+    elseif GetResourceState('scully_emotemenu') == 'started' then
+        exports.scully_emotemenu:playEmoteByCommand(name)
+    end
+end
+
+local function cancelEmote()
+    if GetResourceState('aty_emotesv2') == 'started' then
+        pcall(function() exports.aty_emotesv2:CancelEmote() end)
+    elseif GetResourceState('scully_emotemenu') == 'started' then
+        exports.scully_emotemenu:cancelEmote()
+    end
+end
+
 local function healOxy()
     if not healing then
         healing = true
@@ -137,7 +154,7 @@ local function smokeWeed()
             TriggerServerEvent('hud:server:RelieveStress', math.random(15, 18))
             relieveCount += 1
             if relieveCount == 6 then
-                exports.scully_emotemenu:cancelEmote()
+                cancelEmote()
                 if smokingWeed then
                     smokingWeed = false
                     relieveCount = 0
@@ -408,7 +425,7 @@ RegisterNetEvent('consumables:client:UseJoint', function()
         local used = lib.callback.await('consumables:server:usedItem', false, 'joint')
         if not used then return end
 
-        exports.scully_emotemenu:playEmoteByCommand('joint')
+        playEmote('joint')
         TriggerEvent('evidence:client:SetStatus', 'weedsmell', 300)
         smokeWeed()
     else -- if canceled

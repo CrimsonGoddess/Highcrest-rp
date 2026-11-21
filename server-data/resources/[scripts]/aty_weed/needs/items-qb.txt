@@ -1,0 +1,41 @@
+weed_seed                    = { name = 'weed_seed', label = 'Weed Seed', weight = 10, type = 'item', image = 'seed.png', shouldClose = true, unique = false, useable = true, description = 'Standard weed seeds' },
+weed_seed_sativa             = { name = 'weed_seed_sativa', label = 'Sativa Seed', weight = 10, type = 'item', image = 'seed.png', shouldClose = true, unique = false, useable = true, description = 'Pure Sativa seeds' },
+weed_seed_indica             = { name = 'weed_seed_indica', label = 'Indica Seed', weight = 10, type = 'item', image = 'seed.png', shouldClose = true, unique = false, useable = true, description = 'Pure Indica seeds' },
+weed_seed_skunk              = { name = 'weed_seed_skunk', label = 'Skunk Seed', weight = 10, type = 'item', image = 'seed.png', shouldClose = true, unique = false, useable = true, description = 'High-potency Skunk seeds' },
+weed_seed_haze               = { name = 'weed_seed_haze', label = 'Haze Seed', weight = 10, type = 'item', image = 'seed.png', shouldClose = true, unique = false, useable = true, description = 'Extremely rare Haze seeds' },
+weed_seed_hybrid             = { name = 'weed_seed_hybrid', label = 'Hybrid Seed', weight = 10, type = 'item', image = 'seed.png', shouldClose = true, unique = false, useable = true, description = 'Genetically superior hybrid seeds' },
+
+weed_low                     = { name = 'weed_low', label = 'Low Quality Weed', weight = 10, type = 'item', image = 'weed.png', shouldClose = false, unique = false, useable = false, description = 'Dried low quality weed' },
+weed_medium                  = { name = 'weed_medium', label = 'Medium Quality Weed', weight = 10, type = 'item', image = 'weed.png', shouldClose = false, unique = false, useable = false, description = 'Dried medium quality weed' },
+weed_high                    = { name = 'weed_high', label = 'High Quality Weed', weight = 10, type = 'item', image = 'weed.png', shouldClose = false, unique = false, useable = false, description = 'Dried high quality weed' },
+weed_premium                 = { name = 'weed_premium', label = 'Premium Quality Weed', weight = 10, type = 'item', image = 'weed.png', shouldClose = false, unique = false, useable = false, description = 'Dried premium quality weed' },
+
+wet_weed_low                 = { name = 'wet_weed_low', label = 'Wet Low Quality Weed', weight = 20, type = 'item', image = 'weed_wet.png', shouldClose = true, unique = false, useable = true, description = 'Wet weed needing drying' },
+wet_weed_medium              = { name = 'wet_weed_medium', label = 'Wet Medium Quality Weed', weight = 20, type = 'item', image = 'weed_wet.png', shouldClose = true, unique = false, useable = true, description = 'Wet weed needing drying' },
+wet_weed_high                = { name = 'wet_weed_high', label = 'Wet High Quality Weed', weight = 20, type = 'item', image = 'weed_wet.png', shouldClose = true, unique = false, useable = true, description = 'Wet weed needing drying' },
+wet_weed_premium             = { name = 'wet_weed_premium', label = 'Wet Premium Quality Weed', weight = 20, type = 'item', image = 'weed_wet.png', shouldClose = true, unique = false, useable = true, description = 'Wet weed needing drying' },
+
+water_bottle                 = { name = 'water_bottle', label = 'Water Bottle', weight = 100, type = 'item', image = 'water_bottle.png', shouldClose = true, unique = false, useable = true, description = 'A bottle filled with water' },
+water_can                    = { name = 'water_can', label = 'Water Can', weight = 200, type = 'item', image = 'water_can.png', shouldClose = true, unique = false, useable = true, description = 'A can used for watering plants' },
+
+normal_fertilizer            = { name = 'normal_fertilizer', label = 'Normal Fertilizer', weight = 200, type = 'item', image = 'fertilizer.png', shouldClose = true, unique = false, useable = true, description = 'A standard fertilizer' },
+advanced_fertilizer          = { name = 'advanced_fertilizer', label = 'Advanced Fertilizer', weight = 250, type = 'item', image = 'fertilizer.png', shouldClose = true, unique = false, useable = true, description = 'An advanced fertilizer' },
+super_fertilizer             = { name = 'super_fertilizer', label = 'Super Fertilizer', weight = 300, type = 'item', image = 'fertilizer.png', shouldClose = true, unique = false, useable = true, description = 'A super fertilizer' },
+
+weed_bag                     = { name = 'weed_bag', label = 'Weed Bag', weight = 10, type = 'item', image = 'weed_bag_empty.png', shouldClose = true, unique = false, useable = true, description = 'An empty bag for weed' },
+paper                        = { name = 'paper', label = 'Paper', weight = 1, type = 'item', image = 'paper.png', shouldClose = true, unique = false, useable = true, description = 'Rolling paper' },
+ducttape                     = { name = 'ducttape', label = 'Duct Tape', weight = 50, type = 'item', image = 'ducttape.png', shouldClose = true, unique = false, useable = true, description = 'Used for packing bricks' },
+
+joint_low                    = { name = 'joint_low', label = 'Low Quality Joint', weight = 5, type = 'item', image = 'joint.png', shouldClose = true, unique = false, useable = true, description = 'Rollie' },
+joint_medium                 = { name = 'joint_medium', label = 'Medium Quality Joint', weight = 5, type = 'item', image = 'joint.png', shouldClose = true, unique = false, useable = true, description = 'Medium rollie' },
+joint_high                   = { name = 'joint_high', label = 'High Quality Joint', weight = 5, type = 'item', image = 'joint.png', shouldClose = true, unique = false, useable = true, description = 'High quality rollie' },
+joint_premium                = { name = 'joint_premium', label = 'Premium Quality Joint', weight = 5, type = 'item', image = 'joint.png', shouldClose = true, unique = false, useable = true, description = 'Premium rollie' },
+
+weed_small_bag               = { name = 'weed_small_bag', label = 'Small Weed Bag', weight = 50, type = 'item', image = 'weed_bag.png', shouldClose = true, unique = false, useable = true, description = 'A small bag of weed' },
+weed_medium_bag              = { name = 'weed_medium_bag', label = 'Medium Weed Bag', weight = 100, type = 'item', image = 'weed_bag.png', shouldClose = true, unique = false, useable = true, description = 'A medium bag of weed' },
+weed_large_bag               = { name = 'weed_large_bag', label = 'Large Weed Bag', weight = 150, type = 'item', image = 'weed_bag.png', shouldClose = true, unique = false, useable = true, description = 'A large bag of weed' },
+weed_brick                   = { name = 'weed_brick', label = 'Weed Brick', weight = 500, type = 'item', image = 'weed_brick.png', shouldClose = true, unique = false, useable = true, description = 'A compressed brick of weed' },
+
+uv_lamp                      = { name = 'uv_lamp', label = 'UV Lamp', weight = 500, type = 'item', image = 'lamp.png', shouldClose = true, unique = false, useable = true, description = 'Indoor UV grow lamp' },
+heater                       = { name = 'heater', label = 'Electric Heater', weight = 500, type = 'item', image = 'heater.png', shouldClose = true, unique = false, useable = true, description = 'Indoor electric heater' },
+drying_rack                  = { name = 'drying_rack', label = 'Drying Rack', weight = 1000, type = 'item', image = 'rack.png', shouldClose = true, unique = false, useable = true, description = 'Rack for curing weed' },

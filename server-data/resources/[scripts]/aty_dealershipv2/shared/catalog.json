@@ -1,0 +1,6887 @@
+{
+	"bruiser3": {
+		"hash": "bruiser3",
+		"price": 63687,
+		"name": "Nightmare Bruiser",
+		"label": "Benefactor",
+		"model": "bruiser3",
+		"category": "offroad"
+	},
+	"packer": {
+		"hash": "packer",
+		"price": 60714,
+		"name": "Packer",
+		"label": "MTL",
+		"model": "packer",
+		"category": "commercial"
+	},
+	"gauntlet6": {
+		"hash": "gauntlet6",
+		"price": 81665,
+		"name": "Hotring Hellfire",
+		"label": "Bravado",
+		"model": "gauntlet6",
+		"category": "sports"
+	},
+	"tornado": {
+		"hash": "tornado",
+		"price": 60635,
+		"name": "Tornado",
+		"label": "Declasse",
+		"model": "tornado",
+		"category": "sportsclassics"
+	},
+	"imperator3": {
+		"hash": "imperator3",
+		"price": 80296,
+		"name": "Nightmare Imperator",
+		"label": "Vapid",
+		"model": "imperator3",
+		"category": "muscle"
+	},
+	"slamvan6": {
+		"hash": "slamvan6",
+		"price": 68476,
+		"name": "Nightmare Slamvan",
+		"label": "Vapid",
+		"model": "slamvan6",
+		"category": "muscle"
+	},
+	"tampa": {
+		"hash": "tampa",
+		"price": 70442,
+		"name": "Tampa",
+		"label": "Declasse",
+		"model": "tampa",
+		"category": "muscle"
+	},
+	"halftrack": {
+		"hash": "halftrack",
+		"price": 34933,
+		"name": "Half-track",
+		"label": "Bravado",
+		"model": "halftrack",
+		"category": "military"
+	},
+	"conada": {
+		"hash": "conada",
+		"price": 6931736,
+		"name": "Conada",
+		"label": "Buckingham",
+		"model": "conada",
+		"category": "helicopters"
+	},
+	"impaler3": {
+		"hash": "impaler3",
+		"price": 84076,
+		"name": "Future Shock Impaler",
+		"label": "Declasse",
+		"model": "impaler3",
+		"category": "muscle"
+	},
+	"tulip2": {
+		"hash": "tulip2",
+		"price": 74746,
+		"name": "Tulip M-100",
+		"label": "Declasse",
+		"model": "tulip2",
+		"category": "muscle"
+	},
+	"slamvan4": {
+		"hash": "slamvan4",
+		"price": 68476,
+		"name": "Apocalypse Slamvan",
+		"label": "Vapid",
+		"model": "slamvan4",
+		"category": "muscle"
+	},
+	"asterope": {
+		"hash": "asterope",
+		"price": 64174,
+		"name": "Asterope",
+		"label": "Karin",
+		"model": "asterope",
+		"category": "sedans"
+	},
+	"issi6": {
+		"hash": "issi6",
+		"price": 74235,
+		"name": "Nightmare Issi",
+		"label": "Weeny",
+		"model": "issi6",
+		"category": "compacts"
+	},
+	"ardent": {
+		"hash": "ardent",
+		"price": 79425,
+		"name": "Ardent",
+		"label": "Ocelot",
+		"model": "ardent",
+		"category": "sportsclassics"
+	},
+	"carbonrs": {
+		"hash": "carbonrs",
+		"price": 24649,
+		"name": "Carbon RS",
+		"label": "Nagasaki",
+		"model": "carbonrs",
+		"category": "motorcycles"
+	},
+	"dinghy2": {
+		"hash": "dinghy2",
+		"price": 446680,
+		"name": "Dinghy",
+		"label": "Nagasaki",
+		"model": "dinghy2",
+		"category": "boats"
+	},
+	"asea2": {
+		"hash": "asea2",
+		"price": 63374,
+		"name": "Asea (Snow)",
+		"label": "Declasse",
+		"model": "asea2",
+		"category": "sedans"
+	},
+	"cavalcade2": {
+		"hash": "cavalcade2",
+		"price": 63694,
+		"name": "Cavalcade",
+		"label": "Albany",
+		"model": "cavalcade2",
+		"category": "suvs"
+	},
+	"phoenix": {
+		"hash": "phoenix",
+		"price": 78433,
+		"name": "Phoenix",
+		"label": "Imponte",
+		"model": "phoenix",
+		"category": "muscle"
+	},
+	"entity2": {
+		"hash": "entity2",
+		"price": 89286,
+		"name": "Entity XXR",
+		"label": "Överflöd",
+		"model": "entity2",
+		"category": "super"
+	},
+	"bus": {
+		"hash": "bus",
+		"price": 42481,
+		"name": "Bus",
+		"label": "",
+		"model": "bus",
+		"category": "service"
+	},
+	"scarab2": {
+		"hash": "scarab2",
+		"price": 39724,
+		"name": "Future Shock Scarab",
+		"label": "HVY",
+		"model": "scarab2",
+		"category": "military"
+	},
+	"prairie": {
+		"hash": "prairie",
+		"price": 67519,
+		"name": "Prairie",
+		"label": "Bollokan",
+		"model": "prairie",
+		"category": "compacts"
+	},
+	"bison": {
+		"hash": "bison",
+		"price": 62297,
+		"name": "Bison",
+		"label": "Bravado",
+		"model": "bison",
+		"category": "vans"
+	},
+	"bati": {
+		"hash": "bati",
+		"price": 25838,
+		"name": "Bati 801",
+		"label": "Pegassi",
+		"model": "bati",
+		"category": "motorcycles"
+	},
+	"innovation": {
+		"hash": "innovation",
+		"price": 23509,
+		"name": "Innovation",
+		"label": "LCC",
+		"model": "innovation",
+		"category": "motorcycles"
+	},
+	"scrap": {
+		"hash": "scrap",
+		"price": 52886,
+		"name": "Scrap Truck",
+		"label": "",
+		"model": "scrap",
+		"category": "utility"
+	},
+	"swift": {
+		"hash": "swift",
+		"price": 6504898,
+		"name": "Swift",
+		"label": "Buckingham",
+		"model": "swift",
+		"category": "helicopters"
+	},
+	"hauler": {
+		"hash": "hauler",
+		"price": 48240,
+		"name": "Hauler",
+		"label": "JoBuilt",
+		"model": "hauler",
+		"category": "commercial"
+	},
+	"broadway": {
+		"hash": "broadway",
+		"price": 61702,
+		"name": "Broadway",
+		"label": "Classique",
+		"model": "broadway",
+		"category": "muscle"
+	},
+	"peyote": {
+		"hash": "peyote",
+		"price": 60635,
+		"name": "Peyote",
+		"label": "Vapid",
+		"model": "peyote",
+		"category": "sportsclassics"
+	},
+	"t20": {
+		"hash": "t20",
+		"price": 83022,
+		"name": "Progen T20",
+		"label": "Progen",
+		"model": "t20",
+		"category": "super"
+	},
+	"seasparrow2": {
+		"hash": "seasparrow2",
+		"price": 7760028,
+		"name": "Sparrow",
+		"label": "",
+		"model": "seasparrow2",
+		"category": "helicopters"
+	},
+	"contender": {
+		"hash": "contender",
+		"price": 68578,
+		"name": "Contender",
+		"label": "Vapid",
+		"model": "contender",
+		"category": "suvs"
+	},
+	"bulldozer": {
+		"hash": "bulldozer",
+		"price": 9376,
+		"name": "Dozer",
+		"label": "HVY",
+		"model": "bulldozer",
+		"category": "industrial"
+	},
+	"voodoo": {
+		"hash": "voodoo",
+		"price": 66162,
+		"name": "Voodoo Custom",
+		"label": "Declasse",
+		"model": "voodoo",
+		"category": "muscle"
+	},
+	"manchez2": {
+		"hash": "manchez2",
+		"price": 21545,
+		"name": "Manchez Scout",
+		"label": "Maibatsu",
+		"model": "manchez2",
+		"category": "motorcycles"
+	},
+	"polgauntlet": {
+		"hash": "polgauntlet",
+		"price": 81768,
+		"name": "Gauntlet Interceptor",
+		"label": "Bravado",
+		"model": "polgauntlet",
+		"category": "emergency"
+	},
+	"avenger2": {
+		"hash": "avenger2",
+		"price": 1953425,
+		"name": "Avenger (Prop)",
+		"label": "Mammoth",
+		"model": "avenger2",
+		"category": "planes"
+	},
+	"calico": {
+		"hash": "calico",
+		"price": 82150,
+		"name": "Calico GTF",
+		"label": "Karin",
+		"model": "calico",
+		"category": "sports"
+	},
+	"stingertt": {
+		"hash": "stingertt",
+		"price": 87213,
+		"name": "Itali GTO Stinger TT",
+		"label": "Grotti",
+		"model": "stingertt",
+		"category": "sports"
+	},
+	"zion3": {
+		"hash": "zion3",
+		"price": 74281,
+		"name": "Zion Classic",
+		"label": "Übermacht",
+		"model": "zion3",
+		"category": "sportsclassics"
+	},
+	"ratloader2": {
+		"hash": "ratloader2",
+		"price": 65562,
+		"name": "Rat-Truck",
+		"label": "Bravado",
+		"model": "ratloader2",
+		"category": "muscle"
+	},
+	"swift2": {
+		"hash": "swift2",
+		"price": 6588870,
+		"name": "Swift Deluxe",
+		"label": "Buckingham",
+		"model": "swift2",
+		"category": "helicopters"
+	},
+	"ellie": {
+		"hash": "ellie",
+		"price": 75782,
+		"name": "Ellie",
+		"label": "Vapid",
+		"model": "ellie",
+		"category": "muscle"
+	},
+	"weevil2": {
+		"hash": "weevil2",
+		"price": 83800,
+		"name": "Weevil Custom",
+		"label": "BF",
+		"model": "weevil2",
+		"category": "muscle"
+	},
+	"fusilade": {
+		"hash": "fusilade",
+		"price": 81251,
+		"name": "Fusilade",
+		"label": "Schyster",
+		"model": "fusilade",
+		"category": "sports"
+	},
+	"polimpaler5": {
+		"hash": "polimpaler5",
+		"price": 61195,
+		"name": "Impaler SZ Cruiser",
+		"label": "Declasse",
+		"model": "polimpaler5",
+		"category": "emergency"
+	},
+	"tanker": {
+		"hash": "tanker",
+		"price": 5748,
+		"name": "Tanker Trailer",
+		"label": "",
+		"model": "tanker",
+		"category": "utility"
+	},
+	"scarab": {
+		"hash": "scarab",
+		"price": 39724,
+		"name": "Apocalypse Scarab",
+		"label": "HVY",
+		"model": "scarab",
+		"category": "military"
+	},
+	"scarab3": {
+		"hash": "scarab3",
+		"price": 39724,
+		"name": "Nightmare Scarab",
+		"label": "HVY",
+		"model": "scarab3",
+		"category": "military"
+	},
+	"tempesta": {
+		"hash": "tempesta",
+		"price": 81980,
+		"name": "Tempesta",
+		"label": "Pegassi",
+		"model": "tempesta",
+		"category": "super"
+	},
+	"proptrailer": {
+		"hash": "proptrailer",
+		"price": 5668,
+		"name": "Prop Trailer",
+		"label": "",
+		"model": "proptrailer",
+		"category": "utility"
+	},
+	"trailers": {
+		"hash": "trailers",
+		"price": 5668,
+		"name": "Trailer (Container)",
+		"label": "",
+		"model": "trailers",
+		"category": "utility"
+	},
+	"entityxf": {
+		"hash": "entityxf",
+		"price": 84601,
+		"name": "Entity XF",
+		"label": "Överflöd",
+		"model": "entityxf",
+		"category": "super"
+	},
+	"terminus": {
+		"hash": "terminus",
+		"price": 71490,
+		"name": "Terminus",
+		"label": "Canis",
+		"model": "terminus",
+		"category": "offroad"
+	},
+	"formula": {
+		"hash": "formula",
+		"price": 106933,
+		"name": "PR4",
+		"label": "Progen",
+		"model": "formula",
+		"category": "openwheel"
+	},
+	"nero2": {
+		"hash": "nero2",
+		"price": 88062,
+		"name": "Nero Custom",
+		"label": "Truffade",
+		"model": "nero2",
+		"category": "super"
+	},
+	"ruiner3": {
+		"hash": "ruiner3",
+		"price": 80117,
+		"name": "Ruiner (Wrecked)",
+		"label": "Imponte",
+		"model": "ruiner3",
+		"category": "muscle"
+	},
+	"blade": {
+		"hash": "blade",
+		"price": 70520,
+		"name": "Blade",
+		"label": "Vapid",
+		"model": "blade",
+		"category": "muscle"
+	},
+	"paradise": {
+		"hash": "paradise",
+		"price": 63310,
+		"name": "Paradise",
+		"label": "Bravado",
+		"model": "paradise",
+		"category": "vans"
+	},
+	"toros": {
+		"hash": "toros",
+		"price": 81091,
+		"name": "Toros",
+		"label": "Pegassi",
+		"model": "toros",
+		"category": "suvs"
+	},
+	"sabregt2": {
+		"hash": "sabregt2",
+		"price": 77489,
+		"name": "Sabre GT",
+		"label": "Declasse",
+		"model": "sabregt2",
+		"category": "muscle"
+	},
+	"peyote2": {
+		"hash": "peyote2",
+		"price": 77875,
+		"name": "Peyote Gasser",
+		"label": "Vapid",
+		"model": "peyote2",
+		"category": "muscle"
+	},
+	"faction": {
+		"hash": "faction",
+		"price": 77450,
+		"name": "Faction",
+		"label": "Willard",
+		"model": "faction",
+		"category": "muscle"
+	},
+	"lynx": {
+		"hash": "lynx",
+		"price": 81739,
+		"name": "Lynx",
+		"label": "Ocelot",
+		"model": "lynx",
+		"category": "sports"
+	},
+	"panthere": {
+		"hash": "panthere",
+		"price": 82311,
+		"name": "Panthere",
+		"label": "Toundra",
+		"model": "panthere",
+		"category": "sports"
+	},
+	"baletrailer": {
+		"hash": "baletrailer",
+		"price": 5668,
+		"name": "Baletrailer",
+		"label": "",
+		"model": "baletrailer",
+		"category": "utility"
+	},
+	"everon": {
+		"hash": "everon",
+		"price": 68803,
+		"name": "Everon",
+		"label": "Karin",
+		"model": "everon",
+		"category": "offroad"
+	},
+	"deluxo": {
+		"hash": "deluxo",
+		"price": 70738,
+		"name": "Deluxo",
+		"label": "Imponte",
+		"model": "deluxo",
+		"category": "sportsclassics"
+	},
+	"supervolito": {
+		"hash": "supervolito",
+		"price": 6905749,
+		"name": "SuperVolito",
+		"label": "Buckingham",
+		"model": "supervolito",
+		"category": "helicopters"
+	},
+	"gp1": {
+		"hash": "gp1",
+		"price": 84220,
+		"name": "GP1",
+		"label": "Progen",
+		"model": "gp1",
+		"category": "super"
+	},
+	"ripley": {
+		"hash": "ripley",
+		"price": 38773,
+		"name": "Ripley",
+		"label": "",
+		"model": "ripley",
+		"category": "utility"
+	},
+	"dump": {
+		"hash": "dump",
+		"price": 24629,
+		"name": "Dump",
+		"label": "HVY",
+		"model": "dump",
+		"category": "industrial"
+	},
+	"baller": {
+		"hash": "baller",
+		"price": 65628,
+		"name": "Baller",
+		"label": "Gallivanter",
+		"model": "baller",
+		"category": "suvs"
+	},
+	"vectre": {
+		"hash": "vectre",
+		"price": 73202,
+		"name": "Vectre",
+		"label": "Emperor",
+		"model": "vectre",
+		"category": "sports"
+	},
+	"trophytruck": {
+		"hash": "trophytruck",
+		"price": 71559,
+		"name": "Trophy Truck",
+		"label": "Vapid",
+		"model": "trophytruck",
+		"category": "offroad"
+	},
+	"freightcar2": {
+		"hash": "freightcar2",
+		"price": 194680,
+		"name": "Freight Train (Flatbed Trailer)",
+		"label": "",
+		"model": "freightcar2",
+		"category": "trains"
+	},
+	"brickade": {
+		"hash": "brickade",
+		"price": 54416,
+		"name": "Brickade",
+		"label": "MTL",
+		"model": "brickade",
+		"category": "service"
+	},
+	"cyclone": {
+		"hash": "cyclone",
+		"price": 68875,
+		"name": "Cyclone",
+		"label": "Coil",
+		"model": "cyclone",
+		"category": "super"
+	},
+	"cheburek": {
+		"hash": "cheburek",
+		"price": 74166,
+		"name": "Cheburek",
+		"label": "RUNE",
+		"model": "cheburek",
+		"category": "sportsclassics"
+	},
+	"jackal": {
+		"hash": "jackal",
+		"price": 76324,
+		"name": "Jackal",
+		"label": "Ocelot",
+		"model": "jackal",
+		"category": "coupes"
+	},
+	"predator": {
+		"hash": "predator",
+		"price": 412680,
+		"name": "Police Predator",
+		"label": "",
+		"model": "predator",
+		"category": "boats"
+	},
+	"phantom3": {
+		"hash": "phantom3",
+		"price": 69772,
+		"name": "Phantom Custom",
+		"label": "JoBuilt",
+		"model": "phantom3",
+		"category": "commercial"
+	},
+	"burrito2": {
+		"hash": "burrito2",
+		"price": 61195,
+		"name": "Bugstars Burrito",
+		"label": "Declasse",
+		"model": "burrito2",
+		"category": "vans"
+	},
+	"feltzer3": {
+		"hash": "feltzer3",
+		"price": 76445,
+		"name": "Stirling GT",
+		"label": "Benefactor",
+		"model": "feltzer3",
+		"category": "sportsclassics"
+	},
+	"dukes3": {
+		"hash": "dukes3",
+		"price": 78577,
+		"name": "Beater Dukes",
+		"label": "Imponte",
+		"model": "dukes3",
+		"category": "muscle"
+	},
+	"youga3": {
+		"hash": "youga3",
+		"price": 63150,
+		"name": "Youga Classic 4x4",
+		"label": "Bravado",
+		"model": "youga3",
+		"category": "vans"
+	},
+	"zhaba": {
+		"hash": "zhaba",
+		"price": 50950,
+		"name": "Zhaba",
+		"label": "RUNE",
+		"model": "zhaba",
+		"category": "offroad"
+	},
+	"burrito5": {
+		"hash": "burrito5",
+		"price": 61195,
+		"name": "Burrito (Snow)",
+		"label": "Declasse",
+		"model": "burrito5",
+		"category": "vans"
+	},
+	"daemon": {
+		"hash": "daemon",
+		"price": 22321,
+		"name": "Daemon",
+		"label": "Western",
+		"model": "daemon",
+		"category": "motorcycles"
+	},
+	"coquette3": {
+		"hash": "coquette3",
+		"price": 74621,
+		"name": "Coquette BlackFin",
+		"label": "Invetero",
+		"model": "coquette3",
+		"category": "muscle"
+	},
+	"fq2": {
+		"hash": "fq2",
+		"price": 65442,
+		"name": "FQ2",
+		"label": "Fathom",
+		"model": "fq2",
+		"category": "suvs"
+	},
+	"comet5": {
+		"hash": "comet5",
+		"price": 78583,
+		"name": "Comet SR",
+		"label": "Pfister",
+		"model": "comet5",
+		"category": "sports"
+	},
+	"tyrant": {
+		"hash": "tyrant",
+		"price": 88321,
+		"name": "Tyrant",
+		"label": "Överflöd",
+		"model": "tyrant",
+		"category": "super"
+	},
+	"tr4": {
+		"hash": "tr4",
+		"price": 5748,
+		"name": "Trailer (Packed Car Carrier)",
+		"label": "",
+		"model": "tr4",
+		"category": "utility"
+	},
+	"vortex": {
+		"hash": "vortex",
+		"price": 25612,
+		"name": "Vortex",
+		"label": "Pegassi",
+		"model": "vortex",
+		"category": "motorcycles"
+	},
+	"everon2": {
+		"hash": "everon2",
+		"price": 79842,
+		"name": "Hotring Everon",
+		"label": "Karin",
+		"model": "everon2",
+		"category": "sports"
+	},
+	"youga4": {
+		"hash": "youga4",
+		"price": 60252,
+		"name": "Youga Custom",
+		"label": "Vapid",
+		"model": "youga4",
+		"category": "vans"
+	},
+	"zr350": {
+		"hash": "zr350",
+		"price": 79974,
+		"name": "ZR350",
+		"label": "Annis",
+		"model": "zr350",
+		"category": "sports"
+	},
+	"panto": {
+		"hash": "panto",
+		"price": 67549,
+		"name": "Panto",
+		"label": "Benefactor",
+		"model": "panto",
+		"category": "compacts"
+	},
+	"boattrailer3": {
+		"hash": "boattrailer3",
+		"price": 5668,
+		"name": "Boat Trailer (Seashark)",
+		"label": "",
+		"model": "boattrailer3",
+		"category": "utility"
+	},
+	"polgreenwood": {
+		"hash": "polgreenwood",
+		"price": 81768,
+		"name": "Greenwood Cruiser",
+		"label": "Bravado",
+		"model": "polgreenwood",
+		"category": "emergency"
+	},
+	"utillitruck2": {
+		"hash": "utillitruck2",
+		"price": 50131,
+		"name": "Utility Truck (Cargo)",
+		"label": "Vapid",
+		"model": "utillitruck2",
+		"category": "utility"
+	},
+	"lm87": {
+		"hash": "lm87",
+		"price": 84509,
+		"name": "LM87",
+		"label": "Benefactor",
+		"model": "lm87",
+		"category": "super"
+	},
+	"dodo": {
+		"hash": "dodo",
+		"price": 1321065,
+		"name": "Dodo",
+		"label": "Mammoth",
+		"model": "dodo",
+		"category": "planes"
+	},
+	"schafter4": {
+		"hash": "schafter4",
+		"price": 65602,
+		"name": "Schafter LWB",
+		"label": "Benefactor",
+		"model": "schafter4",
+		"category": "sports"
+	},
+	"castigator": {
+		"hash": "castigator",
+		"price": 83125,
+		"name": "Castigator",
+		"label": "Canis",
+		"model": "castigator",
+		"category": "suvs"
+	},
+	"blazer": {
+		"hash": "blazer",
+		"price": 21457,
+		"name": "Blazer",
+		"label": "Nagasaki",
+		"model": "blazer",
+		"category": "offroad"
+	},
+	"freighttrailer": {
+		"hash": "freighttrailer",
+		"price": 5668,
+		"name": "Army Trailer",
+		"label": "",
+		"model": "freighttrailer",
+		"category": "utility"
+	},
+	"riot2": {
+		"hash": "riot2",
+		"price": 59094,
+		"name": "RCV",
+		"label": "",
+		"model": "riot2",
+		"category": "emergency"
+	},
+	"airtug": {
+		"hash": "airtug",
+		"price": 18786,
+		"name": "Airtug",
+		"label": "HVY",
+		"model": "airtug",
+		"category": "utility"
+	},
+	"benson": {
+		"hash": "benson",
+		"price": 60635,
+		"name": "Benson",
+		"label": "Vapid",
+		"model": "benson",
+		"category": "commercial"
+	},
+	"voodoo2": {
+		"hash": "voodoo2",
+		"price": 63070,
+		"name": "Voodoo",
+		"label": "Declasse",
+		"model": "voodoo2",
+		"category": "muscle"
+	},
+	"longfin": {
+		"hash": "longfin",
+		"price": 500680,
+		"name": "Longfin",
+		"label": "Shitzu",
+		"model": "longfin",
+		"category": "boats"
+	},
+	"submersible2": {
+		"hash": "submersible2",
+		"price": 787416,
+		"name": "Kraken",
+		"label": "",
+		"model": "submersible2",
+		"category": "boats"
+	},
+	"deathbike3": {
+		"hash": "deathbike3",
+		"price": 25195,
+		"name": "Nightmare Deathbike",
+		"label": "Western",
+		"model": "deathbike3",
+		"category": "motorcycles"
+	},
+	"freight2": {
+		"hash": "freight2",
+		"price": 194680,
+		"name": "Freight Train (Chop Shop)",
+		"label": "",
+		"model": "freight2",
+		"category": "trains"
+	},
+	"paragon3": {
+		"hash": "paragon3",
+		"price": 74900,
+		"name": "Paragon S",
+		"label": "Enus",
+		"model": "paragon3",
+		"category": "sports"
+	},
+	"asbo": {
+		"hash": "asbo",
+		"price": 63020,
+		"name": "Asbo",
+		"label": "Maxwell",
+		"model": "asbo",
+		"category": "compacts"
+	},
+	"cheetah2": {
+		"hash": "cheetah2",
+		"price": 82724,
+		"name": "Cheetah Classic",
+		"label": "Grotti",
+		"model": "cheetah2",
+		"category": "sportsclassics"
+	},
+	"coureur": {
+		"hash": "coureur",
+		"price": 77754,
+		"name": "La Coureuse",
+		"label": "Penaud",
+		"model": "coureur",
+		"category": "sports"
+	},
+	"raketrailer": {
+		"hash": "raketrailer",
+		"price": 5668,
+		"name": "Trailer (Rake)",
+		"label": "",
+		"model": "raketrailer",
+		"category": "utility"
+	},
+	"tr3": {
+		"hash": "tr3",
+		"price": 5748,
+		"name": "Trailer (Boat)",
+		"label": "",
+		"model": "tr3",
+		"category": "utility"
+	},
+	"lguard": {
+		"hash": "lguard",
+		"price": 62617,
+		"name": "Lifeguard",
+		"label": "Declasse",
+		"model": "lguard",
+		"category": "emergency"
+	},
+	"novak": {
+		"hash": "novak",
+		"price": 78077,
+		"name": "Novak",
+		"label": "Lampadati",
+		"model": "novak",
+		"category": "suvs"
+	},
+	"towtruck4": {
+		"hash": "towtruck4",
+		"price": 62901,
+		"name": "Tow Truck",
+		"label": "",
+		"model": "towtruck4",
+		"category": "utility"
+	},
+	"mule3": {
+		"hash": "mule3",
+		"price": 52599,
+		"name": "Mule (Heist)",
+		"label": "Maibatsu",
+		"model": "mule3",
+		"category": "commercial"
+	},
+	"stinger": {
+		"hash": "stinger",
+		"price": 74712,
+		"name": "Stinger",
+		"label": "Grotti",
+		"model": "stinger",
+		"category": "sportsclassics"
+	},
+	"stratum": {
+		"hash": "stratum",
+		"price": 68894,
+		"name": "Stratum",
+		"label": "Zirconium",
+		"model": "stratum",
+		"category": "sedans"
+	},
+	"mule5": {
+		"hash": "mule5",
+		"price": 52599,
+		"name": "Box Truck Mule",
+		"label": "Maibatsu",
+		"model": "mule5",
+		"category": "commercial"
+	},
+	"howard": {
+		"hash": "howard",
+		"price": 2587839,
+		"name": "Howard NX-25",
+		"label": "Buckingham",
+		"model": "howard",
+		"category": "planes"
+	},
+	"streamer216": {
+		"hash": "streamer216",
+		"price": 1574232,
+		"name": "Streamer216",
+		"label": "Mammoth",
+		"model": "streamer216",
+		"category": "planes"
+	},
+	"blazer5": {
+		"hash": "blazer5",
+		"price": 25680,
+		"name": "Blazer Aqua",
+		"label": "Nagasaki",
+		"model": "blazer5",
+		"category": "offroad"
+	},
+	"armytanker": {
+		"hash": "armytanker",
+		"price": 5748,
+		"name": "Army Trailer (Tanker)",
+		"label": "",
+		"model": "armytanker",
+		"category": "utility"
+	},
+	"scorcher": {
+		"hash": "scorcher",
+		"price": 2782,
+		"name": "Scorcher",
+		"label": "",
+		"model": "scorcher",
+		"category": "cycles"
+	},
+	"stafford": {
+		"hash": "stafford",
+		"price": 62882,
+		"name": "Stafford",
+		"label": "Enus",
+		"model": "stafford",
+		"category": "sedans"
+	},
+	"policeold1": {
+		"hash": "policeold1",
+		"price": 58720,
+		"name": "Police Rancher",
+		"label": "Declasse",
+		"model": "policeold1",
+		"category": "emergency"
+	},
+	"tigon": {
+		"hash": "tigon",
+		"price": 86363,
+		"name": "Tigon",
+		"label": "Lampadati",
+		"model": "tigon",
+		"category": "super"
+	},
+	"barracks3": {
+		"hash": "barracks3",
+		"price": 53283,
+		"name": "Barracks",
+		"label": "HVY",
+		"model": "barracks3",
+		"category": "military"
+	},
+	"seminole2": {
+		"hash": "seminole2",
+		"price": 64904,
+		"name": "Seminole Frontier",
+		"label": "Canis",
+		"model": "seminole2",
+		"category": "suvs"
+	},
+	"kamacho": {
+		"hash": "kamacho",
+		"price": 67315,
+		"name": "Kamacho",
+		"label": "Canis",
+		"model": "kamacho",
+		"category": "offroad"
+	},
+	"submersible": {
+		"hash": "submersible",
+		"price": 718616,
+		"name": "Submersible",
+		"label": "",
+		"model": "submersible",
+		"category": "boats"
+	},
+	"jugular": {
+		"hash": "jugular",
+		"price": 81412,
+		"name": "Jugular",
+		"label": "Ocelot",
+		"model": "jugular",
+		"category": "sports"
+	},
+	"nimbus": {
+		"hash": "nimbus",
+		"price": 1896246,
+		"name": "Nimbus",
+		"label": "Buckingham",
+		"model": "nimbus",
+		"category": "planes"
+	},
+	"btype": {
+		"hash": "btype",
+		"price": 69018,
+		"name": "Roosevelt",
+		"label": "Albany",
+		"model": "btype",
+		"category": "sportsclassics"
+	},
+	"gburrito": {
+		"hash": "gburrito",
+		"price": 61195,
+		"name": "Gang Burrito (Lost MC)",
+		"label": "Declasse",
+		"model": "gburrito",
+		"category": "vans"
+	},
+	"mesa2": {
+		"hash": "mesa2",
+		"price": 57125,
+		"name": "Mesa (Snow)",
+		"label": "Canis",
+		"model": "mesa2",
+		"category": "suvs"
+	},
+	"yosemite2": {
+		"hash": "yosemite2",
+		"price": 74171,
+		"name": "Yosemite Drift",
+		"label": "Declasse",
+		"model": "yosemite2",
+		"category": "muscle"
+	},
+	"yosemite": {
+		"hash": "yosemite",
+		"price": 69338,
+		"name": "Yosemite",
+		"label": "Declasse",
+		"model": "yosemite",
+		"category": "muscle"
+	},
+	"rcbandito": {
+		"hash": "rcbandito",
+		"price": 44530,
+		"name": "RC Bandito",
+		"label": "",
+		"model": "rcbandito",
+		"category": "offroad"
+	},
+	"sadler2": {
+		"hash": "sadler2",
+		"price": 62297,
+		"name": "Sadler (Snow)",
+		"label": "Vapid",
+		"model": "sadler2",
+		"category": "utility"
+	},
+	"kuruma": {
+		"hash": "kuruma",
+		"price": 77445,
+		"name": "Kuruma",
+		"label": "Karin",
+		"model": "kuruma",
+		"category": "sports"
+	},
+	"tribike": {
+		"hash": "tribike",
+		"price": 3622,
+		"name": "Whippet Race Bike",
+		"label": "",
+		"model": "tribike",
+		"category": "cycles"
+	},
+	"ingot": {
+		"hash": "ingot",
+		"price": 53344,
+		"name": "Ingot",
+		"label": "Vulcar",
+		"model": "ingot",
+		"category": "sedans"
+	},
+	"monster5": {
+		"hash": "monster5",
+		"price": 64365,
+		"name": "Nightmare Sasquatch",
+		"label": "Bravado",
+		"model": "monster5",
+		"category": "offroad"
+	},
+	"thrax": {
+		"hash": "thrax",
+		"price": 83929,
+		"name": "Thrax",
+		"label": "Truffade",
+		"model": "thrax",
+		"category": "super"
+	},
+	"speedo5": {
+		"hash": "speedo5",
+		"price": 70653,
+		"name": "Speedo Custom",
+		"label": "Vapid",
+		"model": "speedo5",
+		"category": "vans"
+	},
+	"bagger": {
+		"hash": "bagger",
+		"price": 19934,
+		"name": "Bagger",
+		"label": "Western",
+		"model": "bagger",
+		"category": "motorcycles"
+	},
+	"stalion": {
+		"hash": "stalion",
+		"price": 74781,
+		"name": "Stallion",
+		"label": "Declasse",
+		"model": "stalion",
+		"category": "muscle"
+	},
+	"openwheel2": {
+		"hash": "openwheel2",
+		"price": 107315,
+		"name": "DR1",
+		"label": "Declasse",
+		"model": "openwheel2",
+		"category": "openwheel"
+	},
+	"cavalcade3": {
+		"hash": "cavalcade3",
+		"price": 67959,
+		"name": "Cavalcade XL",
+		"label": "Albany",
+		"model": "cavalcade3",
+		"category": "suvs"
+	},
+	"tractor2": {
+		"hash": "tractor2",
+		"price": 24703,
+		"name": "Fieldmaster",
+		"label": "Stanley",
+		"model": "tractor2",
+		"category": "utility"
+	},
+	"verus": {
+		"hash": "verus",
+		"price": 16526,
+		"name": "Verus",
+		"label": "Dinka",
+		"model": "verus",
+		"category": "offroad"
+	},
+	"jetmax": {
+		"hash": "jetmax",
+		"price": 478680,
+		"name": "Jetmax",
+		"label": "Shitzu",
+		"model": "jetmax",
+		"category": "boats"
+	},
+	"rubble": {
+		"hash": "rubble",
+		"price": 54789,
+		"name": "Rubble",
+		"label": "JoBuilt",
+		"model": "rubble",
+		"category": "industrial"
+	},
+	"minivan2": {
+		"hash": "minivan2",
+		"price": 58450,
+		"name": "Minivan Custom",
+		"label": "Vapid",
+		"model": "minivan2",
+		"category": "vans"
+	},
+	"annihilator2": {
+		"hash": "annihilator2",
+		"price": 5947464,
+		"name": "Annihilator Stealth",
+		"label": "Western",
+		"model": "annihilator2",
+		"category": "helicopters"
+	},
+	"driftfr36": {
+		"hash": "driftfr36",
+		"price": 75045,
+		"name": "FR36 (Drift)",
+		"label": "Fathom",
+		"model": "driftfr36",
+		"category": "coupes"
+	},
+	"baller4": {
+		"hash": "baller4",
+		"price": 74384,
+		"name": "Baller LE LWB",
+		"label": "Gallivanter",
+		"model": "baller4",
+		"category": "suvs"
+	},
+	"frogger": {
+		"hash": "frogger",
+		"price": 6367865,
+		"name": "Frogger",
+		"label": "Maibatsu",
+		"model": "frogger",
+		"category": "helicopters"
+	},
+	"jester3": {
+		"hash": "jester3",
+		"price": 80462,
+		"name": "Jester Classic",
+		"label": "Dinka",
+		"model": "jester3",
+		"category": "sports"
+	},
+	"ratloader": {
+		"hash": "ratloader",
+		"price": 61779,
+		"name": "Rat-Loader",
+		"label": "Bravado",
+		"model": "ratloader",
+		"category": "muscle"
+	},
+	"pounder2": {
+		"hash": "pounder2",
+		"price": 60635,
+		"name": "Pounder Custom",
+		"label": "MTL",
+		"model": "pounder2",
+		"category": "commercial"
+	},
+	"tulip": {
+		"hash": "tulip",
+		"price": 80611,
+		"name": "Tulip",
+		"label": "Declasse",
+		"model": "tulip",
+		"category": "muscle"
+	},
+	"sentinel3": {
+		"hash": "sentinel3",
+		"price": 74166,
+		"name": "Sentinel Classic",
+		"label": "Übermacht",
+		"model": "sentinel3",
+		"category": "sports"
+	},
+	"sultan2": {
+		"hash": "sultan2",
+		"price": 77184,
+		"name": "Sultan Custom",
+		"label": "Karin",
+		"model": "sultan2",
+		"category": "sports"
+	},
+	"regina": {
+		"hash": "regina",
+		"price": 50997,
+		"name": "Regina",
+		"label": "Dundreary",
+		"model": "regina",
+		"category": "sedans"
+	},
+	"ztype": {
+		"hash": "ztype",
+		"price": 84821,
+		"name": "Z-Type",
+		"label": "Truffade",
+		"model": "ztype",
+		"category": "sportsclassics"
+	},
+	"dubsta2": {
+		"hash": "dubsta2",
+		"price": 62617,
+		"name": "Dubsta",
+		"label": "Benefactor",
+		"model": "dubsta2",
+		"category": "suvs"
+	},
+	"manana2": {
+		"hash": "manana2",
+		"price": 71516,
+		"name": "Manana Custom",
+		"label": "Albany",
+		"model": "manana2",
+		"category": "muscle"
+	},
+	"drafter": {
+		"hash": "drafter",
+		"price": 79907,
+		"name": "8F Drafter",
+		"label": "Obey",
+		"model": "drafter",
+		"category": "sports"
+	},
+	"rumpo3": {
+		"hash": "rumpo3",
+		"price": 59206,
+		"name": "Rumpo Custom",
+		"label": "Bravado",
+		"model": "rumpo3",
+		"category": "vans"
+	},
+	"annihilator": {
+		"hash": "annihilator",
+		"price": 5278061,
+		"name": "Annihilator",
+		"label": "Western",
+		"model": "annihilator",
+		"category": "helicopters"
+	},
+	"sentinel": {
+		"hash": "sentinel",
+		"price": 75585,
+		"name": "Sentinel",
+		"label": "Übermacht",
+		"model": "sentinel",
+		"category": "coupes"
+	},
+	"reever": {
+		"hash": "reever",
+		"price": 26269,
+		"name": "Reever",
+		"label": "Western",
+		"model": "reever",
+		"category": "motorcycles"
+	},
+	"landstalker2": {
+		"hash": "landstalker2",
+		"price": 62744,
+		"name": "Landstalker XL",
+		"label": "Dundreary",
+		"model": "landstalker2",
+		"category": "suvs"
+	},
+	"schwarzer": {
+		"hash": "schwarzer",
+		"price": 80250,
+		"name": "Schwartzer",
+		"label": "Benefactor",
+		"model": "schwarzer",
+		"category": "sports"
+	},
+	"khanjali": {
+		"hash": "khanjali",
+		"price": 30243,
+		"name": "TM-02 Khanjali",
+		"label": "",
+		"model": "khanjali",
+		"category": "military"
+	},
+	"fmj": {
+		"hash": "fmj",
+		"price": 88017,
+		"name": "FMJ",
+		"label": "Vapid",
+		"model": "fmj",
+		"category": "super"
+	},
+	"fugitive": {
+		"hash": "fugitive",
+		"price": 67317,
+		"name": "Fugitive",
+		"label": "Cheval",
+		"model": "fugitive",
+		"category": "sedans"
+	},
+	"riot": {
+		"hash": "riot",
+		"price": 56588,
+		"name": "Police Riot",
+		"label": "",
+		"model": "riot",
+		"category": "emergency"
+	},
+	"pariah": {
+		"hash": "pariah",
+		"price": 81207,
+		"name": "Pariah",
+		"label": "Ocelot",
+		"model": "pariah",
+		"category": "sports"
+	},
+	"hotring": {
+		"hash": "hotring",
+		"price": 79724,
+		"name": "Hotring Sabre",
+		"label": "Declasse",
+		"model": "hotring",
+		"category": "sports"
+	},
+	"tr2": {
+		"hash": "tr2",
+		"price": 5748,
+		"name": "Trailer (Car Carrier)",
+		"label": "",
+		"model": "tr2",
+		"category": "utility"
+	},
+	"impaler2": {
+		"hash": "impaler2",
+		"price": 84076,
+		"name": "Apocalypse Impaler",
+		"label": "Declasse",
+		"model": "impaler2",
+		"category": "muscle"
+	},
+	"baller7": {
+		"hash": "baller7",
+		"price": 77229,
+		"name": "Baller ST",
+		"label": "Gallivanter",
+		"model": "baller7",
+		"category": "suvs"
+	},
+	"issi2": {
+		"hash": "issi2",
+		"price": 69371,
+		"name": "Issi",
+		"label": "Weeny",
+		"model": "issi2",
+		"category": "compacts"
+	},
+	"ratbike": {
+		"hash": "ratbike",
+		"price": 19441,
+		"name": "Rat Bike",
+		"label": "Western",
+		"model": "ratbike",
+		"category": "motorcycles"
+	},
+	"specter": {
+		"hash": "specter",
+		"price": 81060,
+		"name": "Specter",
+		"label": "Dewbauchee",
+		"model": "specter",
+		"category": "sports"
+	},
+	"trash": {
+		"hash": "trash",
+		"price": 59939,
+		"name": "Trashmaster",
+		"label": "",
+		"model": "trash",
+		"category": "service"
+	},
+	"chino2": {
+		"hash": "chino2",
+		"price": 60394,
+		"name": "Chino Custom",
+		"label": "Vapid",
+		"model": "chino2",
+		"category": "muscle"
+	},
+	"outlaw": {
+		"hash": "outlaw",
+		"price": 60938,
+		"name": "Outlaw",
+		"label": "Nagasaki",
+		"model": "outlaw",
+		"category": "offroad"
+	},
+	"pigalle": {
+		"hash": "pigalle",
+		"price": 82282,
+		"name": "Pigalle",
+		"label": "Lampadati",
+		"model": "pigalle",
+		"category": "sportsclassics"
+	},
+	"slamvan3": {
+		"hash": "slamvan3",
+		"price": 67005,
+		"name": "Slam Van Custom",
+		"label": "Vapid",
+		"model": "slamvan3",
+		"category": "muscle"
+	},
+	"trophytruck2": {
+		"hash": "trophytruck2",
+		"price": 71559,
+		"name": "Desert Raid",
+		"label": "Vapid",
+		"model": "trophytruck2",
+		"category": "offroad"
+	},
+	"manana": {
+		"hash": "manana",
+		"price": 60635,
+		"name": "Manana",
+		"label": "Albany",
+		"model": "manana",
+		"category": "sportsclassics"
+	},
+	"pyro": {
+		"hash": "pyro",
+		"price": 2140960,
+		"name": "Pyro",
+		"label": "Buckingham",
+		"model": "pyro",
+		"category": "planes"
+	},
+	"suntrap": {
+		"hash": "suntrap",
+		"price": 362680,
+		"name": "Suntrap",
+		"label": "Shitzu",
+		"model": "suntrap",
+		"category": "boats"
+	},
+	"jester": {
+		"hash": "jester",
+		"price": 76685,
+		"name": "Jester",
+		"label": "Dinka",
+		"model": "jester",
+		"category": "sports"
+	},
+	"streiter": {
+		"hash": "streiter",
+		"price": 71204,
+		"name": "Streiter",
+		"label": "Benefactor",
+		"model": "streiter",
+		"category": "sports"
+	},
+	"zion": {
+		"hash": "zion",
+		"price": 77752,
+		"name": "Zion",
+		"label": "Übermacht",
+		"model": "zion",
+		"category": "coupes"
+	},
+	"monstrociti": {
+		"hash": "monstrociti",
+		"price": 68406,
+		"name": "MonstroCiti",
+		"label": "Maibatsu",
+		"model": "monstrociti",
+		"category": "offroad"
+	},
+	"dominator8": {
+		"hash": "dominator8",
+		"price": 76296,
+		"name": "Dominator GTT",
+		"label": "Vapid",
+		"model": "dominator8",
+		"category": "muscle"
+	},
+	"emperor3": {
+		"hash": "emperor3",
+		"price": 56110,
+		"name": "Emperor (Snow)",
+		"label": "Albany",
+		"model": "emperor3",
+		"category": "sedans"
+	},
+	"greenwood": {
+		"hash": "greenwood",
+		"price": 78897,
+		"name": "Greenwood",
+		"label": "Bravado",
+		"model": "greenwood",
+		"category": "muscle"
+	},
+	"volatol": {
+		"hash": "volatol",
+		"price": 1570129,
+		"name": "Volatol",
+		"label": "",
+		"model": "volatol",
+		"category": "planes"
+	},
+	"boattrailer": {
+		"hash": "boattrailer",
+		"price": 5668,
+		"name": "Boat Trailer",
+		"label": "",
+		"model": "boattrailer",
+		"category": "utility"
+	},
+	"avenger": {
+		"hash": "avenger",
+		"price": 1953425,
+		"name": "Avenger",
+		"label": "Mammoth",
+		"model": "avenger",
+		"category": "planes"
+	},
+	"veto2": {
+		"hash": "veto2",
+		"price": 45282,
+		"name": "Veto Modern",
+		"label": "Dinka",
+		"model": "veto2",
+		"category": "sports"
+	},
+	"rocoto": {
+		"hash": "rocoto",
+		"price": 67755,
+		"name": "Rocoto",
+		"label": "Obey",
+		"model": "rocoto",
+		"category": "suvs"
+	},
+	"vigero2": {
+		"hash": "vigero2",
+		"price": 82143,
+		"name": "Vigero ZX",
+		"label": "Declasse",
+		"model": "vigero2",
+		"category": "muscle"
+	},
+	"asea": {
+		"hash": "asea",
+		"price": 63374,
+		"name": "Asea",
+		"label": "Declasse",
+		"model": "asea",
+		"category": "sedans"
+	},
+	"driftremus": {
+		"hash": "driftremus",
+		"price": 78305,
+		"name": "Remus (Drift)",
+		"label": "Annis",
+		"model": "driftremus",
+		"category": "sports"
+	},
+	"trailers4": {
+		"hash": "trailers4",
+		"price": 5668,
+		"name": "Trailer (Container)",
+		"label": "",
+		"model": "trailers4",
+		"category": "utility"
+	},
+	"peyote3": {
+		"hash": "peyote3",
+		"price": 70150,
+		"name": "Peyote Custom",
+		"label": "Vapid",
+		"model": "peyote3",
+		"category": "sportsclassics"
+	},
+	"seven70": {
+		"hash": "seven70",
+		"price": 84734,
+		"name": "Seven-70",
+		"label": "Dewbauchee",
+		"model": "seven70",
+		"category": "sports"
+	},
+	"tornado2": {
+		"hash": "tornado2",
+		"price": 60635,
+		"name": "Tornado Gang",
+		"label": "Declasse",
+		"model": "tornado2",
+		"category": "sportsclassics"
+	},
+	"emperor": {
+		"hash": "emperor",
+		"price": 56110,
+		"name": "Emperor",
+		"label": "Albany",
+		"model": "emperor",
+		"category": "sedans"
+	},
+	"ambulance": {
+		"price": 660020,
+		"model": "ambulance",
+		"label": "",
+		"name": "Ambulance",
+		"category": "emergency"
+	},
+	"blimp": {
+		"hash": "blimp",
+		"price": 1024161,
+		"name": "Atomic Blimp",
+		"label": "",
+		"model": "blimp",
+		"category": "planes"
+	},
+	"minitank": {
+		"hash": "minitank",
+		"price": 24911,
+		"name": "Invade and Persuade Tank",
+		"label": "",
+		"model": "minitank",
+		"category": "military"
+	},
+	"virgo3": {
+		"hash": "virgo3",
+		"price": 60554,
+		"name": "Virgo Custom Classic",
+		"label": "Dundreary",
+		"model": "virgo3",
+		"category": "muscle"
+	},
+	"washington": {
+		"hash": "washington",
+		"price": 71053,
+		"name": "Washington",
+		"label": "Albany",
+		"model": "washington",
+		"category": "sedans"
+	},
+	"tezeract": {
+		"hash": "tezeract",
+		"price": 76330,
+		"name": "Tezeract",
+		"label": "Pegassi",
+		"model": "tezeract",
+		"category": "super"
+	},
+	"dinghy5": {
+		"hash": "dinghy5",
+		"price": 446680,
+		"name": "Weaponized Dinghy",
+		"label": "Nagasaki",
+		"model": "dinghy5",
+		"category": "boats"
+	},
+	"slamtruck": {
+		"hash": "slamtruck",
+		"price": 62937,
+		"name": "Slam Truck",
+		"label": "Vapid",
+		"model": "slamtruck",
+		"category": "utility"
+	},
+	"fcr": {
+		"hash": "fcr",
+		"price": 24321,
+		"name": "FCR 1000",
+		"label": "Pegassi",
+		"model": "fcr",
+		"category": "motorcycles"
+	},
+	"jb7002": {
+		"hash": "jb7002",
+		"price": 82400,
+		"name": "JB 700W",
+		"label": "Dewbauchee",
+		"model": "jb7002",
+		"category": "sportsclassics"
+	},
+	"stretch": {
+		"hash": "stretch",
+		"price": 63950,
+		"name": "Stretch",
+		"label": "Dundreary",
+		"model": "stretch",
+		"category": "sedans"
+	},
+	"italirsx": {
+		"hash": "italirsx",
+		"price": 87682,
+		"name": "Itali RSX",
+		"label": "Grotti",
+		"model": "italirsx",
+		"category": "sports"
+	},
+	"velum2": {
+		"hash": "velum2",
+		"price": 1439638,
+		"name": "Velum",
+		"label": "JoBuilt",
+		"model": "velum2",
+		"category": "planes"
+	},
+	"coquette5": {
+		"hash": "coquette5",
+		"price": 80771,
+		"name": "Coquette D1",
+		"label": "Invetero",
+		"model": "coquette5",
+		"category": "sportsclassics"
+	},
+	"minivan": {
+		"hash": "minivan",
+		"price": 58370,
+		"name": "Minivan",
+		"label": "Vapid",
+		"model": "minivan",
+		"category": "vans"
+	},
+	"cheetah": {
+		"hash": "cheetah",
+		"price": 82927,
+		"name": "Cheetah",
+		"label": "Grotti",
+		"model": "cheetah",
+		"category": "super"
+	},
+	"emerus": {
+		"hash": "emerus",
+		"price": 85112,
+		"name": "Progen Emerus",
+		"label": "Progen",
+		"model": "emerus",
+		"category": "super"
+	},
+	"tropic": {
+		"hash": "tropic",
+		"price": 390680,
+		"name": "Tropic",
+		"label": "Shitzu",
+		"model": "tropic",
+		"category": "boats"
+	},
+	"dloader": {
+		"hash": "dloader",
+		"price": 55231,
+		"name": "Duneloader",
+		"label": "Bravado",
+		"model": "dloader",
+		"category": "offroad"
+	},
+	"schlagen": {
+		"hash": "schlagen",
+		"price": 86368,
+		"name": "Schlagen GT",
+		"label": "Benefactor",
+		"model": "schlagen",
+		"category": "sports"
+	},
+	"lurcher": {
+		"hash": "lurcher",
+		"price": 78245,
+		"name": "Lurcher",
+		"label": "Albany",
+		"model": "lurcher",
+		"category": "muscle"
+	},
+	"mogul": {
+		"hash": "mogul",
+		"price": 1489140,
+		"name": "Mogul",
+		"label": "Mammoth",
+		"model": "mogul",
+		"category": "planes"
+	},
+	"visione": {
+		"hash": "visione",
+		"price": 85576,
+		"name": "Visione",
+		"label": "Grotti",
+		"model": "visione",
+		"category": "super"
+	},
+	"fagaloa": {
+		"hash": "fagaloa",
+		"price": 57546,
+		"name": "Fagaloa",
+		"label": "Vulcar",
+		"model": "fagaloa",
+		"category": "sportsclassics"
+	},
+	"warrener": {
+		"hash": "warrener",
+		"price": 64367,
+		"name": "Warrener",
+		"label": "Vulcar",
+		"model": "warrener",
+		"category": "sedans"
+	},
+	"stanier": {
+		"hash": "stanier",
+		"price": 71053,
+		"name": "Stanier",
+		"label": "Vapid",
+		"model": "stanier",
+		"category": "sedans"
+	},
+	"postlude": {
+		"hash": "postlude",
+		"price": 69683,
+		"name": "Postlude",
+		"label": "Dinka",
+		"model": "postlude",
+		"category": "coupes"
+	},
+	"insurgent": {
+		"hash": "insurgent",
+		"price": 59045,
+		"name": "Insurgent Pick-Up",
+		"label": "HVY",
+		"model": "insurgent",
+		"category": "offroad"
+	},
+	"dilettante2": {
+		"hash": "dilettante2",
+		"price": 40298,
+		"name": "Dilettante (Security)",
+		"label": "Karin",
+		"model": "dilettante2",
+		"category": "compacts"
+	},
+	"policeb": {
+		"hash": "policeb",
+		"price": 23078,
+		"name": "Police Bike",
+		"label": "Western",
+		"model": "policeb",
+		"category": "emergency"
+	},
+	"btype2": {
+		"hash": "btype2",
+		"price": 74624,
+		"name": "Franken Stange",
+		"label": "Albany",
+		"model": "btype2",
+		"category": "sportsclassics"
+	},
+	"apc": {
+		"hash": "apc",
+		"price": 38410,
+		"name": "APC",
+		"label": "HVY",
+		"model": "apc",
+		"category": "military"
+	},
+	"zombieb": {
+		"hash": "zombieb",
+		"price": 23182,
+		"name": "Zombie Chopper",
+		"label": "Western",
+		"model": "zombieb",
+		"category": "motorcycles"
+	},
+	"zion2": {
+		"hash": "zion2",
+		"price": 77752,
+		"name": "Zion Cabrio",
+		"label": "Übermacht",
+		"model": "zion2",
+		"category": "coupes"
+	},
+	"frogger2": {
+		"hash": "frogger2",
+		"price": 6367865,
+		"name": "Frogger (Trevor Philips Enterprises)",
+		"label": "Maibatsu",
+		"model": "frogger2",
+		"category": "helicopters"
+	},
+	"premier": {
+		"hash": "premier",
+		"price": 63694,
+		"name": "Premier",
+		"label": "Declasse",
+		"model": "premier",
+		"category": "sedans"
+	},
+	"ruffian": {
+		"hash": "ruffian",
+		"price": 24413,
+		"name": "Ruffian",
+		"label": "Pegassi",
+		"model": "ruffian",
+		"category": "motorcycles"
+	},
+	"pfister811": {
+		"hash": "pfister811",
+		"price": 88499,
+		"name": "811",
+		"label": "Pfister",
+		"model": "pfister811",
+		"category": "super"
+	},
+	"hakuchou": {
+		"hash": "hakuchou",
+		"price": 25975,
+		"name": "Hakuchou",
+		"label": "Shitzu",
+		"model": "hakuchou",
+		"category": "motorcycles"
+	},
+	"mule": {
+		"hash": "mule",
+		"price": 47273,
+		"name": "Mule",
+		"label": "Maibatsu",
+		"model": "mule",
+		"category": "commercial"
+	},
+	"carbonizzare": {
+		"hash": "carbonizzare",
+		"price": 80346,
+		"name": "Carbonizzare",
+		"label": "Grotti",
+		"model": "carbonizzare",
+		"category": "sports"
+	},
+	"cablecar": {
+		"hash": "cablecar",
+		"price": 194680,
+		"name": "Cable Car",
+		"label": "",
+		"model": "cablecar",
+		"category": "trains"
+	},
+	"ruiner2": {
+		"hash": "ruiner2",
+		"price": 186491,
+		"name": "Ruiner 2000",
+		"label": "Imponte",
+		"model": "ruiner2",
+		"category": "muscle"
+	},
+	"raptor": {
+		"hash": "raptor",
+		"price": 72091,
+		"name": "Raptor",
+		"label": "BF",
+		"model": "raptor",
+		"category": "sports"
+	},
+	"dorado": {
+		"hash": "dorado",
+		"price": 69578,
+		"name": "Dorado",
+		"label": "Bravado",
+		"model": "dorado",
+		"category": "suvs"
+	},
+	"neon": {
+		"hash": "neon",
+		"price": 65765,
+		"name": "Neon",
+		"label": "Pfister",
+		"model": "neon",
+		"category": "sports"
+	},
+	"dominator10": {
+		"hash": "dominator10",
+		"price": 82702,
+		"name": "Dominator FX",
+		"label": "Vapid",
+		"model": "dominator10",
+		"category": "muscle"
+	},
+	"baller3": {
+		"hash": "baller3",
+		"price": 74448,
+		"name": "Baller LE",
+		"label": "Gallivanter",
+		"model": "baller3",
+		"category": "suvs"
+	},
+	"valkyrie2": {
+		"hash": "valkyrie2",
+		"price": 6116097,
+		"name": "Valkyrie MOD.0",
+		"label": "Buckingham",
+		"model": "valkyrie2",
+		"category": "helicopters"
+	},
+	"wastelander": {
+		"hash": "wastelander",
+		"price": 67837,
+		"name": "Wastelander",
+		"label": "MTL",
+		"model": "wastelander",
+		"category": "service"
+	},
+	"retinue": {
+		"hash": "retinue",
+		"price": 70738,
+		"name": "Retinue",
+		"label": "Vapid",
+		"model": "retinue",
+		"category": "sportsclassics"
+	},
+	"baller6": {
+		"hash": "baller6",
+		"price": 74335,
+		"name": "Baller LE LWB (Armored)",
+		"label": "Gallivanter",
+		"model": "baller6",
+		"category": "suvs"
+	},
+	"aleutian": {
+		"hash": "aleutian",
+		"price": 66169,
+		"name": "Aleutian",
+		"label": "Vapid",
+		"model": "aleutian",
+		"category": "suvs"
+	},
+	"vamos": {
+		"hash": "vamos",
+		"price": 75751,
+		"name": "Vamos",
+		"label": "Declasse",
+		"model": "vamos",
+		"category": "muscle"
+	},
+	"tankercar": {
+		"hash": "tankercar",
+		"price": 194680,
+		"name": "Freight Train (Tanker Trailer)",
+		"label": "",
+		"model": "tankercar",
+		"category": "trains"
+	},
+	"paragon2": {
+		"hash": "paragon2",
+		"price": 74900,
+		"name": "Paragon R (Armored)",
+		"label": "Enus",
+		"model": "paragon2",
+		"category": "sports"
+	},
+	"brutus2": {
+		"hash": "brutus2",
+		"price": 70122,
+		"name": "Future Shock Brutus",
+		"label": "Declasse",
+		"model": "brutus2",
+		"category": "offroad"
+	},
+	"verlierer2": {
+		"hash": "verlierer2",
+		"price": 83280,
+		"name": "Verlierer",
+		"label": "Bravado",
+		"model": "verlierer2",
+		"category": "sports"
+	},
+	"blazer4": {
+		"hash": "blazer4",
+		"price": 24453,
+		"name": "Blazer Sport",
+		"label": "Nagasaki",
+		"model": "blazer4",
+		"category": "offroad"
+	},
+	"patrolboat": {
+		"hash": "patrolboat",
+		"price": 430680,
+		"name": "Kurtz 31 Patrol Boat",
+		"label": "",
+		"model": "patrolboat",
+		"category": "boats"
+	},
+	"nightshark": {
+		"hash": "nightshark",
+		"price": 61604,
+		"name": "Nightshark",
+		"label": "HVY",
+		"model": "nightshark",
+		"category": "offroad"
+	},
+	"iwagen": {
+		"hash": "iwagen",
+		"price": 55888,
+		"name": "I-Wagen",
+		"label": "Obey",
+		"model": "iwagen",
+		"category": "suvs"
+	},
+	"swinger": {
+		"hash": "swinger",
+		"price": 81274,
+		"name": "Swinger",
+		"label": "Ocelot",
+		"model": "swinger",
+		"category": "sportsclassics"
+	},
+	"graintrailer": {
+		"hash": "graintrailer",
+		"price": 5668,
+		"name": "Grain Trailer",
+		"label": "",
+		"model": "graintrailer",
+		"category": "utility"
+	},
+	"rebel": {
+		"hash": "rebel",
+		"price": 63694,
+		"name": "Rusty Rebel",
+		"label": "Karin",
+		"model": "rebel",
+		"category": "offroad"
+	},
+	"nero": {
+		"hash": "nero",
+		"price": 87515,
+		"name": "Nero",
+		"label": "Truffade",
+		"model": "nero",
+		"category": "super"
+	},
+	"daemon2": {
+		"hash": "daemon2",
+		"price": 22423,
+		"name": "Daemon Custom",
+		"label": "Western",
+		"model": "daemon2",
+		"category": "motorcycles"
+	},
+	"draugur": {
+		"hash": "draugur",
+		"price": 72622,
+		"name": "Draugur",
+		"label": "Declasse",
+		"model": "draugur",
+		"category": "offroad"
+	},
+	"yosemite3": {
+		"hash": "yosemite3",
+		"price": 66896,
+		"name": "Yosemite Rancher",
+		"label": "Declasse",
+		"model": "yosemite3",
+		"category": "offroad"
+	},
+	"boxville": {
+		"hash": "boxville",
+		"price": 47273,
+		"name": "Boxville (LSDWP)",
+		"label": "Brute",
+		"model": "boxville",
+		"category": "vans"
+	},
+	"envisage": {
+		"hash": "envisage",
+		"price": 79842,
+		"name": "Envisage",
+		"label": "Bollokan",
+		"model": "envisage",
+		"category": "sports"
+	},
+	"trailers3": {
+		"hash": "trailers3",
+		"price": 5668,
+		"name": "Trailer (Ramp box)",
+		"label": "",
+		"model": "trailers3",
+		"category": "utility"
+	},
+	"tahoma": {
+		"hash": "tahoma",
+		"price": 72249,
+		"name": "Tahoma Coupe",
+		"label": "Declasse",
+		"model": "tahoma",
+		"category": "muscle"
+	},
+	"virgo2": {
+		"hash": "virgo2",
+		"price": 60758,
+		"name": "Virgo Custom Classic",
+		"label": "Dundreary",
+		"model": "virgo2",
+		"category": "muscle"
+	},
+	"drifttampa": {
+		"hash": "drifttampa",
+		"price": 78299,
+		"name": "Drift Tampa",
+		"label": "Declasse",
+		"model": "drifttampa",
+		"category": "sports"
+	},
+	"osiris": {
+		"hash": "osiris",
+		"price": 82889,
+		"name": "Osiris",
+		"label": "Pegassi",
+		"model": "osiris",
+		"category": "super"
+	},
+	"pizzaboy": {
+		"hash": "pizzaboy",
+		"price": 82282,
+		"name": "Pizza Boy",
+		"label": "Pegassi",
+		"model": "pizzaboy",
+		"category": "motorcycles"
+	},
+	"autarch": {
+		"hash": "autarch",
+		"price": 85798,
+		"name": "Autarch",
+		"label": "Överflöd",
+		"model": "autarch",
+		"category": "super"
+	},
+	"mixer2": {
+		"hash": "mixer2",
+		"price": 53283,
+		"name": "Mixer",
+		"label": "HVY",
+		"model": "mixer2",
+		"category": "industrial"
+	},
+	"eurosx32": {
+		"hash": "eurosx32",
+		"price": 78840,
+		"name": "Euros X32",
+		"label": "Annis",
+		"model": "eurosx32",
+		"category": "sports"
+	},
+	"buzzard": {
+		"hash": "buzzard",
+		"price": 6462758,
+		"name": "Buzzard Attack Chopper",
+		"label": "Nagasaki",
+		"model": "buzzard",
+		"category": "helicopters"
+	},
+	"towtruck2": {
+		"hash": "towtruck2",
+		"price": 54821,
+		"name": "Tow Truck (Small)",
+		"label": "",
+		"model": "towtruck2",
+		"category": "utility"
+	},
+	"komoda": {
+		"hash": "komoda",
+		"price": 83129,
+		"name": "Komoda",
+		"label": "Lampadati",
+		"model": "komoda",
+		"category": "sports"
+	},
+	"specter2": {
+		"hash": "specter2",
+		"price": 82332,
+		"name": "Specter Custom",
+		"label": "Dewbauchee",
+		"model": "specter2",
+		"category": "sports"
+	},
+	"taco": {
+		"hash": "taco",
+		"price": 47273,
+		"name": "Taco Van",
+		"label": "Brute",
+		"model": "taco",
+		"category": "vans"
+	},
+	"brawler": {
+		"hash": "brawler",
+		"price": 77578,
+		"name": "Brawler",
+		"label": "Coil",
+		"model": "brawler",
+		"category": "offroad"
+	},
+	"policet": {
+		"hash": "policet",
+		"price": 61195,
+		"name": "Police Transporter",
+		"label": "Declasse",
+		"model": "policet",
+		"category": "emergency"
+	},
+	"buccaneer2": {
+		"hash": "buccaneer2",
+		"price": 76634,
+		"name": "Buccaneer Custom",
+		"label": "Albany",
+		"model": "buccaneer2",
+		"category": "muscle"
+	},
+	"gauntlet5": {
+		"hash": "gauntlet5",
+		"price": 80250,
+		"name": "Gauntlet Classic Custom",
+		"label": "Bravado",
+		"model": "gauntlet5",
+		"category": "muscle"
+	},
+	"sandking2": {
+		"hash": "sandking2",
+		"price": 63694,
+		"name": "Sandking SWB",
+		"label": "Vapid",
+		"model": "sandking2",
+		"category": "offroad"
+	},
+	"f620": {
+		"hash": "f620",
+		"price": 79607,
+		"name": "F620",
+		"label": "Ocelot",
+		"model": "f620",
+		"category": "coupes"
+	},
+	"policeold2": {
+		"hash": "policeold2",
+		"price": 71053,
+		"name": "Police Roadcruiser",
+		"label": "",
+		"model": "policeold2",
+		"category": "emergency"
+	},
+	"penumbra2": {
+		"hash": "penumbra2",
+		"price": 74920,
+		"name": "Penumbra FF",
+		"label": "Maibatsu",
+		"model": "penumbra2",
+		"category": "sports"
+	},
+	"comet3": {
+		"hash": "comet3",
+		"price": 83253,
+		"name": "Comet Retro Custom",
+		"label": "Pfister",
+		"model": "comet3",
+		"category": "sports"
+	},
+	"camper": {
+		"hash": "camper",
+		"price": 50131,
+		"name": "Camper",
+		"label": "Brute",
+		"model": "camper",
+		"category": "vans"
+	},
+	"imperator2": {
+		"hash": "imperator2",
+		"price": 80296,
+		"name": "Future Shock Imperator",
+		"label": "Vapid",
+		"model": "imperator2",
+		"category": "muscle"
+	},
+	"sabregt": {
+		"hash": "sabregt",
+		"price": 77450,
+		"name": "Sabre Turbo",
+		"label": "Declasse",
+		"model": "sabregt",
+		"category": "muscle"
+	},
+	"pony2": {
+		"hash": "pony2",
+		"price": 61195,
+		"name": "Pony (Smoke on the Water)",
+		"label": "Brute",
+		"model": "pony2",
+		"category": "vans"
+	},
+	"tula": {
+		"hash": "tula",
+		"price": 1321065,
+		"name": "Tula",
+		"label": "Mammoth",
+		"model": "tula",
+		"category": "planes"
+	},
+	"remus": {
+		"hash": "remus",
+		"price": 78314,
+		"name": "Remus",
+		"label": "Annis",
+		"model": "remus",
+		"category": "sports"
+	},
+	"barrage": {
+		"hash": "barrage",
+		"price": 66580,
+		"name": "Barrage",
+		"label": "HVY",
+		"model": "barrage",
+		"category": "military"
+	},
+	"police5": {
+		"hash": "police5",
+		"price": 71053,
+		"name": "Stanier LE Cruiser",
+		"label": "Vapid",
+		"model": "police5",
+		"category": "emergency"
+	},
+	"inductor": {
+		"hash": "inductor",
+		"price": 2607,
+		"name": "Inductor",
+		"label": "",
+		"model": "inductor",
+		"category": "cycles"
+	},
+	"cargoplane2": {
+		"hash": "cargoplane2",
+		"price": 1537948,
+		"name": "Cargo Plane",
+		"label": "",
+		"model": "cargoplane2",
+		"category": "planes"
+	},
+	"gb200": {
+		"hash": "gb200",
+		"price": 74534,
+		"name": "GB 200",
+		"label": "Vapid",
+		"model": "gb200",
+		"category": "sports"
+	},
+	"biff": {
+		"hash": "biff",
+		"price": 56668,
+		"name": "Biff",
+		"label": "HVY",
+		"model": "biff",
+		"category": "commercial"
+	},
+	"stockade3": {
+		"hash": "stockade3",
+		"price": 56588,
+		"name": "Stockade (Bobcat Security/Snow)",
+		"label": "Brute",
+		"model": "stockade3",
+		"category": "commercial"
+	},
+	"seashark2": {
+		"hash": "seashark2",
+		"price": 414680,
+		"name": "Seashark (Lifeguard)",
+		"label": "Speedophile",
+		"model": "seashark2",
+		"category": "boats"
+	},
+	"massacro": {
+		"hash": "massacro",
+		"price": 83972,
+		"name": "Massacro",
+		"label": "Dewbauchee",
+		"model": "massacro",
+		"category": "sports"
+	},
+	"lectro": {
+		"hash": "lectro",
+		"price": 27225,
+		"name": "Lectro",
+		"label": "Principe",
+		"model": "lectro",
+		"category": "motorcycles"
+	},
+	"fbi2": {
+		"hash": "fbi2",
+		"price": 62617,
+		"name": "FIB",
+		"label": "Declasse",
+		"model": "fbi2",
+		"category": "emergency"
+	},
+	"surfer2": {
+		"hash": "surfer2",
+		"price": 34505,
+		"name": "Surfer",
+		"label": "BF",
+		"model": "surfer2",
+		"category": "vans"
+	},
+	"buzzard2": {
+		"hash": "buzzard2",
+		"price": 6462758,
+		"name": "Buzzard",
+		"label": "Nagasaki",
+		"model": "buzzard2",
+		"category": "helicopters"
+	},
+	"cogcabrio": {
+		"hash": "cogcabrio",
+		"price": 74712,
+		"name": "Cognoscenti Cabrio",
+		"label": "Enus",
+		"model": "cogcabrio",
+		"category": "coupes"
+	},
+	"powersurge": {
+		"hash": "powersurge",
+		"price": 23026,
+		"name": "Powersurge",
+		"label": "Western",
+		"model": "powersurge",
+		"category": "motorcycles"
+	},
+	"euros": {
+		"hash": "euros",
+		"price": 78840,
+		"name": "Euros",
+		"label": "Annis",
+		"model": "euros",
+		"category": "sports"
+	},
+	"futo": {
+		"hash": "futo",
+		"price": 74336,
+		"name": "Futo",
+		"label": "Karin",
+		"model": "futo",
+		"category": "sports"
+	},
+	"granger2": {
+		"hash": "granger2",
+		"price": 57057,
+		"name": "Granger 3600LX",
+		"label": "Declasse",
+		"model": "granger2",
+		"category": "suvs"
+	},
+	"retinue2": {
+		"hash": "retinue2",
+		"price": 76099,
+		"name": "Retinue MKII",
+		"label": "Vapid",
+		"model": "retinue2",
+		"category": "sportsclassics"
+	},
+	"vader": {
+		"hash": "vader",
+		"price": 22163,
+		"name": "Vader",
+		"label": "Shitzu",
+		"model": "vader",
+		"category": "motorcycles"
+	},
+	"deveste": {
+		"hash": "deveste",
+		"price": 87916,
+		"name": "Deveste",
+		"label": "Principe",
+		"model": "deveste",
+		"category": "super"
+	},
+	"italigto": {
+		"hash": "italigto",
+		"price": 87475,
+		"name": "Itali GTO",
+		"label": "Grotti",
+		"model": "italigto",
+		"category": "sports"
+	},
+	"toro": {
+		"hash": "toro",
+		"price": 486680,
+		"name": "Toro",
+		"label": "Lampadati",
+		"model": "toro",
+		"category": "boats"
+	},
+	"torero2": {
+		"hash": "torero2",
+		"price": 87548,
+		"name": "Torero XO",
+		"label": "Pegassi",
+		"model": "torero2",
+		"category": "super"
+	},
+	"limo2": {
+		"hash": "limo2",
+		"price": 65584,
+		"name": "Turreted Limo",
+		"label": "Benefactor",
+		"model": "limo2",
+		"category": "sedans"
+	},
+	"rebla": {
+		"hash": "rebla",
+		"price": 77543,
+		"name": "Rebla GTS",
+		"label": "Übermacht",
+		"model": "rebla",
+		"category": "suvs"
+	},
+	"trailersmall": {
+		"hash": "trailersmall",
+		"price": 5668,
+		"name": "Trailer (Storage/generator)",
+		"label": "",
+		"model": "trailersmall",
+		"category": "utility"
+	},
+	"avarus": {
+		"hash": "avarus",
+		"price": 23028,
+		"name": "Avarus",
+		"label": "LCC",
+		"model": "avarus",
+		"category": "motorcycles"
+	},
+	"vigero": {
+		"hash": "vigero",
+		"price": 77482,
+		"name": "Vigero",
+		"label": "Declasse",
+		"model": "vigero",
+		"category": "muscle"
+	},
+	"vivanite": {
+		"hash": "vivanite",
+		"price": 46334,
+		"name": "Vivanite",
+		"label": "Karin",
+		"model": "vivanite",
+		"category": "suvs"
+	},
+	"sadler": {
+		"hash": "sadler",
+		"price": 62297,
+		"name": "Sadler",
+		"label": "Vapid",
+		"model": "sadler",
+		"category": "utility"
+	},
+	"inductor2": {
+		"hash": "inductor2",
+		"price": 2607,
+		"name": "Junk Energy Inductor",
+		"label": "",
+		"model": "inductor2",
+		"category": "cycles"
+	},
+	"mamba": {
+		"hash": "mamba",
+		"price": 81429,
+		"name": "Mamba",
+		"label": "Declasse",
+		"model": "mamba",
+		"category": "sportsclassics"
+	},
+	"primo2": {
+		"hash": "primo2",
+		"price": 64174,
+		"name": "Primo Custom",
+		"label": "Albany",
+		"model": "primo2",
+		"category": "sedans"
+	},
+	"marquis": {
+		"hash": "marquis",
+		"price": 94680,
+		"name": "Marquis",
+		"label": "Dinka",
+		"model": "marquis",
+		"category": "boats"
+	},
+	"zeno": {
+		"hash": "zeno",
+		"price": 89601,
+		"name": "Zeno",
+		"label": "Överflöd",
+		"model": "zeno",
+		"category": "super"
+	},
+	"rancherxl2": {
+		"hash": "rancherxl2",
+		"price": 58720,
+		"name": "Rancher XL (Snow)",
+		"label": "Declasse",
+		"model": "rancherxl2",
+		"category": "offroad"
+	},
+	"paragon": {
+		"hash": "paragon",
+		"price": 75255,
+		"name": "Paragon",
+		"label": "Enus",
+		"model": "paragon",
+		"category": "sports"
+	},
+	"alkonost": {
+		"hash": "alkonost",
+		"price": 1933450,
+		"name": "RO-86 Alkonost",
+		"label": "",
+		"model": "alkonost",
+		"category": "planes"
+	},
+	"driftjester": {
+		"hash": "driftjester",
+		"price": 74933,
+		"name": "Jester RR (Drift)",
+		"label": "Dinka",
+		"model": "driftjester",
+		"category": "sports"
+	},
+	"cinquemila": {
+		"hash": "cinquemila",
+		"price": 80476,
+		"name": "Cinquemila",
+		"label": "Lampadati",
+		"model": "cinquemila",
+		"category": "sedans"
+	},
+	"cypher": {
+		"hash": "cypher",
+		"price": 75676,
+		"name": "Cypher",
+		"label": "Übermacht",
+		"model": "cypher",
+		"category": "sports"
+	},
+	"mule2": {
+		"hash": "mule2",
+		"price": 47273,
+		"name": "Mule (Ramp Door)",
+		"label": "Maibatsu",
+		"model": "mule2",
+		"category": "commercial"
+	},
+	"faggio2": {
+		"hash": "faggio2",
+		"price": 12263,
+		"name": "Faggio Sport",
+		"label": "Pegassi",
+		"model": "faggio2",
+		"category": "motorcycles"
+	},
+	"vetir": {
+		"hash": "vetir",
+		"price": 38828,
+		"name": "Vetir",
+		"label": "HVY",
+		"model": "vetir",
+		"category": "military"
+	},
+	"boxville6": {
+		"hash": "boxville6",
+		"price": 47273,
+		"name": "Boxville (LSDS)",
+		"label": "Brute",
+		"model": "boxville6",
+		"category": "vans"
+	},
+	"cerberus": {
+		"hash": "cerberus",
+		"price": 61154,
+		"name": "Apocalypse Cerberus",
+		"label": "MTL",
+		"model": "cerberus",
+		"category": "commercial"
+	},
+	"tailgater2": {
+		"hash": "tailgater2",
+		"price": 77411,
+		"name": "Tailgater S",
+		"label": "Obey",
+		"model": "tailgater2",
+		"category": "sedans"
+	},
+	"rumpo2": {
+		"hash": "rumpo2",
+		"price": 63310,
+		"name": "Rumpo (Deludamol)",
+		"label": "Bravado",
+		"model": "rumpo2",
+		"category": "vans"
+	},
+	"rhinehart": {
+		"hash": "rhinehart",
+		"price": 78276,
+		"name": "Rhinehart",
+		"label": "Übermacht",
+		"model": "rhinehart",
+		"category": "sedans"
+	},
+	"driftfuto": {
+		"hash": "driftfuto",
+		"price": 75037,
+		"name": "Futo GTX (Drift)",
+		"label": "Karin",
+		"model": "driftfuto",
+		"category": "sports"
+	},
+	"ignus": {
+		"hash": "ignus",
+		"price": 87219,
+		"name": "Ignus",
+		"label": "Pegassi",
+		"model": "ignus",
+		"category": "super"
+	},
+	"zentorno": {
+		"hash": "zentorno",
+		"price": 82795,
+		"name": "Zentorno",
+		"label": "Pegassi",
+		"model": "zentorno",
+		"category": "super"
+	},
+	"youga2": {
+		"hash": "youga2",
+		"price": 55630,
+		"name": "Youga Classic",
+		"label": "Bravado",
+		"model": "youga2",
+		"category": "vans"
+	},
+	"weevil": {
+		"hash": "weevil",
+		"price": 53983,
+		"name": "Weevil",
+		"label": "BF",
+		"model": "weevil",
+		"category": "compacts"
+	},
+	"terbyte": {
+		"hash": "terbyte",
+		"price": 50669,
+		"name": "Terrorbyte",
+		"label": "Benefactor",
+		"model": "terbyte",
+		"category": "commercial"
+	},
+	"double": {
+		"hash": "double",
+		"price": 25173,
+		"name": "Double-T",
+		"label": "Dinka",
+		"model": "double",
+		"category": "motorcycles"
+	},
+	"insurgent3": {
+		"hash": "insurgent3",
+		"price": 59045,
+		"name": "Insurgent Pick-Up Custom",
+		"label": "HVY",
+		"model": "insurgent3",
+		"category": "offroad"
+	},
+	"policet3": {
+		"hash": "policet3",
+		"price": 61195,
+		"name": "Burrito (Bail Enforcement)",
+		"label": "Declasse",
+		"model": "policet3",
+		"category": "emergency"
+	},
+	"windsor": {
+		"hash": "windsor",
+		"price": 79422,
+		"name": "Windsor",
+		"label": "Enus",
+		"model": "windsor",
+		"category": "coupes"
+	},
+	"strikeforce": {
+		"hash": "strikeforce",
+		"price": 1810529,
+		"name": "B-11 Strikeforce",
+		"label": "",
+		"model": "strikeforce",
+		"category": "planes"
+	},
+	"technical2": {
+		"hash": "technical2",
+		"price": 65910,
+		"name": "Technical Aqua",
+		"label": "Karin",
+		"model": "technical2",
+		"category": "offroad"
+	},
+	"futo2": {
+		"hash": "futo2",
+		"price": 75463,
+		"name": "Futo GTX",
+		"label": "Karin",
+		"model": "futo2",
+		"category": "sports"
+	},
+	"hydra": {
+		"hash": "hydra",
+		"price": 2193367,
+		"name": "Hydra",
+		"label": "Mammoth",
+		"model": "hydra",
+		"category": "planes"
+	},
+	"blazer3": {
+		"hash": "blazer3",
+		"price": 21457,
+		"name": "Hot Rod Blazer",
+		"label": "Nagasaki",
+		"model": "blazer3",
+		"category": "offroad"
+	},
+	"pcj": {
+		"hash": "pcj",
+		"price": 20997,
+		"name": "PCJ-600",
+		"label": "Shitzu",
+		"model": "pcj",
+		"category": "motorcycles"
+	},
+	"dukes2": {
+		"hash": "dukes2",
+		"price": 77611,
+		"name": "Dukes Nightrider",
+		"label": "Imponte",
+		"model": "dukes2",
+		"category": "muscle"
+	},
+	"locust": {
+		"hash": "locust",
+		"price": 81371,
+		"name": "Locust",
+		"label": "Ocelot",
+		"model": "locust",
+		"category": "sports"
+	},
+	"bison2": {
+		"hash": "bison2",
+		"price": 62297,
+		"name": "Bison (McGill-Olsen)",
+		"label": "Bravado",
+		"model": "bison2",
+		"category": "vans"
+	},
+	"raiden": {
+		"hash": "raiden",
+		"price": 64370,
+		"name": "Raiden",
+		"label": "Coil",
+		"model": "raiden",
+		"category": "sports"
+	},
+	"cuban800": {
+		"hash": "cuban800",
+		"price": 1489140,
+		"name": "Cuban 800",
+		"label": "Western",
+		"model": "cuban800",
+		"category": "planes"
+	},
+	"squaddie": {
+		"hash": "squaddie",
+		"price": 63238,
+		"name": "Squaddie",
+		"label": "Mammoth",
+		"model": "squaddie",
+		"category": "suvs"
+	},
+	"cerberus2": {
+		"hash": "cerberus2",
+		"price": 61154,
+		"name": "Future Shock Cerberus",
+		"label": "MTL",
+		"model": "cerberus2",
+		"category": "commercial"
+	},
+	"tenf": {
+		"hash": "tenf",
+		"price": 82128,
+		"name": "10F",
+		"label": "Obey",
+		"model": "tenf",
+		"category": "sports"
+	},
+	"monster3": {
+		"hash": "monster3",
+		"price": 64365,
+		"name": "Apocalypse Sasquatch",
+		"label": "Bravado",
+		"model": "monster3",
+		"category": "offroad"
+	},
+	"chimera": {
+		"hash": "chimera",
+		"price": 22412,
+		"name": "Chimera",
+		"label": "Nagasaki",
+		"model": "chimera",
+		"category": "motorcycles"
+	},
+	"speedo4": {
+		"hash": "speedo4",
+		"price": 70653,
+		"name": "Speedo Custom (Nightclub)",
+		"label": "Vapid",
+		"model": "speedo4",
+		"category": "vans"
+	},
+	"gresley": {
+		"hash": "gresley",
+		"price": 63694,
+		"name": "Gresley",
+		"label": "Bravado",
+		"model": "gresley",
+		"category": "suvs"
+	},
+	"cog552": {
+		"hash": "cog552",
+		"price": 75535,
+		"name": "Cognoscenti 55 (Armored)",
+		"label": "Enus",
+		"model": "cog552",
+		"category": "sedans"
+	},
+	"mammatus": {
+		"hash": "mammatus",
+		"price": 1321065,
+		"name": "Mammatus",
+		"label": "JoBuilt",
+		"model": "mammatus",
+		"category": "planes"
+	},
+	"turismor": {
+		"hash": "turismor",
+		"price": 85403,
+		"name": "Grotti Turismo R",
+		"label": "Grotti",
+		"model": "turismor",
+		"category": "super"
+	},
+	"pounder": {
+		"hash": "pounder",
+		"price": 55550,
+		"name": "Pounder",
+		"label": "MTL",
+		"model": "pounder",
+		"category": "commercial"
+	},
+	"penetrator": {
+		"hash": "penetrator",
+		"price": 81919,
+		"name": "Penetrator",
+		"label": "Ocelot",
+		"model": "penetrator",
+		"category": "super"
+	},
+	"buffalo2": {
+		"hash": "buffalo2",
+		"price": 77026,
+		"name": "Buffalo S",
+		"label": "Bravado",
+		"model": "buffalo2",
+		"category": "sports"
+	},
+	"issi5": {
+		"hash": "issi5",
+		"price": 74235,
+		"name": "Future Shock Issi",
+		"label": "Weeny",
+		"model": "issi5",
+		"category": "compacts"
+	},
+	"serrano": {
+		"hash": "serrano",
+		"price": 66517,
+		"name": "Serrano",
+		"label": "Benefactor",
+		"model": "serrano",
+		"category": "suvs"
+	},
+	"deathbike": {
+		"hash": "deathbike",
+		"price": 25195,
+		"name": "Apocalypse Deathbike",
+		"label": "Western",
+		"model": "deathbike",
+		"category": "motorcycles"
+	},
+	"bjxl": {
+		"hash": "bjxl",
+		"price": 60692,
+		"name": "BeeJay XL",
+		"label": "Karin",
+		"model": "bjxl",
+		"category": "suvs"
+	},
+	"infernus2": {
+		"hash": "infernus2",
+		"price": 79349,
+		"name": "Infernus Classic",
+		"label": "Pegassi",
+		"model": "infernus2",
+		"category": "sportsclassics"
+	},
+	"guardian": {
+		"hash": "guardian",
+		"price": 65628,
+		"name": "Guardian",
+		"label": "Vapid",
+		"model": "guardian",
+		"category": "industrial"
+	},
+	"besra": {
+		"hash": "besra",
+		"price": 2373206,
+		"name": "Besra",
+		"label": "Western",
+		"model": "besra",
+		"category": "planes"
+	},
+	"stingergt": {
+		"hash": "stingergt",
+		"price": 74712,
+		"name": "Stinger GT",
+		"label": "Grotti",
+		"model": "stingergt",
+		"category": "sportsclassics"
+	},
+	"sultanrs": {
+		"hash": "sultanrs",
+		"price": 82197,
+		"name": "Sultan RS",
+		"label": "Karin",
+		"model": "sultanrs",
+		"category": "super"
+	},
+	"skylift": {
+		"hash": "skylift",
+		"price": 5363475,
+		"name": "Skylift",
+		"label": "",
+		"model": "skylift",
+		"category": "helicopters"
+	},
+	"cognoscenti": {
+		"hash": "cognoscenti",
+		"price": 75535,
+		"name": "Cognoscenti",
+		"label": "Enus",
+		"model": "cognoscenti",
+		"category": "sedans"
+	},
+	"blista": {
+		"hash": "blista",
+		"price": 69371,
+		"name": "Blista",
+		"label": "Dinka",
+		"model": "blista",
+		"category": "compacts"
+	},
+	"r300": {
+		"hash": "r300",
+		"price": 79467,
+		"name": "300R",
+		"label": "Annis",
+		"model": "r300",
+		"category": "sports"
+	},
+	"cavalcade": {
+		"hash": "cavalcade",
+		"price": 63694,
+		"name": "Cavalcade",
+		"label": "Albany",
+		"model": "cavalcade",
+		"category": "suvs"
+	},
+	"club": {
+		"hash": "club",
+		"price": 69335,
+		"name": "Club",
+		"label": "BF",
+		"model": "club",
+		"category": "compacts"
+	},
+	"feltzer2": {
+		"hash": "feltzer2",
+		"price": 82235,
+		"name": "Feltzer",
+		"label": "Benefactor",
+		"model": "feltzer2",
+		"category": "sports"
+	},
+	"dune4": {
+		"hash": "dune4",
+		"price": 82003,
+		"name": "Ramp Buggy",
+		"label": "BF",
+		"model": "dune4",
+		"category": "offroad"
+	},
+	"clique": {
+		"hash": "clique",
+		"price": 76525,
+		"name": "Clique",
+		"label": "Vapid",
+		"model": "clique",
+		"category": "muscle"
+	},
+	"manchez": {
+		"hash": "manchez",
+		"price": 23138,
+		"name": "Manchez",
+		"label": "Maibatsu",
+		"model": "manchez",
+		"category": "motorcycles"
+	},
+	"kalahari": {
+		"hash": "kalahari",
+		"price": 59046,
+		"name": "Kalahari",
+		"label": "Canis",
+		"model": "kalahari",
+		"category": "offroad"
+	},
+	"felon": {
+		"hash": "felon",
+		"price": 76088,
+		"name": "Felon",
+		"label": "Lampadati",
+		"model": "felon",
+		"category": "coupes"
+	},
+	"schafter2": {
+		"hash": "schafter2",
+		"price": 65682,
+		"name": "Schafter",
+		"label": "Benefactor",
+		"model": "schafter2",
+		"category": "sedans"
+	},
+	"utillitruck": {
+		"hash": "utillitruck",
+		"price": 50131,
+		"name": "Utility Truck (Cherry Picker)",
+		"label": "Vapid",
+		"model": "utillitruck",
+		"category": "utility"
+	},
+	"thrust": {
+		"hash": "thrust",
+		"price": 25865,
+		"name": "Thrust",
+		"label": "Dinka",
+		"model": "thrust",
+		"category": "motorcycles"
+	},
+	"sanchez": {
+		"hash": "sanchez",
+		"price": 20686,
+		"name": "Sanchez (livery)",
+		"label": "Maibatsu",
+		"model": "sanchez",
+		"category": "motorcycles"
+	},
+	"tourbus": {
+		"hash": "tourbus",
+		"price": 42321,
+		"name": "Tour Bus",
+		"label": "",
+		"model": "tourbus",
+		"category": "service"
+	},
+	"rhino": {
+		"hash": "rhino",
+		"price": 30613,
+		"name": "Rhino Tank",
+		"label": "",
+		"model": "rhino",
+		"category": "military"
+	},
+	"virgo": {
+		"hash": "virgo",
+		"price": 60554,
+		"name": "Virgo",
+		"label": "Albany",
+		"model": "virgo",
+		"category": "muscle"
+	},
+	"buffalo3": {
+		"hash": "buffalo3",
+		"price": 80264,
+		"name": "Sprunk Buffalo",
+		"label": "Bravado",
+		"model": "buffalo3",
+		"category": "sports"
+	},
+	"dominator": {
+		"hash": "dominator",
+		"price": 80149,
+		"name": "Dominator",
+		"label": "Vapid",
+		"model": "dominator",
+		"category": "muscle"
+	},
+	"havok": {
+		"hash": "havok",
+		"price": 6462758,
+		"name": "Havok",
+		"label": "Nagasaki",
+		"model": "havok",
+		"category": "helicopters"
+	},
+	"luxor2": {
+		"hash": "luxor2",
+		"price": 1834048,
+		"name": "Luxor Deluxe",
+		"label": "Buckingham",
+		"model": "luxor2",
+		"category": "planes"
+	},
+	"jester2": {
+		"hash": "jester2",
+		"price": 78165,
+		"name": "Jester (Racecar)",
+		"label": "Dinka",
+		"model": "jester2",
+		"category": "sports"
+	},
+	"dinghy4": {
+		"hash": "dinghy4",
+		"price": 446680,
+		"name": "Dinghy (Yacht)",
+		"label": "Nagasaki",
+		"model": "dinghy4",
+		"category": "boats"
+	},
+	"khamelion": {
+		"hash": "khamelion",
+		"price": 53292,
+		"name": "Khamelion",
+		"label": "Hijak",
+		"model": "khamelion",
+		"category": "sports"
+	},
+	"monster": {
+		"hash": "monster",
+		"price": 57276,
+		"name": "Liberator",
+		"label": "Vapid",
+		"model": "monster",
+		"category": "offroad"
+	},
+	"stalion2": {
+		"hash": "stalion2",
+		"price": 79092,
+		"name": "Stallion Burgershot",
+		"label": "Declasse",
+		"model": "stalion2",
+		"category": "muscle"
+	},
+	"baller2": {
+		"hash": "baller2",
+		"price": 74432,
+		"name": "Baller",
+		"label": "Gallivanter",
+		"model": "baller2",
+		"category": "suvs"
+	},
+	"esskey": {
+		"hash": "esskey",
+		"price": 23138,
+		"name": "Esskey",
+		"label": "Pegassi",
+		"model": "esskey",
+		"category": "motorcycles"
+	},
+	"casco": {
+		"hash": "casco",
+		"price": 83125,
+		"name": "Casco",
+		"label": "Lampadati",
+		"model": "casco",
+		"category": "sportsclassics"
+	},
+	"docktrailer": {
+		"hash": "docktrailer",
+		"price": 5668,
+		"name": "Dock Trailer",
+		"label": "",
+		"model": "docktrailer",
+		"category": "utility"
+	},
+	"elegy": {
+		"hash": "elegy",
+		"price": 78735,
+		"name": "Elegy Retro Custom",
+		"label": "Annis",
+		"model": "elegy",
+		"category": "sports"
+	},
+	"winky": {
+		"hash": "winky",
+		"price": 49504,
+		"name": "Winky",
+		"label": "Vapid",
+		"model": "winky",
+		"category": "offroad"
+	},
+	"molotok": {
+		"hash": "molotok",
+		"price": 2145700,
+		"name": "V-65 Molotok",
+		"label": "",
+		"model": "molotok",
+		"category": "planes"
+	},
+	"savage": {
+		"hash": "savage",
+		"price": 6962237,
+		"name": "Savage",
+		"label": "",
+		"model": "savage",
+		"category": "helicopters"
+	},
+	"brutus3": {
+		"hash": "brutus3",
+		"price": 70122,
+		"name": "Nightmare Brutus",
+		"label": "Declasse",
+		"model": "brutus3",
+		"category": "offroad"
+	},
+	"hotknife": {
+		"hash": "hotknife",
+		"price": 74328,
+		"name": "Hotknife",
+		"label": "Vapid",
+		"model": "hotknife",
+		"category": "muscle"
+	},
+	"baller8": {
+		"hash": "baller8",
+		"price": 77694,
+		"name": "Baller ST-D",
+		"label": "Gallivanter",
+		"model": "baller8",
+		"category": "suvs"
+	},
+	"freight": {
+		"hash": "freight",
+		"price": 194680,
+		"name": "Freight Train (Locomotive)",
+		"label": "",
+		"model": "freight",
+		"category": "trains"
+	},
+	"glendale2": {
+		"hash": "glendale2",
+		"price": 66105,
+		"name": "Glendale Custom",
+		"label": "Benefactor",
+		"model": "glendale2",
+		"category": "sedans"
+	},
+	"btype3": {
+		"hash": "btype3",
+		"price": 69018,
+		"name": "Roosevelt Valor",
+		"label": "Albany",
+		"model": "btype3",
+		"category": "sportsclassics"
+	},
+	"seasparrow3": {
+		"hash": "seasparrow3",
+		"price": 7760028,
+		"name": "Sparrow (Prop)",
+		"label": "",
+		"model": "seasparrow3",
+		"category": "helicopters"
+	},
+	"boxville5": {
+		"hash": "boxville5",
+		"price": 65341,
+		"name": "Armored Boxville",
+		"label": "Brute",
+		"model": "boxville5",
+		"category": "vans"
+	},
+	"deathbike2": {
+		"hash": "deathbike2",
+		"price": 25195,
+		"name": "Future Shock Deathbike",
+		"label": "Western",
+		"model": "deathbike2",
+		"category": "motorcycles"
+	},
+	"romero": {
+		"hash": "romero",
+		"price": 53105,
+		"name": "Romero Hearse",
+		"label": "Chariot",
+		"model": "romero",
+		"category": "sedans"
+	},
+	"tailgater": {
+		"hash": "tailgater",
+		"price": 64174,
+		"name": "Tailgater",
+		"label": "Obey",
+		"model": "tailgater",
+		"category": "sedans"
+	},
+	"landstalker": {
+		"hash": "landstalker",
+		"price": 61393,
+		"name": "Landstalker",
+		"label": "Dundreary",
+		"model": "landstalker",
+		"category": "suvs"
+	},
+	"slamvan5": {
+		"hash": "slamvan5",
+		"price": 68476,
+		"name": "Future Shock Slamvan",
+		"label": "Vapid",
+		"model": "slamvan5",
+		"category": "muscle"
+	},
+	"gburrito2": {
+		"hash": "gburrito2",
+		"price": 66162,
+		"name": "Burrito Custom",
+		"label": "Declasse",
+		"model": "gburrito2",
+		"category": "vans"
+	},
+	"alphaz1": {
+		"hash": "alphaz1",
+		"price": 2587839,
+		"name": "Alpha-Z1",
+		"label": "Buckingham",
+		"model": "alphaz1",
+		"category": "planes"
+	},
+	"poldorado": {
+		"hash": "poldorado",
+		"price": 81768,
+		"name": "Dorado Cruiser",
+		"label": "Bravado",
+		"model": "poldorado",
+		"category": "emergency"
+	},
+	"savestra": {
+		"hash": "savestra",
+		"price": 72617,
+		"name": "Savestra",
+		"label": "Annis",
+		"model": "savestra",
+		"category": "sportsclassics"
+	},
+	"impaler5": {
+		"hash": "impaler5",
+		"price": 78875,
+		"name": "Impaler SZ",
+		"label": "Declasse",
+		"model": "impaler5",
+		"category": "sedans"
+	},
+	"fbi": {
+		"hash": "fbi",
+		"price": 76794,
+		"name": "FIB",
+		"label": "Bravado",
+		"model": "fbi",
+		"category": "emergency"
+	},
+	"voltic2": {
+		"hash": "voltic2",
+		"price": 180978,
+		"name": "Rocket Voltic",
+		"label": "Coil",
+		"model": "voltic2",
+		"category": "super"
+	},
+	"barracks": {
+		"hash": "barracks",
+		"price": 53283,
+		"name": "Barracks",
+		"label": "HVY",
+		"model": "barracks",
+		"category": "military"
+	},
+	"taipan": {
+		"hash": "taipan",
+		"price": 89537,
+		"name": "Taipan",
+		"label": "Cheval",
+		"model": "taipan",
+		"category": "super"
+	},
+	"cliffhanger": {
+		"hash": "cliffhanger",
+		"price": 25621,
+		"name": "Cliffhanger",
+		"label": "Western",
+		"model": "cliffhanger",
+		"category": "motorcycles"
+	},
+	"blimp2": {
+		"hash": "blimp2",
+		"price": 1036862,
+		"name": "Xero Blimp",
+		"label": "",
+		"model": "blimp2",
+		"category": "planes"
+	},
+	"entity3": {
+		"hash": "entity3",
+		"price": 89208,
+		"name": "Entity MT",
+		"label": "Överflöd",
+		"model": "entity3",
+		"category": "super"
+	},
+	"rebel2": {
+		"hash": "rebel2",
+		"price": 63694,
+		"name": "Rebel",
+		"label": "Karin",
+		"model": "rebel2",
+		"category": "offroad"
+	},
+	"patriot2": {
+		"hash": "patriot2",
+		"price": 59238,
+		"name": "Patriot Stretch",
+		"label": "Mammoth",
+		"model": "patriot2",
+		"category": "suvs"
+	},
+	"adder": {
+		"model": "addera",
+		"price": 86060,
+		"label": "Truffade",
+		"name": "Adder",
+		"category": "sedans"
+	},
+	"dune2": {
+		"hash": "dune2",
+		"price": 63085,
+		"name": "Space Docker",
+		"label": "BF",
+		"model": "dune2",
+		"category": "offroad"
+	},
+	"tvtrailer2": {
+		"hash": "tvtrailer2",
+		"price": 5668,
+		"name": "Trailer",
+		"label": "",
+		"model": "tvtrailer2",
+		"category": "utility"
+	},
+	"youga": {
+		"hash": "youga",
+		"price": 55630,
+		"name": "Youga",
+		"label": "Bravado",
+		"model": "youga",
+		"category": "vans"
+	},
+	"trailers5": {
+		"hash": "trailers5",
+		"price": 5668,
+		"name": "Trailer (Christmas)",
+		"label": "",
+		"model": "trailers5",
+		"category": "utility"
+	},
+	"alpha": {
+		"hash": "alpha",
+		"price": 82526,
+		"name": "Alpha",
+		"label": "Albany",
+		"model": "alpha",
+		"category": "sports"
+	},
+	"faggio3": {
+		"hash": "faggio3",
+		"price": 14291,
+		"name": "Faggio Mod",
+		"label": "Pegassi",
+		"model": "faggio3",
+		"category": "motorcycles"
+	},
+	"rancherxl": {
+		"hash": "rancherxl",
+		"price": 58720,
+		"name": "Rancher XL",
+		"label": "Declasse",
+		"model": "rancherxl",
+		"category": "offroad"
+	},
+	"mixer": {
+		"hash": "mixer",
+		"price": 53283,
+		"name": "Mixer",
+		"label": "HVY",
+		"model": "mixer",
+		"category": "industrial"
+	},
+	"coquette4": {
+		"hash": "coquette4",
+		"price": 80771,
+		"name": "Coquette D10",
+		"label": "Invetero",
+		"model": "coquette4",
+		"category": "sports"
+	},
+	"oppressor2": {
+		"hash": "oppressor2",
+		"price": 74148,
+		"name": "Oppressor Mk II",
+		"label": "Pegassi",
+		"model": "oppressor2",
+		"category": "motorcycles"
+	},
+	"bf400": {
+		"hash": "bf400",
+		"price": 23103,
+		"name": "BF400",
+		"label": "Nagasaki",
+		"model": "bf400",
+		"category": "motorcycles"
+	},
+	"slamvan2": {
+		"hash": "slamvan2",
+		"price": 67165,
+		"name": "Lost Slam Van",
+		"label": "Vapid",
+		"model": "slamvan2",
+		"category": "muscle"
+	},
+	"cruiser": {
+		"hash": "cruiser",
+		"price": 2751,
+		"name": "Cruiser",
+		"label": "",
+		"model": "cruiser",
+		"category": "cycles"
+	},
+	"wolfsbane": {
+		"hash": "wolfsbane",
+		"price": 19441,
+		"name": "Wolfsbane",
+		"label": "Western",
+		"model": "wolfsbane",
+		"category": "motorcycles"
+	},
+	"chino": {
+		"hash": "chino",
+		"price": 58651,
+		"name": "Chino",
+		"label": "Vapid",
+		"model": "chino",
+		"category": "muscle"
+	},
+	"boxville3": {
+		"hash": "boxville3",
+		"price": 47273,
+		"name": "Boxville (Humane Labs)",
+		"label": "Brute",
+		"model": "boxville3",
+		"category": "vans"
+	},
+	"ruiner": {
+		"hash": "ruiner",
+		"price": 80117,
+		"name": "Ruiner",
+		"label": "Imponte",
+		"model": "ruiner",
+		"category": "muscle"
+	},
+	"clique2": {
+		"hash": "clique2",
+		"price": 54902,
+		"name": "Clique Wagon",
+		"label": "Vapid",
+		"model": "clique2",
+		"category": "muscle"
+	},
+	"ninef": {
+		"hash": "ninef",
+		"price": 81139,
+		"name": "9F",
+		"label": "Obey",
+		"model": "ninef",
+		"category": "sports"
+	},
+	"tenf2": {
+		"hash": "tenf2",
+		"price": 82729,
+		"name": "10F Widebody",
+		"label": "Obey",
+		"model": "tenf2",
+		"category": "sports"
+	},
+	"buccaneer": {
+		"hash": "buccaneer",
+		"price": 76634,
+		"name": "Buccaneer",
+		"label": "Albany",
+		"model": "buccaneer",
+		"category": "muscle"
+	},
+	"towtruck": {
+		"hash": "towtruck",
+		"price": 57488,
+		"name": "Tow Truck",
+		"label": "",
+		"model": "towtruck",
+		"category": "utility"
+	},
+	"monster4": {
+		"hash": "monster4",
+		"price": 64365,
+		"name": "Future Shock Sasquatch",
+		"label": "Bravado",
+		"model": "monster4",
+		"category": "offroad"
+	},
+	"xls2": {
+		"hash": "xls2",
+		"price": 72800,
+		"name": "XLS (Armored)",
+		"label": "Benefactor",
+		"model": "xls2",
+		"category": "suvs"
+	},
+	"cerberus3": {
+		"hash": "cerberus3",
+		"price": 61154,
+		"name": "Nightmare Cerberus",
+		"label": "MTL",
+		"model": "cerberus3",
+		"category": "commercial"
+	},
+	"benson2": {
+		"hash": "benson2",
+		"price": 60635,
+		"name": "Benson (Cluckin' Bell)",
+		"label": "Vapid",
+		"model": "benson2",
+		"category": "commercial"
+	},
+	"ruston": {
+		"hash": "ruston",
+		"price": 78365,
+		"name": "Ruston",
+		"label": "Hijak",
+		"model": "ruston",
+		"category": "sports"
+	},
+	"cog55": {
+		"hash": "cog55",
+		"price": 76441,
+		"name": "Cognoscenti 55",
+		"label": "Enus",
+		"model": "cog55",
+		"category": "sedans"
+	},
+	"sandking": {
+		"hash": "sandking",
+		"price": 63694,
+		"name": "Sandking",
+		"label": "Vapid",
+		"model": "sandking",
+		"category": "offroad"
+	},
+	"boattrailer2": {
+		"hash": "boattrailer2",
+		"price": 5668,
+		"name": "Boat Trailer (Dinghy)",
+		"label": "",
+		"model": "boattrailer2",
+		"category": "utility"
+	},
+	"boor": {
+		"hash": "boor",
+		"price": 67237,
+		"name": "Boor",
+		"label": "Karin",
+		"model": "boor",
+		"category": "offroad"
+	},
+	"bifta": {
+		"hash": "bifta",
+		"price": 74872,
+		"name": "Bifta",
+		"label": "BF",
+		"model": "bifta",
+		"category": "offroad"
+	},
+	"titan": {
+		"hash": "titan",
+		"price": 1521752,
+		"name": "Titan",
+		"label": "",
+		"model": "titan",
+		"category": "planes"
+	},
+	"brioso": {
+		"hash": "brioso",
+		"price": 69113,
+		"name": "Brioso R/A",
+		"label": "Grotti",
+		"model": "brioso",
+		"category": "compacts"
+	},
+	"rumpo": {
+		"hash": "rumpo",
+		"price": 63310,
+		"name": "Rumpo",
+		"label": "Bravado",
+		"model": "rumpo",
+		"category": "vans"
+	},
+	"burrito4": {
+		"hash": "burrito4",
+		"price": 61195,
+		"name": "Burrito (McGill-Olsen)",
+		"label": "Declasse",
+		"model": "burrito4",
+		"category": "vans"
+	},
+	"comet4": {
+		"hash": "comet4",
+		"price": 78289,
+		"name": "Comet Safari",
+		"label": "Pfister",
+		"model": "comet4",
+		"category": "sports"
+	},
+	"microlight": {
+		"hash": "microlight",
+		"price": 987645,
+		"name": "Ultralight",
+		"label": "Nagasaki",
+		"model": "microlight",
+		"category": "planes"
+	},
+	"intruder": {
+		"hash": "intruder",
+		"price": 65682,
+		"name": "Intruder",
+		"label": "Karin",
+		"model": "intruder",
+		"category": "sedans"
+	},
+	"hustler": {
+		"hash": "hustler",
+		"price": 72900,
+		"name": "Hustler",
+		"label": "Vapid",
+		"model": "hustler",
+		"category": "muscle"
+	},
+	"moonbeam": {
+		"hash": "moonbeam",
+		"price": 68586,
+		"name": "Moonbeam",
+		"label": "Declasse",
+		"model": "moonbeam",
+		"category": "muscle"
+	},
+	"massacro2": {
+		"hash": "massacro2",
+		"price": 83972,
+		"name": "Massacro Racecar",
+		"label": "Dewbauchee",
+		"model": "massacro2",
+		"category": "sports"
+	},
+	"issi3": {
+		"hash": "issi3",
+		"price": 65593,
+		"name": "Issi Classic",
+		"label": "Weeny",
+		"model": "issi3",
+		"category": "compacts"
+	},
+	"dynasty": {
+		"hash": "dynasty",
+		"price": 58840,
+		"name": "Dynasty",
+		"label": "Weeny",
+		"model": "dynasty",
+		"category": "sportsclassics"
+	},
+	"supervolito2": {
+		"hash": "supervolito2",
+		"price": 6905749,
+		"name": "SuperVolito Carbon",
+		"label": "Buckingham",
+		"model": "supervolito2",
+		"category": "helicopters"
+	},
+	"tropos": {
+		"hash": "tropos",
+		"price": 71140,
+		"name": "Tropos Rallye",
+		"label": "Lampadati",
+		"model": "tropos",
+		"category": "sports"
+	},
+	"enduro": {
+		"hash": "enduro",
+		"price": 20848,
+		"name": "Enduro",
+		"label": "Dinka",
+		"model": "enduro",
+		"category": "motorcycles"
+	},
+	"speedo2": {
+		"hash": "speedo2",
+		"price": 66002,
+		"name": "Clown Van",
+		"label": "Vapid",
+		"model": "speedo2",
+		"category": "vans"
+	},
+	"taxi": {
+		"hash": "taxi",
+		"price": 71053,
+		"name": "Taxi",
+		"label": "Vapid",
+		"model": "taxi",
+		"category": "service"
+	},
+	"surano": {
+		"hash": "surano",
+		"price": 83971,
+		"name": "Surano",
+		"label": "Benefactor",
+		"model": "surano",
+		"category": "sports"
+	},
+	"caddy3": {
+		"hash": "caddy3",
+		"price": 36022,
+		"name": "Caddy (Bunker)",
+		"label": "Nagasaki",
+		"model": "caddy3",
+		"category": "utility"
+	},
+	"nightshade": {
+		"hash": "nightshade",
+		"price": 67005,
+		"name": "Nightshade",
+		"label": "Imponte",
+		"model": "nightshade",
+		"category": "muscle"
+	},
+	"michelli": {
+		"hash": "michelli",
+		"price": 74020,
+		"name": "Michelli GT",
+		"label": "Lampadati",
+		"model": "michelli",
+		"category": "sportsclassics"
+	},
+	"issi7": {
+		"hash": "issi7",
+		"price": 70443,
+		"name": "Issi Sport",
+		"label": "Weeny",
+		"model": "issi7",
+		"category": "sports"
+	},
+	"zr380": {
+		"hash": "zr380",
+		"price": 83632,
+		"name": "Apocalypse ZR380",
+		"label": "Annis",
+		"model": "zr380",
+		"category": "sports"
+	},
+	"gauntlet4": {
+		"hash": "gauntlet4",
+		"price": 81048,
+		"name": "Gauntlet Hellfire",
+		"label": "Bravado",
+		"model": "gauntlet4",
+		"category": "muscle"
+	},
+	"rrocket": {
+		"hash": "rrocket",
+		"price": 26257,
+		"name": "Rampant Rocket",
+		"label": "Western",
+		"model": "rrocket",
+		"category": "motorcycles"
+	},
+	"jb700": {
+		"hash": "jb700",
+		"price": 82400,
+		"name": "JB 700",
+		"label": "Dewbauchee",
+		"model": "jb700",
+		"category": "sportsclassics"
+	},
+	"brioso2": {
+		"hash": "brioso2",
+		"price": 54291,
+		"name": "Brioso 300",
+		"label": "Grotti",
+		"model": "brioso2",
+		"category": "compacts"
+	},
+	"neo": {
+		"hash": "neo",
+		"price": 85696,
+		"name": "Neo",
+		"label": "Vysser",
+		"model": "neo",
+		"category": "sports"
+	},
+	"dominator6": {
+		"hash": "dominator6",
+		"price": 80565,
+		"name": "Nightmare Dominator",
+		"label": "Vapid",
+		"model": "dominator6",
+		"category": "muscle"
+	},
+	"tornado3": {
+		"hash": "tornado3",
+		"price": 60635,
+		"name": "Tornado (Beater)",
+		"label": "Declasse",
+		"model": "tornado3",
+		"category": "sportsclassics"
+	},
+	"deity": {
+		"hash": "deity",
+		"price": 73581,
+		"name": "Deity",
+		"label": "Enus",
+		"model": "deity",
+		"category": "sedans"
+	},
+	"shotaro": {
+		"hash": "shotaro",
+		"price": 26899,
+		"name": "Shotaro Concept",
+		"label": "Nagasaki",
+		"model": "shotaro",
+		"category": "motorcycles"
+	},
+	"ratel": {
+		"hash": "ratel",
+		"price": 72415,
+		"name": "Ratel",
+		"label": "Vapid",
+		"model": "ratel",
+		"category": "offroad"
+	},
+	"boxville4": {
+		"hash": "boxville4",
+		"price": 47273,
+		"name": "Boxville (Post Op)",
+		"label": "Brute",
+		"model": "boxville4",
+		"category": "vans"
+	},
+	"speeder": {
+		"hash": "speeder",
+		"price": 462680,
+		"name": "Speeder (Yacht)",
+		"label": "Pegassi",
+		"model": "speeder",
+		"category": "boats"
+	},
+	"voltic": {
+		"hash": "voltic",
+		"price": 60326,
+		"name": "Voltic",
+		"label": "Coil",
+		"model": "voltic",
+		"category": "super"
+	},
+	"tampa3": {
+		"hash": "tampa3",
+		"price": 75751,
+		"name": "Weaponized Tampa",
+		"label": "Declasse",
+		"model": "tampa3",
+		"category": "muscle"
+	},
+	"pipistrello": {
+		"hash": "pipistrello",
+		"price": 82282,
+		"name": "Pipistrello",
+		"label": "Överflöd",
+		"model": "pipistrello",
+		"category": "super"
+	},
+	"surfer3": {
+		"hash": "surfer3",
+		"price": 34505,
+		"name": "Surfer Custom",
+		"label": "BF",
+		"model": "surfer3",
+		"category": "vans"
+	},
+	"caracara2": {
+		"hash": "caracara2",
+		"price": 64784,
+		"name": "Caracara 4x4",
+		"label": "Vapid",
+		"model": "caracara2",
+		"category": "offroad"
+	},
+	"tornado5": {
+		"hash": "tornado5",
+		"price": 60890,
+		"name": "Tornado Custom",
+		"label": "Declasse",
+		"model": "tornado5",
+		"category": "sportsclassics"
+	},
+	"menacer": {
+		"hash": "menacer",
+		"price": 53078,
+		"name": "Menacer",
+		"label": "HVY",
+		"model": "menacer",
+		"category": "offroad"
+	},
+	"penumbra": {
+		"hash": "penumbra",
+		"price": 67839,
+		"name": "Penumbra",
+		"label": "Maibatsu",
+		"model": "penumbra",
+		"category": "sports"
+	},
+	"poldominator10": {
+		"hash": "poldominator10",
+		"price": 81768,
+		"name": "Dominator FX Interceptor",
+		"label": "Vapid",
+		"model": "poldominator10",
+		"category": "emergency"
+	},
+	"faction3": {
+		"hash": "faction3",
+		"price": 58971,
+		"name": "Faction Custom Donk",
+		"label": "Willard",
+		"model": "faction3",
+		"category": "muscle"
+	},
+	"astron": {
+		"hash": "astron",
+		"price": 81719,
+		"name": "Astron",
+		"label": "Pfister",
+		"model": "astron",
+		"category": "suvs"
+	},
+	"defiler": {
+		"hash": "defiler",
+		"price": 25616,
+		"name": "Defiler",
+		"label": "Shitzu",
+		"model": "defiler",
+		"category": "motorcycles"
+	},
+	"veto": {
+		"hash": "veto",
+		"price": 42608,
+		"name": "Veto Classic",
+		"label": "Dinka",
+		"model": "veto",
+		"category": "sports"
+	},
+	"zr3802": {
+		"hash": "zr3802",
+		"price": 83632,
+		"name": "Future Shock ZR380",
+		"label": "Annis",
+		"model": "zr3802",
+		"category": "sports"
+	},
+	"surge": {
+		"hash": "surge",
+		"price": 40605,
+		"name": "Surge",
+		"label": "Cheval",
+		"model": "surge",
+		"category": "sedans"
+	},
+	"conada2": {
+		"hash": "conada2",
+		"price": 6855740,
+		"name": "Weaponized Conada",
+		"label": "Buckingham",
+		"model": "conada2",
+		"category": "helicopters"
+	},
+	"zorrusso": {
+		"hash": "zorrusso",
+		"price": 85159,
+		"name": "Pegassi Zorrusso",
+		"label": "Pegassi",
+		"model": "zorrusso",
+		"category": "super"
+	},
+	"jubilee": {
+		"hash": "jubilee",
+		"price": 71210,
+		"name": "Jubilee",
+		"label": "Enus",
+		"model": "jubilee",
+		"category": "suvs"
+	},
+	"jet": {
+		"hash": "jet",
+		"price": 1537948,
+		"name": "Jet",
+		"label": "",
+		"model": "jet",
+		"category": "planes"
+	},
+	"le7b": {
+		"hash": "le7b",
+		"price": 84125,
+		"name": "RE-7B",
+		"label": "Annis",
+		"model": "le7b",
+		"category": "super"
+	},
+	"impaler": {
+		"hash": "impaler",
+		"price": 74584,
+		"name": "Impaler",
+		"label": "Declasse",
+		"model": "impaler",
+		"category": "muscle"
+	},
+	"tiptruck2": {
+		"hash": "tiptruck2",
+		"price": 47273,
+		"name": "Tipper",
+		"label": "Brute",
+		"model": "tiptruck2",
+		"category": "industrial"
+	},
+	"boxville2": {
+		"hash": "boxville2",
+		"price": 47273,
+		"name": "Boxville (Go Postal)",
+		"label": "Brute",
+		"model": "boxville2",
+		"category": "vans"
+	},
+	"kuruma2": {
+		"hash": "kuruma2",
+		"price": 75885,
+		"name": "Kuruma (Armored)",
+		"label": "Karin",
+		"model": "kuruma2",
+		"category": "sports"
+	},
+	"scramjet": {
+		"hash": "scramjet",
+		"price": 370681,
+		"name": "Scramjet",
+		"label": "Declasse",
+		"model": "scramjet",
+		"category": "super"
+	},
+	"slamvan": {
+		"hash": "slamvan",
+		"price": 66207,
+		"name": "Slam Van",
+		"label": "Vapid",
+		"model": "slamvan",
+		"category": "muscle"
+	},
+	"blimp3": {
+		"hash": "blimp3",
+		"price": 1024161,
+		"name": "Blimp",
+		"label": "",
+		"model": "blimp3",
+		"category": "planes"
+	},
+	"impaler4": {
+		"hash": "impaler4",
+		"price": 84076,
+		"name": "Nightmare Impaler",
+		"label": "Declasse",
+		"model": "impaler4",
+		"category": "muscle"
+	},
+	"phantom4": {
+		"hash": "phantom4",
+		"price": 56656,
+		"name": "Phantom (Christmas)",
+		"label": "JoBuilt",
+		"model": "phantom4",
+		"category": "commercial"
+	},
+	"vacca": {
+		"hash": "vacca",
+		"price": 83666,
+		"name": "Vacca",
+		"label": "Pegassi",
+		"model": "vacca",
+		"category": "super"
+	},
+	"bison3": {
+		"hash": "bison3",
+		"price": 62297,
+		"name": "Bison (The Mighty Bush)",
+		"label": "Bravado",
+		"model": "bison3",
+		"category": "vans"
+	},
+	"buffalo5": {
+		"hash": "buffalo5",
+		"price": 83332,
+		"name": "Buffalo EVX",
+		"label": "Bravado",
+		"model": "buffalo5",
+		"category": "muscle"
+	},
+	"dilettante": {
+		"hash": "dilettante",
+		"price": 40298,
+		"name": "Dilettante",
+		"label": "Karin",
+		"model": "dilettante",
+		"category": "compacts"
+	},
+	"hauler2": {
+		"hash": "hauler2",
+		"price": 70102,
+		"name": "Hauler Custom",
+		"label": "JoBuilt",
+		"model": "hauler2",
+		"category": "commercial"
+	},
+	"freightgrain": {
+		"hash": "freightgrain",
+		"price": 194680,
+		"name": "Freight Train (Grain Trailer)",
+		"label": "",
+		"model": "freightgrain",
+		"category": "trains"
+	},
+	"revolter": {
+		"hash": "revolter",
+		"price": 74872,
+		"name": "Revolter",
+		"label": "Übermacht",
+		"model": "revolter",
+		"category": "sports"
+	},
+	"coach": {
+		"hash": "coach",
+		"price": 42321,
+		"name": "Dashound",
+		"label": "",
+		"model": "coach",
+		"category": "service"
+	},
+	"turismo2": {
+		"hash": "turismo2",
+		"price": 81835,
+		"name": "Turismo Classic",
+		"label": "Grotti",
+		"model": "turismo2",
+		"category": "sportsclassics"
+	},
+	"z190": {
+		"hash": "z190",
+		"price": 73299,
+		"name": "190Z",
+		"label": "Karin",
+		"model": "z190",
+		"category": "sportsclassics"
+	},
+	"baller5": {
+		"hash": "baller5",
+		"price": 74400,
+		"name": " Baller LE (Armored)",
+		"label": "Gallivanter",
+		"model": "baller5",
+		"category": "suvs"
+	},
+	"habanero": {
+		"hash": "habanero",
+		"price": 65442,
+		"name": "Habanero",
+		"label": "Emperor",
+		"model": "habanero",
+		"category": "suvs"
+	},
+	"dominator7": {
+		"hash": "dominator7",
+		"price": 83320,
+		"name": "Dominator ASP",
+		"label": "Vapid",
+		"model": "dominator7",
+		"category": "muscle"
+	},
+	"dune": {
+		"hash": "dune",
+		"price": 64617,
+		"name": "Dune Buggy",
+		"label": "BF",
+		"model": "dune",
+		"category": "offroad"
+	},
+	"fcr2": {
+		"hash": "fcr2",
+		"price": 24491,
+		"name": "FCR 1000 Custom",
+		"label": "Pegassi",
+		"model": "fcr2",
+		"category": "motorcycles"
+	},
+	"brickade2": {
+		"hash": "brickade2",
+		"price": 54416,
+		"name": "Brickade 6x6",
+		"label": "MTL",
+		"model": "brickade2",
+		"category": "service"
+	},
+	"flashgt": {
+		"hash": "flashgt",
+		"price": 73890,
+		"name": "Flash GT",
+		"label": "Vapid",
+		"model": "flashgt",
+		"category": "sports"
+	},
+	"windsor2": {
+		"hash": "windsor2",
+		"price": 79252,
+		"name": "Windsor Drop",
+		"label": "Enus",
+		"model": "windsor2",
+		"category": "coupes"
+	},
+	"deviant": {
+		"hash": "deviant",
+		"price": 70267,
+		"name": "Deviant",
+		"label": "Schyster",
+		"model": "deviant",
+		"category": "muscle"
+	},
+	"cutter": {
+		"hash": "cutter",
+		"price": 22017,
+		"name": "Cutter",
+		"label": "HVY",
+		"model": "cutter",
+		"category": "industrial"
+	},
+	"schafter3": {
+		"hash": "schafter3",
+		"price": 83088,
+		"name": "Schafter V12",
+		"label": "Benefactor",
+		"model": "schafter3",
+		"category": "sports"
+	},
+	"sc1": {
+		"hash": "sc1",
+		"price": 79257,
+		"name": "SC1",
+		"label": "Übermacht",
+		"model": "sc1",
+		"category": "super"
+	},
+	"vigilante": {
+		"hash": "vigilante",
+		"price": 261085,
+		"name": "Vigilante",
+		"label": "Grotti",
+		"model": "vigilante",
+		"category": "super"
+	},
+	"gauntlet3": {
+		"hash": "gauntlet3",
+		"price": 73572,
+		"name": "Gauntlet Classic",
+		"label": "Bravado",
+		"model": "gauntlet3",
+		"category": "muscle"
+	},
+	"hunter": {
+		"hash": "hunter",
+		"price": 6546934,
+		"name": "FH-1 Hunter",
+		"label": "",
+		"model": "hunter",
+		"category": "helicopters"
+	},
+	"brioso3": {
+		"hash": "brioso3",
+		"price": 61333,
+		"name": "Brioso 300 Widebody",
+		"label": "Grotti",
+		"model": "brioso3",
+		"category": "compacts"
+	},
+	"trailers2": {
+		"hash": "trailers2",
+		"price": 5668,
+		"name": "Trailer (Box)",
+		"label": "",
+		"model": "trailers2",
+		"category": "utility"
+	},
+	"ruiner4": {
+		"hash": "ruiner4",
+		"price": 80458,
+		"name": "Ruiner ZZ-8",
+		"label": "Imponte",
+		"model": "ruiner4",
+		"category": "muscle"
+	},
+	"stryder": {
+		"hash": "stryder",
+		"price": 26711,
+		"name": "Stryder",
+		"label": "Nagasaki",
+		"model": "stryder",
+		"category": "motorcycles"
+	},
+	"caracara": {
+		"hash": "caracara",
+		"price": 63685,
+		"name": "Caracara",
+		"label": "Vapid",
+		"model": "caracara",
+		"category": "offroad"
+	},
+	"journey": {
+		"hash": "journey",
+		"price": 52886,
+		"name": "Journey",
+		"label": "Zirconium",
+		"model": "journey",
+		"category": "vans"
+	},
+	"fr36": {
+		"hash": "fr36",
+		"price": 78667,
+		"name": "FR36",
+		"label": "Fathom",
+		"model": "fr36",
+		"category": "coupes"
+	},
+	"freecrawler": {
+		"hash": "freecrawler",
+		"price": 60453,
+		"name": "Freecrawler",
+		"label": "Canis",
+		"model": "freecrawler",
+		"category": "offroad"
+	},
+	"picador": {
+		"hash": "picador",
+		"price": 67839,
+		"name": "Picador",
+		"label": "Cheval",
+		"model": "picador",
+		"category": "muscle"
+	},
+	"dominator4": {
+		"hash": "dominator4",
+		"price": 80565,
+		"name": "Dominator Arena",
+		"label": "Vapid",
+		"model": "dominator4",
+		"category": "muscle"
+	},
+	"rapidgt2": {
+		"hash": "rapidgt2",
+		"price": 83599,
+		"name": "Rapid GT Cabrio",
+		"label": "Dewbauchee",
+		"model": "rapidgt2",
+		"category": "sports"
+	},
+	"rapidgt": {
+		"hash": "rapidgt",
+		"price": 83599,
+		"name": "Rapid GT",
+		"label": "Dewbauchee",
+		"model": "rapidgt",
+		"category": "sports"
+	},
+	"toreador": {
+		"hash": "toreador",
+		"price": 235089,
+		"name": "Toreador",
+		"label": "Pegassi",
+		"model": "toreador",
+		"category": "sportsclassics"
+	},
+	"avenger4": {
+		"hash": "avenger4",
+		"price": 1953425,
+		"name": "Avenger (Upgraded Prop)",
+		"label": "Mammoth",
+		"model": "avenger4",
+		"category": "planes"
+	},
+	"bodhi2": {
+		"hash": "bodhi2",
+		"price": 59867,
+		"name": "Bodhi",
+		"label": "Canis",
+		"model": "bodhi2",
+		"category": "offroad"
+	},
+	"oracle": {
+		"hash": "oracle",
+		"price": 75192,
+		"name": "Oracle XS",
+		"label": "Übermacht",
+		"model": "oracle",
+		"category": "coupes"
+	},
+	"dubsta3": {
+		"hash": "dubsta3",
+		"price": 64556,
+		"name": "Dubsta 6x6",
+		"label": "Benefactor",
+		"model": "dubsta3",
+		"category": "offroad"
+	},
+	"banshee": {
+		"hash": "banshee",
+		"price": 79495,
+		"name": "Banshee",
+		"label": "Bravado",
+		"model": "banshee",
+		"category": "sports"
+	},
+	"patriot3": {
+		"hash": "patriot3",
+		"price": 62402,
+		"name": "Mil-Spec Patriot",
+		"label": "Mammoth",
+		"model": "patriot3",
+		"category": "offroad"
+	},
+	"niobe": {
+		"hash": "niobe",
+		"price": 81139,
+		"name": "Niobe",
+		"label": "Übermacht",
+		"model": "niobe",
+		"category": "sports"
+	},
+	"viseris": {
+		"hash": "viseris",
+		"price": 78246,
+		"name": "Viseris",
+		"label": "Lampadati",
+		"model": "viseris",
+		"category": "sportsclassics"
+	},
+	"rhapsody": {
+		"hash": "rhapsody",
+		"price": 68425,
+		"name": "Rhapsody",
+		"label": "Declasse",
+		"model": "rhapsody",
+		"category": "compacts"
+	},
+	"hexer": {
+		"hash": "hexer",
+		"price": 22521,
+		"name": "Hexer",
+		"label": "LCC",
+		"model": "hexer",
+		"category": "motorcycles"
+	},
+	"sultan3": {
+		"hash": "sultan3",
+		"price": 78067,
+		"name": "Sultan Classic Custom",
+		"label": "Karin",
+		"model": "sultan3",
+		"category": "sports"
+	},
+	"surfer": {
+		"hash": "surfer",
+		"price": 34505,
+		"name": "Surfer",
+		"label": "BF",
+		"model": "surfer",
+		"category": "vans"
+	},
+	"felon2": {
+		"hash": "felon2",
+		"price": 72343,
+		"name": "Felon GT",
+		"label": "Lampadati",
+		"model": "felon2",
+		"category": "coupes"
+	},
+	"shinobi": {
+		"hash": "shinobi",
+		"price": 27244,
+		"name": "Shinobi",
+		"label": "Nagasaki",
+		"model": "shinobi",
+		"category": "motorcycles"
+	},
+	"eudora": {
+		"hash": "eudora",
+		"price": 66819,
+		"name": "Eudora",
+		"label": "Willard",
+		"model": "eudora",
+		"category": "muscle"
+	},
+	"seabreeze": {
+		"hash": "seabreeze",
+		"price": 2211729,
+		"name": "Seabreeze",
+		"label": "Western",
+		"model": "seabreeze",
+		"category": "planes"
+	},
+	"police3": {
+		"hash": "police3",
+		"price": 80470,
+		"name": "Police Cruiser (Interceptor)",
+		"label": "Vapid",
+		"model": "police3",
+		"category": "emergency"
+	},
+	"driftyosemite": {
+		"hash": "driftyosemite",
+		"price": 70884,
+		"name": "Drift Yosemite",
+		"label": "Declasse",
+		"model": "driftyosemite",
+		"category": "muscle"
+	},
+	"reaper": {
+		"hash": "reaper",
+		"price": 82990,
+		"name": "Reaper",
+		"label": "Pegassi",
+		"model": "reaper",
+		"category": "super"
+	},
+	"seasparrow": {
+		"hash": "seasparrow",
+		"price": 6293144,
+		"name": "Sea Sparrow",
+		"label": "",
+		"model": "seasparrow",
+		"category": "helicopters"
+	},
+	"schafter5": {
+		"hash": "schafter5",
+		"price": 83008,
+		"name": "Schafter V12 (Armored)",
+		"label": "Benefactor",
+		"model": "schafter5",
+		"category": "sedans"
+	},
+	"dinghy": {
+		"hash": "dinghy",
+		"price": 446680,
+		"name": "Dinghy",
+		"label": "Nagasaki",
+		"model": "dinghy",
+		"category": "boats"
+	},
+	"rentalbus": {
+		"hash": "rentalbus",
+		"price": 42321,
+		"name": "Rental Shuttle Bus",
+		"label": "",
+		"model": "rentalbus",
+		"category": "service"
+	},
+	"thruster": {
+		"hash": "thruster",
+		"price": 6768641,
+		"name": "Thruster",
+		"label": "Mammoth",
+		"model": "thruster",
+		"category": "military"
+	},
+	"rt3000": {
+		"hash": "rt3000",
+		"price": 80216,
+		"name": "RT3000",
+		"label": "Dinka",
+		"model": "rt3000",
+		"category": "sports"
+	},
+	"freightcont1": {
+		"hash": "freightcont1",
+		"price": 194680,
+		"name": "Freight Train (Container)",
+		"label": "",
+		"model": "freightcont1",
+		"category": "trains"
+	},
+	"italigtb2": {
+		"hash": "italigtb2",
+		"price": 87587,
+		"name": "Itali GTB Custom",
+		"label": "Progen",
+		"model": "italigtb2",
+		"category": "super"
+	},
+	"riata": {
+		"hash": "riata",
+		"price": 66525,
+		"name": "Riata",
+		"label": "Vapid",
+		"model": "riata",
+		"category": "offroad"
+	},
+	"sanctus": {
+		"hash": "sanctus",
+		"price": 24351,
+		"name": "Sanctus",
+		"label": "LCC",
+		"model": "sanctus",
+		"category": "motorcycles"
+	},
+	"raiju": {
+		"hash": "raiju",
+		"price": 2712193,
+		"name": "F-160 Raiju",
+		"label": "",
+		"model": "raiju",
+		"category": "planes"
+	},
+	"police": {
+		"hash": "police",
+		"price": 71053,
+		"name": "Police Cruiser",
+		"label": "Vapid",
+		"model": "police",
+		"category": "emergency"
+	},
+	"vagrant": {
+		"hash": "vagrant",
+		"price": 77576,
+		"name": "Vagrant",
+		"label": "Maxwell",
+		"model": "vagrant",
+		"category": "offroad"
+	},
+	"oppressor": {
+		"hash": "oppressor",
+		"price": 76316,
+		"name": "Oppressor",
+		"label": "Pegassi",
+		"model": "oppressor",
+		"category": "motorcycles"
+	},
+	"caddy": {
+		"hash": "caddy",
+		"price": 36554,
+		"name": "Caddy (Golf)",
+		"label": "Nagasaki",
+		"model": "caddy",
+		"category": "utility"
+	},
+	"granger": {
+		"hash": "granger",
+		"price": 60692,
+		"name": "Granger",
+		"label": "Declasse",
+		"model": "granger",
+		"category": "suvs"
+	},
+	"drifteuros": {
+		"hash": "drifteuros",
+		"price": 76163,
+		"name": "Euros (Drift)",
+		"label": "Annis",
+		"model": "drifteuros",
+		"category": "sports"
+	},
+	"luxor": {
+		"hash": "luxor",
+		"price": 1818934,
+		"name": "Luxor",
+		"label": "Buckingham",
+		"model": "luxor",
+		"category": "planes"
+	},
+	"rallytruck": {
+		"hash": "rallytruck",
+		"price": 67837,
+		"name": "Dune",
+		"label": "MTL",
+		"model": "rallytruck",
+		"category": "service"
+	},
+	"polmav": {
+		"hash": "polmav",
+		"price": 6293144,
+		"name": "Police Maverick",
+		"label": "Western",
+		"model": "polmav",
+		"category": "helicopters"
+	},
+	"exemplar": {
+		"hash": "exemplar",
+		"price": 79891,
+		"name": "Exemplar",
+		"label": "Dewbauchee",
+		"model": "exemplar",
+		"category": "coupes"
+	},
+	"trailersmall2": {
+		"hash": "trailersmall2",
+		"price": 5668,
+		"name": "Anti-Aircraft Trailer",
+		"label": "Vom Feuer",
+		"model": "trailersmall2",
+		"category": "military"
+	},
+	"dominator5": {
+		"hash": "dominator5",
+		"price": 80565,
+		"name": "Future Shock Dominator",
+		"label": "Vapid",
+		"model": "dominator5",
+		"category": "muscle"
+	},
+	"akula": {
+		"hash": "akula",
+		"price": 6879704,
+		"name": "Akula",
+		"label": "Buckingham",
+		"model": "akula",
+		"category": "helicopters"
+	},
+	"kanjo": {
+		"hash": "kanjo",
+		"price": 73478,
+		"name": "Blista Kanjo",
+		"label": "Dinka",
+		"model": "kanjo",
+		"category": "compacts"
+	},
+	"seminole": {
+		"hash": "seminole",
+		"price": 61393,
+		"name": "Seminole",
+		"label": "Canis",
+		"model": "seminole",
+		"category": "suvs"
+	},
+	"zombiea": {
+		"hash": "zombiea",
+		"price": 23182,
+		"name": "Zombie Bobber",
+		"label": "Western",
+		"model": "zombiea",
+		"category": "motorcycles"
+	},
+	"chernobog": {
+		"hash": "chernobog",
+		"price": 37291,
+		"name": "Chernobog",
+		"label": "HVY",
+		"model": "chernobog",
+		"category": "military"
+	},
+	"tiptruck": {
+		"hash": "tiptruck",
+		"price": 47273,
+		"name": "Tipper",
+		"label": "Brute",
+		"model": "tiptruck",
+		"category": "industrial"
+	},
+	"blista3": {
+		"hash": "blista3",
+		"price": 69291,
+		"name": "Blista Go Go Monkey",
+		"label": "Dinka",
+		"model": "blista3",
+		"category": "sports"
+	},
+	"pbus": {
+		"hash": "pbus",
+		"price": 46633,
+		"name": "Prison Bus",
+		"label": "",
+		"model": "pbus",
+		"category": "emergency"
+	},
+	"tornado6": {
+		"hash": "tornado6",
+		"price": 66096,
+		"name": "Tornado Rat Rod",
+		"label": "Declasse",
+		"model": "tornado6",
+		"category": "sportsclassics"
+	},
+	"gauntlet2": {
+		"hash": "gauntlet2",
+		"price": 80506,
+		"name": "Redwood Gauntlet",
+		"label": "Bravado",
+		"model": "gauntlet2",
+		"category": "muscle"
+	},
+	"barracks2": {
+		"hash": "barracks2",
+		"price": 60073,
+		"name": "Barracks Semi",
+		"label": "HVY",
+		"model": "barracks2",
+		"category": "military"
+	},
+	"stunt": {
+		"hash": "stunt",
+		"price": 1702472,
+		"name": "Mallard",
+		"label": "",
+		"model": "stunt",
+		"category": "planes"
+	},
+	"tug": {
+		"hash": "tug",
+		"price": 67079,
+		"name": "Tug",
+		"label": "",
+		"model": "tug",
+		"category": "boats"
+	},
+	"comet7": {
+		"hash": "comet7",
+		"price": 83759,
+		"name": "Comet S2 Cabrio",
+		"label": "Pfister",
+		"model": "comet7",
+		"category": "sports"
+	},
+	"bullet": {
+		"hash": "bullet",
+		"price": 82565,
+		"name": "Bullet",
+		"label": "Vapid",
+		"model": "bullet",
+		"category": "super"
+	},
+	"sanchez2": {
+		"hash": "sanchez2",
+		"price": 20686,
+		"name": "Sanchez",
+		"label": "Maibatsu",
+		"model": "sanchez2",
+		"category": "motorcycles"
+	},
+	"impaler6": {
+		"hash": "impaler6",
+		"price": 77917,
+		"name": "Impaler LX",
+		"label": "Declasse",
+		"model": "impaler6",
+		"category": "muscle"
+	},
+	"brigham": {
+		"hash": "brigham",
+		"price": 63825,
+		"name": "Brigham",
+		"label": "Albany",
+		"model": "brigham",
+		"category": "muscle"
+	},
+	"lazer": {
+		"hash": "lazer",
+		"price": 2374069,
+		"name": "P-996 LAZER",
+		"label": "",
+		"model": "lazer",
+		"category": "planes"
+	},
+	"infernus": {
+		"price": 810770,
+		"model": "infernus",
+		"label": "Pegassi",
+		"name": "Infernus",
+		"category": "super"
+	},
+	"growler": {
+		"hash": "growler",
+		"price": 82635,
+		"name": "Growler",
+		"label": "Pfister",
+		"model": "growler",
+		"category": "sports"
+	},
+	"toro2": {
+		"hash": "toro2",
+		"price": 486680,
+		"name": "Toro (Yacht)",
+		"label": "Lampadati",
+		"model": "toro2",
+		"category": "boats"
+	},
+	"phantom2": {
+		"hash": "phantom2",
+		"price": 72230,
+		"name": "Phantom Wedge",
+		"label": "JoBuilt",
+		"model": "phantom2",
+		"category": "commercial"
+	},
+	"radi": {
+		"hash": "radi",
+		"price": 65522,
+		"name": "Radius",
+		"label": "Vapid",
+		"model": "radi",
+		"category": "suvs"
+	},
+	"driftsentinel": {
+		"hash": "driftsentinel",
+		"price": 78305,
+		"name": "Sentinel Classic Widebody (Drift)",
+		"label": "Übermacht",
+		"model": "driftsentinel",
+		"category": "sports"
+	},
+	"patriot": {
+		"hash": "patriot",
+		"price": 63246,
+		"name": "Patriot",
+		"label": "Mammoth",
+		"model": "patriot",
+		"category": "suvs"
+	},
+	"valkyrie": {
+		"hash": "valkyrie",
+		"price": 6116097,
+		"name": "Valkyrie",
+		"label": "Buckingham",
+		"model": "valkyrie",
+		"category": "helicopters"
+	},
+	"driftvorschlag": {
+		"hash": "driftvorschlag",
+		"price": 70884,
+		"name": "Vorschlaghammer (Drift)",
+		"label": "Declasse",
+		"model": "driftvorschlag",
+		"category": "sedans"
+	},
+	"pony": {
+		"hash": "pony",
+		"price": 61195,
+		"name": "Pony",
+		"label": "Brute",
+		"model": "pony",
+		"category": "vans"
+	},
+	"dune5": {
+		"hash": "dune5",
+		"price": 81376,
+		"name": "Ramp Buggy",
+		"label": "BF",
+		"model": "dune5",
+		"category": "offroad"
+	},
+	"bfinjection": {
+		"hash": "bfinjection",
+		"price": 67551,
+		"name": "Injection",
+		"label": "BF",
+		"model": "bfinjection",
+		"category": "offroad"
+	},
+	"sovereign": {
+		"hash": "sovereign",
+		"price": 23078,
+		"name": "Sovereign",
+		"label": "Western",
+		"model": "sovereign",
+		"category": "motorcycles"
+	},
+	"flatbed": {
+		"hash": "flatbed",
+		"price": 46633,
+		"name": "Flatbed",
+		"label": "MTL",
+		"model": "flatbed",
+		"category": "industrial"
+	},
+	"torero": {
+		"hash": "torero",
+		"price": 78457,
+		"name": "Torero",
+		"label": "Pegassi",
+		"model": "torero",
+		"category": "sportsclassics"
+	},
+	"emperor2": {
+		"hash": "emperor2",
+		"price": 56110,
+		"name": "Emperor (Beater)",
+		"label": "Albany",
+		"model": "emperor2",
+		"category": "sedans"
+	},
+	"gauntlet": {
+		"hash": "gauntlet",
+		"price": 78237,
+		"name": "Gauntlet",
+		"label": "Bravado",
+		"model": "gauntlet",
+		"category": "muscle"
+	},
+	"bati2": {
+		"hash": "bati2",
+		"price": 25838,
+		"name": "Bati 801RR",
+		"label": "Pegassi",
+		"model": "bati2",
+		"category": "motorcycles"
+	},
+	"burrito": {
+		"hash": "burrito",
+		"price": 61195,
+		"name": "Burrito (LSDWP)",
+		"label": "Declasse",
+		"model": "burrito",
+		"category": "vans"
+	},
+	"faggio": {
+		"hash": "faggio",
+		"price": 14728,
+		"name": "Faggio Sport",
+		"label": "Pegassi",
+		"model": "faggio",
+		"category": "motorcycles"
+	},
+	"monroe": {
+		"hash": "monroe",
+		"price": 82544,
+		"name": "Monroe",
+		"label": "Pegassi",
+		"model": "monroe",
+		"category": "sportsclassics"
+	},
+	"mesa": {
+		"hash": "mesa",
+		"price": 57125,
+		"name": "Mesa",
+		"label": "Canis",
+		"model": "mesa",
+		"category": "suvs"
+	},
+	"hermes": {
+		"hash": "hermes",
+		"price": 68776,
+		"name": "Hermes",
+		"label": "Albany",
+		"model": "hermes",
+		"category": "muscle"
+	},
+	"imorgon": {
+		"hash": "imorgon",
+		"price": 76854,
+		"name": "Imorgon",
+		"label": "Överflöd",
+		"model": "imorgon",
+		"category": "sports"
+	},
+	"turismo3": {
+		"hash": "turismo3",
+		"price": 83545,
+		"name": "Turismo Omaggio",
+		"label": "Grotti",
+		"model": "turismo3",
+		"category": "super"
+	},
+	"tvtrailer": {
+		"hash": "tvtrailer",
+		"price": 5668,
+		"name": "Trailer (Fame or Shame)",
+		"label": "",
+		"model": "tvtrailer",
+		"category": "utility"
+	},
+	"duster": {
+		"hash": "duster",
+		"price": 1321065,
+		"name": "Duster",
+		"label": "Western",
+		"model": "duster",
+		"category": "planes"
+	},
+	"champion": {
+		"hash": "champion",
+		"price": 86582,
+		"name": "Champion",
+		"label": "Dewbauchee",
+		"model": "champion",
+		"category": "super"
+	},
+	"miljet": {
+		"hash": "miljet",
+		"price": 1849116,
+		"name": "Miljet",
+		"label": "Buckingham",
+		"model": "miljet",
+		"category": "planes"
+	},
+	"metrotrain": {
+		"hash": "metrotrain",
+		"price": 194680,
+		"name": "Freight Train (Tram)",
+		"label": "",
+		"model": "metrotrain",
+		"category": "trains"
+	},
+	"cognoscenti2": {
+		"hash": "cognoscenti2",
+		"price": 74605,
+		"name": "Cognoscenti (Armored)",
+		"label": "Enus",
+		"model": "cognoscenti2",
+		"category": "sedans"
+	},
+	"squalo": {
+		"hash": "squalo",
+		"price": 362680,
+		"name": "Squalo",
+		"label": "Shitzu",
+		"model": "squalo",
+		"category": "boats"
+	},
+	"nemesis": {
+		"hash": "nemesis",
+		"price": 23612,
+		"name": "Nemesis",
+		"label": "Principe",
+		"model": "nemesis",
+		"category": "motorcycles"
+	},
+	"blazer2": {
+		"hash": "blazer2",
+		"price": 15679,
+		"name": "Blazer Lifeguard",
+		"label": "Nagasaki",
+		"model": "blazer2",
+		"category": "offroad"
+	},
+	"gargoyle": {
+		"hash": "gargoyle",
+		"price": 25195,
+		"name": "Gargoyle",
+		"label": "Western",
+		"model": "gargoyle",
+		"category": "motorcycles"
+	},
+	"sheriff2": {
+		"hash": "sheriff2",
+		"price": 62617,
+		"name": "Sheriff SUV",
+		"label": "Declasse",
+		"model": "sheriff2",
+		"category": "emergency"
+	},
+	"marshall": {
+		"hash": "marshall",
+		"price": 57276,
+		"name": "Marshall",
+		"label": "Cheval",
+		"model": "marshall",
+		"category": "offroad"
+	},
+	"driftcypher": {
+		"hash": "driftcypher",
+		"price": 76163,
+		"name": "Cypher (Drift)",
+		"label": "Übermacht",
+		"model": "driftcypher",
+		"category": "sports"
+	},
+	"kanjosj": {
+		"hash": "kanjosj",
+		"price": 73789,
+		"name": "Kanjo SJ",
+		"label": "Dinka",
+		"model": "kanjosj",
+		"category": "coupes"
+	},
+	"bruiser": {
+		"hash": "bruiser",
+		"price": 63687,
+		"name": "Apocalypse Bruiser",
+		"label": "Benefactor",
+		"model": "bruiser",
+		"category": "offroad"
+	},
+	"omnisegt": {
+		"hash": "omnisegt",
+		"price": 80374,
+		"name": "Omnis e-GT",
+		"label": "Obey",
+		"model": "omnisegt",
+		"category": "sports"
+	},
+	"xa21": {
+		"hash": "xa21",
+		"price": 82892,
+		"name": "XA-21",
+		"label": "Ocelot",
+		"model": "xa21",
+		"category": "super"
+	},
+	"pbus2": {
+		"hash": "pbus2",
+		"price": 38412,
+		"name": "Festival Bus",
+		"label": "",
+		"model": "pbus2",
+		"category": "service"
+	},
+	"seashark3": {
+		"hash": "seashark3",
+		"price": 414680,
+		"name": "Seashark (Yacht)",
+		"label": "Speedophile",
+		"model": "seashark3",
+		"category": "boats"
+	},
+	"mesa3": {
+		"hash": "mesa3",
+		"price": 57125,
+		"name": "Mesa (Merryweather)",
+		"label": "Canis",
+		"model": "mesa3",
+		"category": "offroad"
+	},
+	"cargoplane": {
+		"hash": "cargoplane",
+		"price": 1537948,
+		"name": "Cargo Plane",
+		"label": "",
+		"model": "cargoplane",
+		"category": "planes"
+	},
+	"driftzr350": {
+		"hash": "driftzr350",
+		"price": 75060,
+		"name": "ZR350 (Drift)",
+		"label": "Annis",
+		"model": "driftzr350",
+		"category": "sports"
+	},
+	"stockade": {
+		"hash": "stockade",
+		"price": 56588,
+		"name": "Stockade",
+		"label": "Brute",
+		"model": "stockade",
+		"category": "commercial"
+	},
+	"issi4": {
+		"hash": "issi4",
+		"price": 74235,
+		"name": "Apocalypse Issi",
+		"label": "Weeny",
+		"model": "issi4",
+		"category": "compacts"
+	},
+	"shamal": {
+		"hash": "shamal",
+		"price": 1818934,
+		"name": "Shamal",
+		"label": "Buckingham",
+		"model": "shamal",
+		"category": "planes"
+	},
+	"tribike3": {
+		"hash": "tribike3",
+		"price": 3622,
+		"name": "Tri-Cycles Race Bike",
+		"label": "",
+		"model": "tribike3",
+		"category": "cycles"
+	},
+	"dominator2": {
+		"hash": "dominator2",
+		"price": 81440,
+		"name": "Pisswasser Dominator",
+		"label": "Vapid",
+		"model": "dominator2",
+		"category": "muscle"
+	},
+	"avenger3": {
+		"hash": "avenger3",
+		"price": 1953425,
+		"name": "Avenger (Upgraded)",
+		"label": "Mammoth",
+		"model": "avenger3",
+		"category": "planes"
+	},
+	"bobcatxl": {
+		"hash": "bobcatxl",
+		"price": 58720,
+		"name": "Bobcat XL Open",
+		"label": "Vapid",
+		"model": "bobcatxl",
+		"category": "vans"
+	},
+	"comet2": {
+		"hash": "comet2",
+		"price": 83289,
+		"name": "Comet",
+		"label": "Pfister",
+		"model": "comet2",
+		"category": "sports"
+	},
+	"bombushka": {
+		"hash": "bombushka",
+		"price": 788207,
+		"name": "RM-10 Bombushka",
+		"label": "",
+		"model": "bombushka",
+		"category": "planes"
+	},
+	"jester4": {
+		"hash": "jester4",
+		"price": 79879,
+		"name": "Jester RR",
+		"label": "Dinka",
+		"model": "jester4",
+		"category": "sports"
+	},
+	"tractor": {
+		"hash": "tractor",
+		"price": 22677,
+		"name": "Tractor",
+		"label": "",
+		"model": "tractor",
+		"category": "utility"
+	},
+	"vestra": {
+		"hash": "vestra",
+		"price": 1982877,
+		"name": "Vestra",
+		"label": "Buckingham",
+		"model": "vestra",
+		"category": "planes"
+	},
+	"virtue": {
+		"hash": "virtue",
+		"price": 76383,
+		"name": "Virtue",
+		"label": "Ocelot",
+		"model": "virtue",
+		"category": "super"
+	},
+	"issi8": {
+		"hash": "issi8",
+		"price": 79711,
+		"name": "Issi Rally",
+		"label": "Weeny",
+		"model": "issi8",
+		"category": "suvs"
+	},
+	"starling": {
+		"hash": "starling",
+		"price": 5890500,
+		"name": "LF-22 Starling",
+		"label": "",
+		"model": "starling",
+		"category": "planes"
+	},
+	"imperator": {
+		"hash": "imperator",
+		"price": 80296,
+		"name": "Apocalypse Imperator",
+		"label": "Vapid",
+		"model": "imperator",
+		"category": "muscle"
+	},
+	"dukes": {
+		"hash": "dukes",
+		"price": 79383,
+		"name": "Dukes",
+		"label": "Imponte",
+		"model": "dukes",
+		"category": "muscle"
+	},
+	"gt500": {
+		"hash": "gt500",
+		"price": 76158,
+		"name": "GT500",
+		"label": "Grotti",
+		"model": "gt500",
+		"category": "sportsclassics"
+	},
+	"tampa2": {
+		"hash": "tampa2",
+		"price": 75751,
+		"name": "Drift Tampa",
+		"label": "Declasse",
+		"model": "tampa2",
+		"category": "sports"
+	},
+	"kosatka": {
+		"hash": "kosatka",
+		"price": 624016,
+		"name": "Kosatka",
+		"label": "RUNE",
+		"model": "kosatka",
+		"category": "boats"
+	},
+	"sentinel2": {
+		"hash": "sentinel2",
+		"price": 75585,
+		"name": " Sentinel XS",
+		"label": "Übermacht",
+		"model": "sentinel2",
+		"category": "coupes"
+	},
+	"sheava": {
+		"hash": "sheava",
+		"price": 81139,
+		"name": "ETR1",
+		"label": "Emperor",
+		"model": "sheava",
+		"category": "super"
+	},
+	"yosemite1500": {
+		"hash": "yosemite1500",
+		"price": 66896,
+		"name": "Yosemite 1500",
+		"label": "Declasse",
+		"model": "yosemite1500",
+		"category": "offroad"
+	},
+	"hakuchou2": {
+		"hash": "hakuchou2",
+		"price": 27374,
+		"name": "Hakuchou Drag",
+		"label": "Shitzu",
+		"model": "hakuchou2",
+		"category": "motorcycles"
+	},
+	"trailerlarge": {
+		"hash": "trailerlarge",
+		"price": 5668,
+		"name": "Mobile Operations Center",
+		"label": "",
+		"model": "trailerlarge",
+		"category": "utility"
+	},
+	"phantom": {
+		"hash": "phantom",
+		"price": 56656,
+		"name": "Phantom",
+		"label": "JoBuilt",
+		"model": "phantom",
+		"category": "commercial"
+	},
+	"elegy2": {
+		"hash": "elegy2",
+		"price": 80339,
+		"name": "Elegy RH8",
+		"label": "Annis",
+		"model": "elegy2",
+		"category": "sports"
+	},
+	"akuma": {
+		"hash": "akuma",
+		"price": 25356,
+		"name": "Akuma",
+		"label": "Dinka",
+		"model": "akuma",
+		"category": "motorcycles"
+	},
+	"cargobob": {
+		"hash": "cargobob",
+		"price": 5616986,
+		"name": "Cargobob",
+		"label": "Western",
+		"model": "cargobob",
+		"category": "helicopters"
+	},
+	"technical3": {
+		"hash": "technical3",
+		"price": 63854,
+		"name": "Technical Custom",
+		"label": "Karin",
+		"model": "technical3",
+		"category": "offroad"
+	},
+	"buffalo": {
+		"hash": "buffalo",
+		"price": 75156,
+		"name": "Buffalo",
+		"label": "Bravado",
+		"model": "buffalo",
+		"category": "sports"
+	},
+	"firetruk": {
+		"hash": "firetruk",
+		"price": 64793,
+		"name": "Fire Truck",
+		"label": "MTL",
+		"model": "firetruk",
+		"category": "emergency"
+	},
+	"krieger": {
+		"hash": "krieger",
+		"price": 87715,
+		"name": "Krieger",
+		"label": "Benefactor",
+		"model": "krieger",
+		"category": "super"
+	},
+	"insurgent2": {
+		"hash": "insurgent2",
+		"price": 59045,
+		"name": "Insurgent",
+		"label": "HVY",
+		"model": "insurgent2",
+		"category": "offroad"
+	},
+	"towtruck3": {
+		"hash": "towtruck3",
+		"price": 62901,
+		"name": "Tow Truck (Beater)",
+		"label": "",
+		"model": "towtruck3",
+		"category": "utility"
+	},
+	"rogue": {
+		"hash": "rogue",
+		"price": 2070400,
+		"name": "Rogue",
+		"label": "Western",
+		"model": "rogue",
+		"category": "planes"
+	},
+	"coquette2": {
+		"hash": "coquette2",
+		"price": 81755,
+		"name": "Coquette Classic",
+		"label": "Invetero",
+		"model": "coquette2",
+		"category": "sportsclassics"
+	},
+	"sheriff": {
+		"hash": "sheriff",
+		"price": 71186,
+		"name": "Sheriff Cruiser",
+		"label": "",
+		"model": "sheriff",
+		"category": "emergency"
+	},
+	"xls": {
+		"hash": "xls",
+		"price": 72768,
+		"name": "XLS",
+		"label": "Benefactor",
+		"model": "xls",
+		"category": "suvs"
+	},
+	"manchez3": {
+		"hash": "manchez3",
+		"price": 21632,
+		"name": "Manchez Scout C",
+		"label": "Maibatsu",
+		"model": "manchez3",
+		"category": "motorcycles"
+	},
+	"fixter": {
+		"hash": "fixter",
+		"price": 2835,
+		"name": "Fixter",
+		"label": "",
+		"model": "fixter",
+		"category": "cycles"
+	},
+	"sm722": {
+		"hash": "sm722",
+		"price": 80260,
+		"name": "SM722",
+		"label": "Benefactor",
+		"model": "sm722",
+		"category": "sports"
+	},
+	"blista2": {
+		"hash": "blista2",
+		"price": 69291,
+		"name": "Blista Compact",
+		"label": "Dinka",
+		"model": "blista2",
+		"category": "sports"
+	},
+	"mule4": {
+		"hash": "mule4",
+		"price": 47273,
+		"name": "Mule Custom",
+		"label": "Maibatsu",
+		"model": "mule4",
+		"category": "commercial"
+	},
+	"dominator3": {
+		"hash": "dominator3",
+		"price": 77862,
+		"name": "Dominator GTX",
+		"label": "Vapid",
+		"model": "dominator3",
+		"category": "muscle"
+	},
+	"vigero3": {
+		"hash": "vigero3",
+		"price": 81866,
+		"name": "Vigero ZX Convertible",
+		"label": "Declasse",
+		"model": "vigero3",
+		"category": "muscle"
+	},
+	"tyrus": {
+		"hash": "tyrus",
+		"price": 84350,
+		"name": "Tyrus",
+		"label": "Progen",
+		"model": "tyrus",
+		"category": "super"
+	},
+	"caddy2": {
+		"hash": "caddy2",
+		"price": 36554,
+		"name": "Caddy",
+		"label": "Nagasaki",
+		"model": "caddy2",
+		"category": "utility"
+	},
+	"trflat": {
+		"hash": "trflat",
+		"price": 5668,
+		"name": "Trailer (Flatbed)",
+		"label": "",
+		"model": "trflat",
+		"category": "utility"
+	},
+	"openwheel1": {
+		"hash": "openwheel1",
+		"price": 106997,
+		"name": "BR8",
+		"label": "Benefactor",
+		"model": "openwheel1",
+		"category": "openwheel"
+	},
+	"asterope2": {
+		"hash": "asterope2",
+		"price": 71306,
+		"name": "Asterope GZ",
+		"label": "Karin",
+		"model": "asterope2",
+		"category": "sedans"
+	},
+	"cargobob4": {
+		"hash": "cargobob4",
+		"price": 5616986,
+		"name": "Cargobob (Drop Zone)",
+		"label": "Western",
+		"model": "cargobob4",
+		"category": "helicopters"
+	},
+	"dinghy3": {
+		"hash": "dinghy3",
+		"price": 446680,
+		"name": "Dinghy (Heist)",
+		"label": "Nagasaki",
+		"model": "dinghy3",
+		"category": "boats"
+	},
+	"furoregt": {
+		"hash": "furoregt",
+		"price": 84346,
+		"name": "Furore GT",
+		"label": "Lampadati",
+		"model": "furoregt",
+		"category": "sports"
+	},
+	"prototipo": {
+		"hash": "prototipo",
+		"price": 88458,
+		"name": "X80 Proto",
+		"label": "Grotti",
+		"model": "prototipo",
+		"category": "super"
+	},
+	"speedo": {
+		"hash": "speedo",
+		"price": 66002,
+		"name": "Speedo",
+		"label": "Vapid",
+		"model": "speedo",
+		"category": "vans"
+	},
+	"superd": {
+		"hash": "superd",
+		"price": 74712,
+		"name": "Super Diamond",
+		"label": "Enus",
+		"model": "superd",
+		"category": "sedans"
+	},
+	"dominator9": {
+		"hash": "dominator9",
+		"price": 82702,
+		"name": "Dominator GT",
+		"label": "Vapid",
+		"model": "dominator9",
+		"category": "muscle"
+	},
+	"corsita": {
+		"hash": "corsita",
+		"price": 87616,
+		"name": "Corsita",
+		"label": "Lampadati",
+		"model": "corsita",
+		"category": "sports"
+	},
+	"hellion": {
+		"hash": "hellion",
+		"price": 66525,
+		"name": "Hellion",
+		"label": "Annis",
+		"model": "hellion",
+		"category": "offroad"
+	},
+	"schafter6": {
+		"hash": "schafter6",
+		"price": 62476,
+		"name": "Schafter LWB (Armored)",
+		"label": "Benefactor",
+		"model": "schafter6",
+		"category": "sedans"
+	},
+	"nokota": {
+		"hash": "nokota",
+		"price": 2079976,
+		"name": "P-45 Nokota",
+		"label": "",
+		"model": "nokota",
+		"category": "planes"
+	},
+	"docktug": {
+		"hash": "docktug",
+		"price": 41473,
+		"name": "Docktug",
+		"label": "HVY",
+		"model": "docktug",
+		"category": "utility"
+	},
+	"dune3": {
+		"hash": "dune3",
+		"price": 64617,
+		"name": "Dune FAV",
+		"label": "BF",
+		"model": "dune3",
+		"category": "offroad"
+	},
+	"l35": {
+		"hash": "l35",
+		"price": 64429,
+		"name": "Walton L35",
+		"label": "Declasse",
+		"model": "l35",
+		"category": "offroad"
+	},
+	"tribike2": {
+		"hash": "tribike2",
+		"price": 3622,
+		"name": "Endurex Race Bike",
+		"label": "",
+		"model": "tribike2",
+		"category": "cycles"
+	},
+	"zr3803": {
+		"hash": "zr3803",
+		"price": 83632,
+		"name": "Nightmare ZR380",
+		"label": "Annis",
+		"model": "zr3803",
+		"category": "sports"
+	},
+	"forklift": {
+		"hash": "forklift",
+		"price": 17664,
+		"name": "Forklift",
+		"label": "HVY",
+		"model": "forklift",
+		"category": "utility"
+	},
+	"volatus": {
+		"hash": "volatus",
+		"price": 6589212,
+		"name": "Volatus",
+		"label": "Buckingham",
+		"model": "volatus",
+		"category": "helicopters"
+	},
+	"dubsta": {
+		"hash": "dubsta",
+		"price": 62617,
+		"name": "Dubsta",
+		"label": "Benefactor",
+		"model": "dubsta",
+		"category": "suvs"
+	},
+	"ninef2": {
+		"hash": "ninef2",
+		"price": 81139,
+		"name": "9F Cabrio",
+		"label": "Obey",
+		"model": "ninef2",
+		"category": "sports"
+	},
+	"faction2": {
+		"hash": "faction2",
+		"price": 77450,
+		"name": "Faction Rider",
+		"label": "Willard",
+		"model": "faction2",
+		"category": "muscle"
+	},
+	"seashark": {
+		"hash": "seashark",
+		"price": 414680,
+		"name": "Seashark",
+		"label": "Speedophile",
+		"model": "seashark",
+		"category": "boats"
+	},
+	"police4": {
+		"hash": "police4",
+		"price": 71053,
+		"name": "Unmarked Cruiser",
+		"label": "Vapid",
+		"model": "police4",
+		"category": "emergency"
+	},
+	"burrito3": {
+		"hash": "burrito3",
+		"price": 61195,
+		"name": "Burrito",
+		"label": "Declasse",
+		"model": "burrito3",
+		"category": "vans"
+	},
+	"stromberg": {
+		"hash": "stromberg",
+		"price": 76526,
+		"name": "Stromberg",
+		"label": "Ocelot",
+		"model": "stromberg",
+		"category": "sportsclassics"
+	},
+	"journey2": {
+		"hash": "journey2",
+		"price": 52886,
+		"name": "Journey II",
+		"label": "Zirconium",
+		"model": "journey2",
+		"category": "vans"
+	},
+	"formula2": {
+		"hash": "formula2",
+		"price": 106571,
+		"name": "R88",
+		"label": "Ocelot",
+		"model": "formula2",
+		"category": "openwheel"
+	},
+	"freightcar": {
+		"hash": "freightcar",
+		"price": 194680,
+		"name": "Freight Train (Container)",
+		"label": "",
+		"model": "freightcar",
+		"category": "trains"
+	},
+	"previon": {
+		"hash": "previon",
+		"price": 78200,
+		"name": "Previon",
+		"label": "Karin",
+		"model": "previon",
+		"category": "coupes"
+	},
+	"coquette": {
+		"hash": "coquette",
+		"price": 83674,
+		"name": "Coquette",
+		"label": "Invetero",
+		"model": "coquette",
+		"category": "sports"
+	},
+	"bmx": {
+		"hash": "bmx",
+		"price": 2735,
+		"name": "BMX",
+		"label": "",
+		"model": "bmx",
+		"category": "cycles"
+	},
+	"sentinel4": {
+		"hash": "sentinel4",
+		"price": 78990,
+		"name": "Sentinel Classic Widebody",
+		"label": "Übermacht",
+		"model": "sentinel4",
+		"category": "sports"
+	},
+	"huntley": {
+		"hash": "huntley",
+		"price": 74869,
+		"name": "Huntley S",
+		"label": "Enus",
+		"model": "huntley",
+		"category": "suvs"
+	},
+	"pranger": {
+		"hash": "pranger",
+		"price": 62617,
+		"name": "Park Ranger",
+		"label": "Declasse",
+		"model": "pranger",
+		"category": "emergency"
+	},
+	"maverick": {
+		"hash": "maverick",
+		"price": 6031333,
+		"name": "Maverick",
+		"label": "Western",
+		"model": "maverick",
+		"category": "helicopters"
+	},
+	"police2": {
+		"hash": "police2",
+		"price": 76794,
+		"name": "Police Cruiser",
+		"label": "Buffalo",
+		"model": "police2",
+		"category": "emergency"
+	},
+	"vorschlaghammer": {
+		"hash": "vorschlaghammer",
+		"price": 25612,
+		"name": "Vorschlaghammer",
+		"label": "Benefactor",
+		"model": "vorschlaghammer",
+		"category": "sedans"
+	},
+	"tropic2": {
+		"hash": "tropic2",
+		"price": 390680,
+		"name": "Tropic (Yacht)",
+		"label": "Shitzu",
+		"model": "tropic2",
+		"category": "boats"
+	},
+	"bestiagts": {
+		"hash": "bestiagts",
+		"price": 79703,
+		"name": "Bestia GTS",
+		"label": "Grotti",
+		"model": "bestiagts",
+		"category": "sports"
+	},
+	"banshee2": {
+		"hash": "banshee2",
+		"price": 74887,
+		"name": "Banshee 900R",
+		"label": "Bravado",
+		"model": "banshee2",
+		"category": "super"
+	},
+	"trailerlogs": {
+		"hash": "trailerlogs",
+		"price": 5748,
+		"name": "Trailer (Logs)",
+		"label": "",
+		"model": "trailerlogs",
+		"category": "utility"
+	},
+	"tanker2": {
+		"hash": "tanker2",
+		"price": 5748,
+		"name": "Tanker Trailer",
+		"label": "",
+		"model": "tanker2",
+		"category": "utility"
+	},
+	"polimpaler6": {
+		"hash": "polimpaler6",
+		"price": 61195,
+		"name": "Impaler LX Cruiser",
+		"label": "Declasse",
+		"model": "polimpaler6",
+		"category": "emergency"
+	},
+	"cargobob2": {
+		"hash": "cargobob2",
+		"price": 5616986,
+		"name": "Cargobob (Jetsam)",
+		"label": "Western",
+		"model": "cargobob2",
+		"category": "helicopters"
+	},
+	"avisa": {
+		"hash": "avisa",
+		"price": 804616,
+		"name": "Avisa",
+		"label": "Kraken",
+		"model": "avisa",
+		"category": "boats"
+	},
+	"furia": {
+		"hash": "furia",
+		"price": 83110,
+		"name": "Furia",
+		"label": "Grotti",
+		"model": "furia",
+		"category": "super"
+	},
+	"rapidgt3": {
+		"hash": "rapidgt3",
+		"price": 77766,
+		"name": "Rapid GT Classic",
+		"label": "Dewbauchee",
+		"model": "rapidgt3",
+		"category": "sportsclassics"
+	},
+	"utillitruck3": {
+		"hash": "utillitruck3",
+		"price": 50131,
+		"name": "Utility Truck (Van)",
+		"label": "Vapid",
+		"model": "utillitruck3",
+		"category": "utility"
+	},
+	"velum": {
+		"hash": "velum",
+		"price": 1439638,
+		"name": "Velum",
+		"label": "JoBuilt",
+		"model": "velum",
+		"category": "planes"
+	},
+	"comet6": {
+		"hash": "comet6",
+		"price": 83378,
+		"name": "Comet S2",
+		"label": "Pfister",
+		"model": "comet6",
+		"category": "sports"
+	},
+	"trash2": {
+		"hash": "trash2",
+		"price": 59939,
+		"name": "Trashmaster (Heist)",
+		"label": "",
+		"model": "trash2",
+		"category": "service"
+	},
+	"buffalo4": {
+		"hash": "buffalo4",
+		"price": 80516,
+		"name": "Buffalo STX",
+		"label": "Bravado",
+		"model": "buffalo4",
+		"category": "muscle"
+	},
+	"freightcont2": {
+		"hash": "freightcont2",
+		"price": 194680,
+		"name": "Freight Train (Lando Container)",
+		"label": "",
+		"model": "freightcont2",
+		"category": "trains"
+	},
+	"technical": {
+		"hash": "technical",
+		"price": 63854,
+		"name": "Technical",
+		"label": "Karin",
+		"model": "technical",
+		"category": "offroad"
+	},
+	"driftnebula": {
+		"hash": "driftnebula",
+		"price": 74933,
+		"name": "Nebula Turbo (Drift)",
+		"label": "Vulcar",
+		"model": "driftnebula",
+		"category": "sportsclassics"
+	},
+	"diablous": {
+		"hash": "diablous",
+		"price": 24745,
+		"name": "Diablous",
+		"label": "Principe",
+		"model": "diablous",
+		"category": "motorcycles"
+	},
+	"sultan": {
+		"hash": "sultan",
+		"price": 74392,
+		"name": "Sultan",
+		"label": "Karin",
+		"model": "sultan",
+		"category": "sports"
+	},
+	"tractor3": {
+		"hash": "tractor3",
+		"price": 24703,
+		"name": "Fieldmaster (Snow)",
+		"label": "Stanley",
+		"model": "tractor3",
+		"category": "utility"
+	},
+	"nebula": {
+		"hash": "nebula",
+		"price": 62877,
+		"name": "Nebula Turbo",
+		"label": "Vulcar",
+		"model": "nebula",
+		"category": "sportsclassics"
+	},
+	"nightblade": {
+		"hash": "nightblade",
+		"price": 24551,
+		"name": "Nightblade",
+		"label": "Western",
+		"model": "nightblade",
+		"category": "motorcycles"
+	},
+	"sugoi": {
+		"hash": "sugoi",
+		"price": 75269,
+		"name": "Sugoi",
+		"label": "Dinka",
+		"model": "sugoi",
+		"category": "sports"
+	},
+	"brutus": {
+		"hash": "brutus",
+		"price": 70122,
+		"name": "Apocalypse Brutus",
+		"label": "Declasse",
+		"model": "brutus",
+		"category": "offroad"
+	},
+	"tornado4": {
+		"hash": "tornado4",
+		"price": 60635,
+		"name": "Tornado (Mariachi)",
+		"label": "Declasse",
+		"model": "tornado4",
+		"category": "sportsclassics"
+	},
+	"bruiser2": {
+		"hash": "bruiser2",
+		"price": 63687,
+		"name": "Future Shock Bruiser",
+		"label": "Benefactor",
+		"model": "bruiser2",
+		"category": "offroad"
+	},
+	"glendale": {
+		"hash": "glendale",
+		"price": 65948,
+		"name": "Glendale",
+		"label": "Benefactor",
+		"model": "glendale",
+		"category": "sedans"
+	},
+	"cargobob3": {
+		"hash": "cargobob3",
+		"price": 5616986,
+		"name": "Cargobob (Trevor Philips Enterprises)",
+		"label": "Western",
+		"model": "cargobob3",
+		"category": "helicopters"
+	},
+	"crusader": {
+		"hash": "crusader",
+		"price": 59206,
+		"name": "Crusader",
+		"label": "Canis",
+		"model": "crusader",
+		"category": "military"
+	},
+	"s80": {
+		"hash": "s80",
+		"price": 83208,
+		"name": "S80RR",
+		"label": "Annis",
+		"model": "s80",
+		"category": "super"
+	},
+	"vagner": {
+		"hash": "vagner",
+		"price": 87808,
+		"name": "Vagner",
+		"label": "Dewbauchee",
+		"model": "vagner",
+		"category": "super"
+	},
+	"oracle2": {
+		"hash": "oracle2",
+		"price": 76907,
+		"name": "Oracle",
+		"label": "Übermacht",
+		"model": "oracle2",
+		"category": "coupes"
+	},
+	"handler": {
+		"hash": "handler",
+		"price": 14549,
+		"name": "Dock Handler",
+		"label": "HVY",
+		"model": "handler",
+		"category": "industrial"
+	},
+	"speeder2": {
+		"hash": "speeder2",
+		"price": 462680,
+		"name": "Speeder",
+		"label": "Pegassi",
+		"model": "speeder2",
+		"category": "boats"
+	},
+	"vstr": {
+		"hash": "vstr",
+		"price": 79649,
+		"name": "V-STR",
+		"label": "Albany",
+		"model": "vstr",
+		"category": "sports"
+	},
+	"italigtb": {
+		"hash": "italigtb",
+		"price": 86900,
+		"name": "Itali GTB",
+		"label": "Progen",
+		"model": "italigtb",
+		"category": "super"
+	},
+	"vindicator": {
+		"hash": "vindicator",
+		"price": 31055,
+		"name": "Vindicator",
+		"label": "Dinka",
+		"model": "vindicator",
+		"category": "motorcycles"
+	},
+	"mower": {
+		"hash": "mower",
+		"price": 12234,
+		"name": "Lawn Mower",
+		"label": "",
+		"model": "mower",
+		"category": "utility"
+	},
+	"primo": {
+		"hash": "primo",
+		"price": 64174,
+		"name": "Primo",
+		"label": "Albany",
+		"model": "primo",
+		"category": "sedans"
+	},
+	"diablous2": {
+		"hash": "diablous2",
+		"price": 24901,
+		"name": "Diablous Custom",
+		"label": "Principe",
+		"model": "diablous2",
+		"category": "motorcycles"
+	},
+	"moonbeam2": {
+		"hash": "moonbeam2",
+		"price": 68586,
+		"name": "Moonbeam Custom",
+		"label": "Declasse",
+		"model": "moonbeam2",
+		"category": "muscle"
+	},
+	"omnis": {
+		"hash": "omnis",
+		"price": 73163,
+		"name": "Omnis",
+		"label": "Obey",
+		"model": "omnis",
+		"category": "sports"
+	},
+	"warrener2": {
+		"hash": "warrener2",
+		"price": 67374,
+		"name": "Warrener HKR",
+		"label": "Vulcar",
+		"model": "warrener2",
+		"category": "sedans"
+	}
+}

@@ -1,0 +1,2520 @@
+[
+  {
+    "settings": {
+      "access": {
+        "to": "23:59",
+        "password": "",
+        "keycardItem": "military_id",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "capacity": 0,
+        "keycardEnabled": true,
+        "eventOnly": false,
+        "scheduleEnabled": false,
+        "from": "00:00"
+      },
+      "groups": {
+        "incomePerHour": 0,
+        "notifyColor": "#ff4e4e",
+        "accessMode": "whitelist",
+        "territoryEnabled": false,
+        "enemies": [],
+        "allies": [],
+        "notifyOnEnter": true,
+        "groups": [
+          "police"
+        ],
+        "rules": [],
+        "territoryOwner": "",
+        "captureTime": 10,
+        "capturable": false
+      },
+      "weather": {
+        "sync": "everyone",
+        "freezeTime": false,
+        "hour": 12,
+        "windDirection": 0,
+        "blendTime": 15,
+        "enabled": true,
+        "cycleEnabled": false,
+        "snowOnGround": false,
+        "windSpeed": 0,
+        "type": "EXTRASUNNY",
+        "cycle": []
+      },
+      "npc": {
+        "aggression": "Neutral",
+        "corpseCleanup": 60,
+        "spawns": [],
+        "maxWantedLevel": 5,
+        "policeDispatch": true,
+        "pedDensity": 0,
+        "scenarioPeds": true,
+        "npcWeapons": true
+      },
+      "gameplay": {
+        "oxygenDrain": false,
+        "speedMultiplier": 1,
+        "staminaDrain": false,
+        "drunkEffect": false,
+        "dotType": "Radiation",
+        "healHps": 5,
+        "healEnabled": false,
+        "gravity": 1,
+        "dotEnabled": false,
+        "dotDps": 5,
+        "safeZone": false
+      },
+      "economy": {
+        "tollEnabled": false,
+        "harvestResource": "None",
+        "tollAmount": 100,
+        "harvestRate": 1,
+        "rentEnabled": false,
+        "rentAmount": 500,
+        "robberyEnabled": false
+      },
+      "allow": {
+        "voice": true,
+        "bypassGroups": [],
+        "speedLimit": 80,
+        "speedLimitEnabled": false,
+        "weaponUse": true,
+        "inventory": true,
+        "itemUse": true,
+        "itemDrop": true,
+        "phone": true,
+        "vehicleUse": true,
+        "sprint": true,
+        "jump": true
+      },
+      "blip": {
+        "color": 2,
+        "enabled": true,
+        "sprite": 1,
+        "scale": 1,
+        "label": "1",
+        "minimapHighlight": true,
+        "showArea": true
+      },
+      "animals": {
+        "enabled": false,
+        "density": 50,
+        "flock": false,
+        "species": [],
+        "nightVariants": false,
+        "behavior": "Neutral"
+      },
+      "triggers": {
+        "onVehicleEnter": {
+          "type": "client",
+          "event": ""
+        },
+        "webhook": "",
+        "onVehicleExit": {
+          "type": "client",
+          "event": ""
+        },
+        "onExit": {
+          "type": "client",
+          "event": ""
+        },
+        "onEnter": {
+          "type": "server",
+          "event": "aty_zones:militaryAlert"
+        },
+        "enterMessage": "Restricted military airspace — clearance required",
+        "once": false,
+        "requiredItem": "",
+        "onWeaponFire": {
+          "type": "server",
+          "event": ""
+        },
+        "onDeath": {
+          "type": "server",
+          "event": ""
+        },
+        "exitMessage": "",
+        "onInside": {
+          "event": "",
+          "type": "client",
+          "interval": 5
+        },
+        "chainZone": "",
+        "cooldown": 0,
+        "requiredJob": ""
+      },
+      "visual": {
+        "particles": "None",
+        "timecycle": "None",
+        "soundVolume": 50,
+        "ambientSound": "None",
+        "particleIntensity": 50,
+        "postFx": "None",
+        "fogColor": "#ffffff",
+        "enterEffect": "None",
+        "fogDensity": 0
+      },
+      "traffic": {
+        "maxSpeed": 0,
+        "density": 0,
+        "emergencyServices": true,
+        "drivingStyle": "Normal",
+        "emptyRoads": true,
+        "blockedClasses": [],
+        "parkedDensity": 100,
+        "bypassGroups": []
+      },
+      "pvp": {
+        "holsterOnEnter": false,
+        "weaponPolicy": "all",
+        "enabled": true,
+        "friendlyFire": false,
+        "headshots": true,
+        "damageMultiplier": 1,
+        "weapons": [],
+        "bypassGroups": []
+      }
+    },
+    "category": "General",
+    "active": true,
+    "description": "",
+    "createdAt": 1784223233835,
+    "visible": true,
+    "zoneId": "aty_j5mqpu",
+    "priority": 1,
+    "id": "zone_v00muy",
+    "color": "#ff4e4e",
+    "preview": "none",
+    "maxZ": 200,
+    "minZ": -50,
+    "shape": {
+      "type": "polygon",
+      "points": [
+        {
+          "y": 3264.634146341464,
+          "x": -1637.3069498069497
+        },
+        {
+          "y": 3456.707317073171,
+          "x": -1929.8986486486483
+        },
+        {
+          "y": 3386.585365853659,
+          "x": -2047.53861003861
+        },
+        {
+          "y": 3438.414634146342,
+          "x": -2116.916023166023
+        },
+        {
+          "y": 3420.121951219513,
+          "x": -2243.605212355212
+        },
+        {
+          "y": 3478.048780487806,
+          "x": -2343.1467181467183
+        },
+        {
+          "y": 3356.09756097561,
+          "x": -2539.213320463321
+        },
+        {
+          "y": 3420.121951219513,
+          "x": -2650.820463320463
+        },
+        {
+          "y": 3401.8292682926835,
+          "x": -2738.2963320463323
+        },
+        {
+          "y": 3444.512195121952,
+          "x": -2840.854247104247
+        },
+        {
+          "y": 3331.707317073171,
+          "x": -2898.166023166023
+        },
+        {
+          "y": 3270.7317073170734,
+          "x": -2795.6081081081084
+        },
+        {
+          "y": 3191.463414634147,
+          "x": -2759.411196911197
+        },
+        {
+          "y": 3081.707317073171,
+          "x": -2536.196911196911
+        },
+        {
+          "y": 2917.073170731708,
+          "x": -2506.032818532819
+        },
+        {
+          "y": 2883.536585365854,
+          "x": -2436.6554054054054
+        },
+        {
+          "y": 2959.756097560976,
+          "x": -2343.1467181467183
+        },
+        {
+          "y": 2837.804878048781,
+          "x": -2150.096525096525
+        },
+        {
+          "y": 2804.268292682927,
+          "x": -2011.3416988416989
+        },
+        {
+          "y": 2749.39024390244,
+          "x": -1812.2586872586871
+        },
+        {
+          "y": 3029.8780487804884,
+          "x": -1664.4546332046332
+        },
+        {
+          "y": 3164.024390243903,
+          "x": -1679.5366795366797
+        }
+      ]
+    },
+    "label": "Fort Zancudo — Military"
+  },
+  {
+    "settings": {
+      "access": {
+        "to": "23:59",
+        "password": "1234",
+        "keycardItem": "",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "capacity": 0,
+        "keycardEnabled": true,
+        "from": "00:00",
+        "scheduleEnabled": false,
+        "eventOnly": false
+      },
+      "groups": {
+        "incomePerHour": 0,
+        "groups": [],
+        "accessMode": "everyone",
+        "territoryEnabled": false,
+        "enemies": [],
+        "capturable": false,
+        "notifyColor": "#69ffec",
+        "captureTime": 10,
+        "rules": [],
+        "territoryOwner": "",
+        "allies": [],
+        "notifyOnEnter": false
+      },
+      "visual": {
+        "particles": "None",
+        "timecycle": "None",
+        "soundVolume": 50,
+        "ambientSound": "None",
+        "particleIntensity": 50,
+        "postFx": "None",
+        "fogColor": "#ffffff",
+        "enterEffect": "Fade",
+        "fogDensity": 0
+      },
+      "npc": {
+        "aggression": "Neutral",
+        "corpseCleanup": 60,
+        "spawns": [],
+        "maxWantedLevel": 5,
+        "pedDensity": 100,
+        "policeDispatch": true,
+        "scenarioPeds": true,
+        "npcWeapons": true
+      },
+      "animals": {
+        "enabled": false,
+        "density": 50,
+        "flock": false,
+        "species": [],
+        "behavior": "Neutral",
+        "nightVariants": false
+      },
+      "economy": {
+        "tollEnabled": false,
+        "tollAmount": 100,
+        "harvestResource": "None",
+        "harvestRate": 1,
+        "rentEnabled": false,
+        "rentAmount": 500,
+        "robberyEnabled": false
+      },
+      "allow": {
+        "voice": true,
+        "bypassGroups": [],
+        "speedLimit": 80,
+        "speedLimitEnabled": false,
+        "inventory": true,
+        "weaponUse": true,
+        "itemUse": true,
+        "itemDrop": true,
+        "phone": true,
+        "vehicleUse": true,
+        "sprint": true,
+        "jump": true
+      },
+      "triggers": {
+        "webhook": "",
+        "enterMessage": "",
+        "onEnter": {
+          "type": "client",
+          "event": "aty_zones:labEntered"
+        },
+        "once": false,
+        "requiredItem": "",
+        "onInside": {
+          "event": "aty_zones:labGasTick",
+          "type": "server",
+          "interval": 10
+        },
+        "onExit": {
+          "type": "client",
+          "event": ""
+        },
+        "exitMessage": "",
+        "requiredJob": "",
+        "cooldown": 0,
+        "chainZone": ""
+      },
+      "blip": {
+        "showArea": true,
+        "minimapHighlight": true,
+        "color": 2,
+        "enabled": true,
+        "label": "1",
+        "scale": 1,
+        "sprite": 1
+      },
+      "gameplay": {
+        "oxygenDrain": false,
+        "gravity": 1,
+        "staminaDrain": false,
+        "drunkEffect": false,
+        "dotType": "Radiation",
+        "healHps": 5,
+        "healEnabled": false,
+        "speedMultiplier": 1,
+        "dotEnabled": true,
+        "dotDps": 2,
+        "safeZone": false
+      },
+      "weather": {
+        "cycle": [],
+        "freezeTime": false,
+        "hour": 12,
+        "windDirection": 0,
+        "blendTime": 15,
+        "enabled": false,
+        "cycleEnabled": false,
+        "sync": "everyone",
+        "windSpeed": 0,
+        "type": "EXTRASUNNY",
+        "snowOnGround": false
+      },
+      "traffic": {
+        "maxSpeed": 0,
+        "density": 100,
+        "bypassGroups": [],
+        "drivingStyle": "Normal",
+        "blockedClasses": [],
+        "emptyRoads": false,
+        "parkedDensity": 100,
+        "emergencyServices": true
+      },
+      "pvp": {
+        "enabled": false,
+        "weaponPolicy": "all",
+        "bypassGroups": [],
+        "friendlyFire": false,
+        "headshots": true,
+        "damageMultiplier": 1,
+        "weapons": [],
+        "holsterOnEnter": false
+      }
+    },
+    "id": "zone_n9ooeq",
+    "priority": 1,
+    "active": true,
+    "createdAt": 1784226415787,
+    "description": "",
+    "zoneId": "aty_tewwmg",
+    "category": "General",
+    "minZ": -50,
+    "color": "#69ffec",
+    "preview": "none",
+    "maxZ": 200,
+    "visible": true,
+    "shape": {
+      "w": 177.21404440154447,
+      "x": 3451.6129091820108,
+      "h": 56.40243902439033,
+      "y": 3715.245276896259,
+      "type": "box"
+    },
+    "label": "Humane Labs"
+  },
+  {
+    "settings": {
+      "access": {
+        "to": "23:59",
+        "password": "",
+        "keycardItem": "",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "capacity": 0,
+        "keycardEnabled": false,
+        "from": "00:00",
+        "scheduleEnabled": false,
+        "eventOnly": false
+      },
+      "groups": {
+        "incomePerHour": 500,
+        "groups": [],
+        "accessMode": "everyone",
+        "territoryEnabled": true,
+        "enemies": [],
+        "capturable": true,
+        "notifyColor": "#69ffec",
+        "captureTime": 15,
+        "rules": [],
+        "territoryOwner": "ballas",
+        "allies": [],
+        "notifyOnEnter": true
+      },
+      "visual": {
+        "particles": "None",
+        "timecycle": "None",
+        "soundVolume": 50,
+        "ambientSound": "None",
+        "particleIntensity": 50,
+        "postFx": "None",
+        "fogColor": "#ffffff",
+        "enterEffect": "None",
+        "fogDensity": 0
+      },
+      "npc": {
+        "aggression": "Neutral",
+        "corpseCleanup": 60,
+        "spawns": [],
+        "maxWantedLevel": 5,
+        "pedDensity": 100,
+        "policeDispatch": true,
+        "scenarioPeds": true,
+        "npcWeapons": true
+      },
+      "animals": {
+        "enabled": false,
+        "density": 50,
+        "flock": false,
+        "species": [],
+        "behavior": "Neutral",
+        "nightVariants": false
+      },
+      "economy": {
+        "tollEnabled": false,
+        "tollAmount": 100,
+        "harvestResource": "None",
+        "harvestRate": 1,
+        "rentEnabled": false,
+        "rentAmount": 500,
+        "robberyEnabled": false
+      },
+      "allow": {
+        "voice": true,
+        "bypassGroups": [],
+        "speedLimit": 80,
+        "speedLimitEnabled": false,
+        "inventory": true,
+        "weaponUse": true,
+        "itemUse": true,
+        "itemDrop": true,
+        "phone": true,
+        "vehicleUse": true,
+        "sprint": true,
+        "jump": true
+      },
+      "triggers": {
+        "webhook": "",
+        "enterMessage": "",
+        "onEnter": {
+          "type": "server",
+          "event": "aty_zones:gangTerritoryEntered"
+        },
+        "once": false,
+        "requiredItem": "",
+        "onInside": {
+          "event": "",
+          "type": "client",
+          "interval": 5
+        },
+        "onExit": {
+          "type": "client",
+          "event": ""
+        },
+        "exitMessage": "",
+        "requiredJob": "",
+        "cooldown": 0,
+        "chainZone": ""
+      },
+      "blip": {
+        "showArea": true,
+        "minimapHighlight": true,
+        "color": 2,
+        "enabled": true,
+        "label": "1",
+        "scale": 1,
+        "sprite": 1
+      },
+      "gameplay": {
+        "oxygenDrain": false,
+        "gravity": 1,
+        "staminaDrain": false,
+        "drunkEffect": false,
+        "dotType": "Radiation",
+        "healHps": 5,
+        "healEnabled": false,
+        "speedMultiplier": 1,
+        "dotEnabled": false,
+        "dotDps": 5,
+        "safeZone": false
+      },
+      "weather": {
+        "cycle": [],
+        "freezeTime": false,
+        "hour": 12,
+        "windDirection": 0,
+        "blendTime": 15,
+        "enabled": false,
+        "cycleEnabled": false,
+        "sync": "everyone",
+        "windSpeed": 0,
+        "type": "EXTRASUNNY",
+        "snowOnGround": false
+      },
+      "traffic": {
+        "maxSpeed": 0,
+        "density": 100,
+        "bypassGroups": [],
+        "drivingStyle": "Normal",
+        "blockedClasses": [],
+        "emptyRoads": false,
+        "parkedDensity": 100,
+        "emergencyServices": true
+      },
+      "pvp": {
+        "enabled": true,
+        "weaponPolicy": "all",
+        "bypassGroups": [],
+        "friendlyFire": true,
+        "headshots": true,
+        "damageMultiplier": 1.25,
+        "weapons": [],
+        "holsterOnEnter": false
+      }
+    },
+    "id": "zone_fsb2bb",
+    "priority": 1,
+    "active": true,
+    "createdAt": 1784226633248,
+    "description": "",
+    "zoneId": "aty_8x1bzq",
+    "category": "Gang Territory",
+    "minZ": -50,
+    "color": "#b07dff",
+    "preview": "none",
+    "maxZ": 200,
+    "visible": true,
+    "shape": {
+      "type": "polygon",
+      "points": [
+        {
+          "y": -1922.7398308265747,
+          "x": 204.225504604781
+        },
+        {
+          "y": -1874.5503742106544,
+          "x": 104.96189650189037
+        },
+        {
+          "y": -1715.7621647057365,
+          "x": -70.11722330163381
+        },
+        {
+          "y": -1787.651354083585,
+          "x": -129.5190675206863
+        },
+        {
+          "y": -2005.6888954933215,
+          "x": 137.0076282516426
+        }
+      ]
+    },
+    "label": "Balla's"
+  },
+  {
+    "settings": {
+      "access": {
+        "to": "23:59",
+        "password": "",
+        "keycardItem": "",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "capacity": 0,
+        "keycardEnabled": false,
+        "from": "00:00",
+        "scheduleEnabled": false,
+        "eventOnly": false
+      },
+      "groups": {
+        "incomePerHour": 0,
+        "groups": [],
+        "accessMode": "everyone",
+        "territoryEnabled": false,
+        "enemies": [],
+        "capturable": false,
+        "notifyColor": "#69ffec",
+        "captureTime": 10,
+        "rules": [],
+        "territoryOwner": "",
+        "allies": [],
+        "notifyOnEnter": false
+      },
+      "visual": {
+        "particles": "None",
+        "timecycle": "None",
+        "soundVolume": 50,
+        "ambientSound": "None",
+        "particleIntensity": 50,
+        "postFx": "None",
+        "fogColor": "#ffffff",
+        "enterEffect": "None",
+        "fogDensity": 0
+      },
+      "npc": {
+        "aggression": "Neutral",
+        "corpseCleanup": 60,
+        "spawns": [],
+        "maxWantedLevel": 5,
+        "pedDensity": 100,
+        "policeDispatch": true,
+        "scenarioPeds": true,
+        "npcWeapons": true
+      },
+      "animals": {
+        "enabled": false,
+        "density": 50,
+        "flock": false,
+        "species": [],
+        "behavior": "Neutral",
+        "nightVariants": false
+      },
+      "economy": {
+        "tollEnabled": false,
+        "tollAmount": 100,
+        "harvestResource": "None",
+        "harvestRate": 1,
+        "rentEnabled": false,
+        "rentAmount": 500,
+        "robberyEnabled": false
+      },
+      "allow": {
+        "voice": false,
+        "bypassGroups": [],
+        "speedLimit": 80,
+        "speedLimitEnabled": false,
+        "inventory": true,
+        "weaponUse": false,
+        "itemUse": true,
+        "itemDrop": true,
+        "phone": true,
+        "vehicleUse": true,
+        "sprint": true,
+        "jump": true
+      },
+      "triggers": {
+        "webhook": "",
+        "enterMessage": "",
+        "onEnter": {
+          "type": "client",
+          "event": "aty_zones:clubEntered"
+        },
+        "once": false,
+        "requiredItem": "",
+        "onInside": {
+          "event": "",
+          "type": "client",
+          "interval": 5
+        },
+        "onExit": {
+          "type": "client",
+          "event": "aty_zones:clubLeft"
+        },
+        "exitMessage": "",
+        "requiredJob": "",
+        "cooldown": 0,
+        "chainZone": ""
+      },
+      "blip": {
+        "showArea": true,
+        "minimapHighlight": true,
+        "color": 2,
+        "enabled": true,
+        "label": "1",
+        "scale": 1,
+        "sprite": 1
+      },
+      "gameplay": {
+        "oxygenDrain": false,
+        "gravity": 1,
+        "staminaDrain": false,
+        "drunkEffect": false,
+        "dotType": "Radiation",
+        "healHps": 5,
+        "healEnabled": false,
+        "speedMultiplier": 1,
+        "dotEnabled": false,
+        "dotDps": 5,
+        "safeZone": false
+      },
+      "weather": {
+        "cycle": [],
+        "freezeTime": false,
+        "hour": 12,
+        "windDirection": 0,
+        "blendTime": 15,
+        "enabled": false,
+        "cycleEnabled": false,
+        "sync": "everyone",
+        "windSpeed": 0,
+        "type": "EXTRASUNNY",
+        "snowOnGround": false
+      },
+      "traffic": {
+        "maxSpeed": 0,
+        "density": 100,
+        "bypassGroups": [],
+        "drivingStyle": "Normal",
+        "blockedClasses": [],
+        "emptyRoads": false,
+        "parkedDensity": 100,
+        "emergencyServices": true
+      },
+      "pvp": {
+        "enabled": false,
+        "weaponPolicy": "all",
+        "bypassGroups": [],
+        "friendlyFire": false,
+        "headshots": true,
+        "damageMultiplier": 1,
+        "weapons": [],
+        "holsterOnEnter": false
+      }
+    },
+    "id": "zone_4usfkw",
+    "priority": 1,
+    "active": true,
+    "createdAt": 1784226722365,
+    "description": "",
+    "zoneId": "aty_qgc0dn",
+    "category": "General",
+    "minZ": -50,
+    "color": "#ff7dd7",
+    "preview": "none",
+    "maxZ": 200,
+    "visible": true,
+    "shape": {
+      "type": "polygon",
+      "points": [
+        {
+          "y": -1269.502240410824,
+          "x": 145.68477013346828
+        },
+        {
+          "y": -1290.132718558572,
+          "x": 152.0128421095101
+        },
+        {
+          "y": -1317.3215792177978,
+          "x": 104.72440333801396
+        },
+        {
+          "y": -1282.1420978838523,
+          "x": 87.06452912782429
+        }
+      ]
+    },
+    "label": "Vanilla Unicorn"
+  },
+  {
+    "settings": {
+      "access": {
+        "to": "23:59",
+        "password": "",
+        "keycardItem": "",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "capacity": 0,
+        "keycardEnabled": false,
+        "eventOnly": false,
+        "scheduleEnabled": false,
+        "from": "00:00"
+      },
+      "groups": {
+        "incomePerHour": 0,
+        "notifyColor": "#69ffec",
+        "accessMode": "everyone",
+        "territoryEnabled": false,
+        "enemies": [],
+        "allies": [],
+        "notifyOnEnter": false,
+        "groups": [],
+        "rules": [],
+        "territoryOwner": "",
+        "captureTime": 10,
+        "capturable": false
+      },
+      "weather": {
+        "sync": "everyone",
+        "freezeTime": false,
+        "hour": 12,
+        "windDirection": 0,
+        "blendTime": 30,
+        "enabled": true,
+        "cycleEnabled": false,
+        "snowOnGround": false,
+        "windSpeed": 0,
+        "type": "RAIN",
+        "cycle": []
+      },
+      "npc": {
+        "aggression": "Neutral",
+        "corpseCleanup": 60,
+        "spawns": [],
+        "maxWantedLevel": 5,
+        "policeDispatch": true,
+        "pedDensity": 100,
+        "scenarioPeds": true,
+        "npcWeapons": true
+      },
+      "gameplay": {
+        "oxygenDrain": false,
+        "speedMultiplier": 0.9,
+        "staminaDrain": true,
+        "drunkEffect": false,
+        "dotType": "Radiation",
+        "healHps": 5,
+        "healEnabled": false,
+        "gravity": 1,
+        "dotEnabled": false,
+        "dotDps": 5,
+        "safeZone": false
+      },
+      "economy": {
+        "tollEnabled": false,
+        "harvestResource": "None",
+        "tollAmount": 100,
+        "harvestRate": 1,
+        "rentEnabled": false,
+        "rentAmount": 500,
+        "robberyEnabled": true
+      },
+      "allow": {
+        "voice": true,
+        "bypassGroups": [],
+        "speedLimit": 80,
+        "speedLimitEnabled": false,
+        "weaponUse": true,
+        "inventory": true,
+        "itemUse": true,
+        "itemDrop": true,
+        "phone": true,
+        "vehicleUse": true,
+        "sprint": true,
+        "jump": true
+      },
+      "blip": {
+        "color": 2,
+        "enabled": true,
+        "sprite": 1,
+        "scale": 1,
+        "label": "1",
+        "minimapHighlight": true,
+        "showArea": true
+      },
+      "animals": {
+        "enabled": true,
+        "density": 50,
+        "flock": false,
+        "species": [
+          "Deer",
+          "Boar",
+          "Coyote"
+        ],
+        "nightVariants": true,
+        "behavior": "Neutral"
+      },
+      "triggers": {
+        "onVehicleEnter": {
+          "type": "server",
+          "event": "aty_zones:getawayVehicle"
+        },
+        "webhook": "",
+        "onVehicleExit": {
+          "type": "client",
+          "event": ""
+        },
+        "onExit": {
+          "type": "client",
+          "event": ""
+        },
+        "onEnter": {
+          "type": "server",
+          "event": "aty_zones:storeEntered"
+        },
+        "enterMessage": "",
+        "once": false,
+        "requiredItem": "",
+        "onWeaponFire": {
+          "type": "server",
+          "event": "aty_zones:gunshotAlert"
+        },
+        "onDeath": {
+          "type": "server",
+          "event": ""
+        },
+        "exitMessage": "",
+        "onInside": {
+          "event": "",
+          "type": "client",
+          "interval": 5
+        },
+        "chainZone": "",
+        "cooldown": 0,
+        "requiredJob": ""
+      },
+      "visual": {
+        "particles": "None",
+        "timecycle": "None",
+        "soundVolume": 50,
+        "ambientSound": "None",
+        "particleIntensity": 50,
+        "postFx": "None",
+        "fogColor": "#ffffff",
+        "enterEffect": "None",
+        "fogDensity": 0
+      },
+      "traffic": {
+        "maxSpeed": 0,
+        "density": 100,
+        "emergencyServices": true,
+        "drivingStyle": "Normal",
+        "emptyRoads": false,
+        "blockedClasses": [],
+        "parkedDensity": 100,
+        "bypassGroups": []
+      },
+      "pvp": {
+        "holsterOnEnter": false,
+        "weaponPolicy": "all",
+        "enabled": false,
+        "friendlyFire": false,
+        "headshots": true,
+        "damageMultiplier": 1,
+        "weapons": [],
+        "bypassGroups": []
+      }
+    },
+    "category": "General",
+    "active": true,
+    "description": "",
+    "createdAt": 1784226871328,
+    "visible": true,
+    "zoneId": "aty_2lrba5",
+    "priority": 1,
+    "id": "zone_izzam3",
+    "color": "#ff9950",
+    "preview": "none",
+    "maxZ": 200,
+    "minZ": -50,
+    "shape": {
+      "type": "polygon",
+      "points": [
+        {
+          "y": 3704.33737134968,
+          "x": 187.2443315122816
+        },
+        {
+          "y": 2895.3864930758714,
+          "x": -287.9704222401413
+        },
+        {
+          "y": 2545.7890545022256,
+          "x": 282.6693938504953
+        },
+        {
+          "y": 2636.585365853659,
+          "x": 1303.7210185888546
+        },
+        {
+          "y": 2945.945922967984,
+          "x": 1900.5185753039104
+        },
+        {
+          "y": 2958.585780441013,
+          "x": 2406.9974575926763
+        },
+        {
+          "y": 3641.138083984539,
+          "x": 2875.9593856378297
+        },
+        {
+          "y": 4235.211385216868,
+          "x": 2938.487642710516
+        },
+        {
+          "y": 4367.929888683664,
+          "x": 2519.5483203235135
+        },
+        {
+          "y": 3976.094307019788,
+          "x": 2306.952246276376
+        },
+        {
+          "y": 3938.174734600704,
+          "x": 2113.114649351047
+        },
+        {
+          "y": 4064.573309330986,
+          "x": 1775.462061158535
+        },
+        {
+          "y": 3953.4361688244617,
+          "x": 1569.4197987364448
+        },
+        {
+          "y": 3811.776159870421,
+          "x": 1419.050995844218
+        },
+        {
+          "y": 3735.7029157897455,
+          "x": 893.8367478834322
+        },
+        {
+          "y": 3634.818155248025,
+          "x": 531.1497454120608
+        }
+      ]
+    },
+    "label": "Sandy Shores"
+  },
+  {
+    "settings": {
+      "access": {
+        "to": "23:59",
+        "password": "",
+        "keycardItem": "",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "capacity": 0,
+        "keycardEnabled": false,
+        "from": "00:00",
+        "scheduleEnabled": false,
+        "eventOnly": false
+      },
+      "groups": {
+        "incomePerHour": 0,
+        "groups": [],
+        "accessMode": "everyone",
+        "territoryEnabled": false,
+        "enemies": [],
+        "capturable": false,
+        "notifyColor": "#69ffec",
+        "captureTime": 10,
+        "rules": [],
+        "territoryOwner": "",
+        "allies": [],
+        "notifyOnEnter": false
+      },
+      "visual": {
+        "particles": "None",
+        "timecycle": "None",
+        "soundVolume": 50,
+        "ambientSound": "None",
+        "particleIntensity": 50,
+        "postFx": "None",
+        "fogColor": "#ffffff",
+        "enterEffect": "None",
+        "fogDensity": 0
+      },
+      "npc": {
+        "aggression": "Neutral",
+        "corpseCleanup": 60,
+        "spawns": [],
+        "maxWantedLevel": 5,
+        "pedDensity": 100,
+        "policeDispatch": true,
+        "scenarioPeds": true,
+        "npcWeapons": true
+      },
+      "animals": {
+        "enabled": false,
+        "density": 50,
+        "flock": false,
+        "species": [],
+        "behavior": "Neutral",
+        "nightVariants": false
+      },
+      "economy": {
+        "tollEnabled": false,
+        "tollAmount": 100,
+        "harvestResource": "None",
+        "harvestRate": 1,
+        "rentEnabled": false,
+        "rentAmount": 500,
+        "robberyEnabled": false
+      },
+      "allow": {
+        "voice": true,
+        "bypassGroups": [],
+        "speedLimit": 80,
+        "speedLimitEnabled": true,
+        "inventory": true,
+        "weaponUse": false,
+        "itemUse": true,
+        "itemDrop": true,
+        "phone": true,
+        "vehicleUse": true,
+        "sprint": true,
+        "jump": true
+      },
+      "triggers": {
+        "webhook": "",
+        "enterMessage": "",
+        "onEnter": {
+          "type": "client",
+          "event": "aty_zones:hospitalEntered"
+        },
+        "once": false,
+        "requiredItem": "",
+        "onInside": {
+          "event": "",
+          "type": "client",
+          "interval": 5
+        },
+        "onDeath": {
+          "type": "server",
+          "event": "aty_zones:zoneDeath"
+        },
+        "onExit": {
+          "type": "client",
+          "event": ""
+        },
+        "exitMessage": "",
+        "requiredJob": "",
+        "cooldown": 0,
+        "chainZone": ""
+      },
+      "blip": {
+        "showArea": true,
+        "minimapHighlight": true,
+        "color": 2,
+        "enabled": true,
+        "label": "1",
+        "scale": 1,
+        "sprite": 1
+      },
+      "gameplay": {
+        "oxygenDrain": false,
+        "gravity": 1,
+        "staminaDrain": false,
+        "drunkEffect": false,
+        "dotType": "Radiation",
+        "healHps": 5,
+        "healEnabled": true,
+        "speedMultiplier": 1,
+        "dotEnabled": false,
+        "dotDps": 5,
+        "safeZone": true
+      },
+      "weather": {
+        "cycle": [],
+        "freezeTime": false,
+        "hour": 12,
+        "windDirection": 0,
+        "blendTime": 15,
+        "enabled": false,
+        "cycleEnabled": false,
+        "sync": "everyone",
+        "windSpeed": 0,
+        "type": "EXTRASUNNY",
+        "snowOnGround": false
+      },
+      "traffic": {
+        "maxSpeed": 0,
+        "density": 100,
+        "bypassGroups": [],
+        "drivingStyle": "Normal",
+        "blockedClasses": [],
+        "emptyRoads": false,
+        "parkedDensity": 100,
+        "emergencyServices": true
+      },
+      "pvp": {
+        "enabled": false,
+        "weaponPolicy": "all",
+        "bypassGroups": [],
+        "friendlyFire": false,
+        "headshots": true,
+        "damageMultiplier": 1,
+        "weapons": [],
+        "holsterOnEnter": false
+      }
+    },
+    "id": "zone_gdtgxh",
+    "priority": 1,
+    "active": true,
+    "createdAt": 1784227044737,
+    "description": "",
+    "zoneId": "aty_5af9ef",
+    "category": "General",
+    "minZ": -50,
+    "color": "#ff7dd7",
+    "preview": "none",
+    "maxZ": 200,
+    "visible": true,
+    "shape": {
+      "type": "polygon",
+      "points": [
+        {
+          "y": -543.6159458646357,
+          "x": 267.1862106638901
+        },
+        {
+          "y": -553.8858300614714,
+          "x": 421.9436469187909
+        },
+        {
+          "y": -648.6847611091838,
+          "x": 364.88661233996385
+        },
+        {
+          "y": -611.5551797821633,
+          "x": 235.1404789141378
+        }
+      ]
+    },
+    "label": "Pillbox Hospital"
+  },
+  {
+    "settings": {
+      "access": {
+        "to": "23:59",
+        "password": "",
+        "keycardItem": "hazmat_suit",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "capacity": 0,
+        "keycardEnabled": true,
+        "from": "00:00",
+        "scheduleEnabled": false,
+        "eventOnly": false
+      },
+      "groups": {
+        "incomePerHour": 0,
+        "groups": [],
+        "allies": [],
+        "territoryEnabled": false,
+        "enemies": [],
+        "notifyColor": "#69ffec",
+        "notifyOnEnter": false,
+        "accessMode": "everyone",
+        "rules": [],
+        "territoryOwner": "",
+        "captureTime": 10,
+        "capturable": false
+      },
+      "visual": {
+        "particles": "Radiation Dust",
+        "timecycle": "REDMIST_blend",
+        "soundVolume": 70,
+        "ambientSound": "Radiation Hum",
+        "particleIntensity": 85,
+        "postFx": "ChopVision",
+        "fogColor": "#7dff8a",
+        "enterEffect": "Pulse",
+        "fogDensity": 75
+      },
+      "npc": {
+        "aggression": "Neutral",
+        "corpseCleanup": 60,
+        "spawns": [],
+        "maxWantedLevel": 5,
+        "pedDensity": 0,
+        "policeDispatch": false,
+        "scenarioPeds": false,
+        "npcWeapons": true
+      },
+      "gameplay": {
+        "oxygenDrain": true,
+        "gravity": 1,
+        "staminaDrain": true,
+        "drunkEffect": false,
+        "dotType": "Radiation",
+        "healHps": 5,
+        "healEnabled": false,
+        "speedMultiplier": 1,
+        "dotEnabled": true,
+        "dotDps": 6,
+        "safeZone": false
+      },
+      "economy": {
+        "tollEnabled": false,
+        "tollAmount": 100,
+        "rentEnabled": false,
+        "harvestRate": 1,
+        "harvestResource": "None",
+        "rentAmount": 500,
+        "robberyEnabled": false
+      },
+      "allow": {
+        "voice": true,
+        "weaponUse": true,
+        "speedLimit": 80,
+        "speedLimitEnabled": false,
+        "inventory": true,
+        "bypassGroups": [],
+        "itemUse": true,
+        "itemDrop": true,
+        "phone": true,
+        "vehicleUse": true,
+        "sprint": true,
+        "jump": true
+      },
+      "triggers": {
+        "webhook": "",
+        "chainZone": "",
+        "onEnter": {
+          "type": "client",
+          "event": ""
+        },
+        "once": false,
+        "requiredItem": "",
+        "onInside": {
+          "event": "aty_zones:radiationTick",
+          "type": "server",
+          "interval": 5
+        },
+        "onExit": {
+          "type": "client",
+          "event": ""
+        },
+        "exitMessage": "",
+        "requiredJob": "",
+        "cooldown": 0,
+        "enterMessage": "WARNING: Lethal radiation detected"
+      },
+      "blip": {
+        "minimapHighlight": true,
+        "sprite": 459,
+        "enabled": true,
+        "scale": 1.1,
+        "label": "Fallout Zone",
+        "showArea": true
+      },
+      "weather": {
+        "cycle": [],
+        "freezeTime": true,
+        "hour": 20,
+        "windDirection": 0,
+        "blendTime": 15,
+        "enabled": true,
+        "cycleEnabled": false,
+        "sync": "everyone",
+        "windSpeed": 5,
+        "type": "FOGGY",
+        "snowOnGround": false
+      },
+      "animals": {
+        "enabled": false,
+        "density": 50,
+        "flock": false,
+        "species": [],
+        "behavior": "Neutral",
+        "nightVariants": false
+      },
+      "traffic": {
+        "maxSpeed": 0,
+        "density": 0,
+        "emergencyServices": true,
+        "drivingStyle": "Normal",
+        "blockedClasses": [],
+        "emptyRoads": true,
+        "parkedDensity": 0,
+        "bypassGroups": []
+      },
+      "pvp": {
+        "enabled": false,
+        "holsterOnEnter": false,
+        "bypassGroups": [],
+        "friendlyFire": false,
+        "headshots": true,
+        "damageMultiplier": 1,
+        "weapons": [],
+        "weaponPolicy": "all"
+      }
+    },
+    "id": "zone_h66kys",
+    "priority": 9,
+    "active": true,
+    "createdAt": 1784236883819,
+    "visible": true,
+    "zoneId": "aty_retu58",
+    "minZ": -50,
+    "description": "Lethal radiation — REDMIST + geiger tick",
+    "color": "#7dff8a",
+    "preview": "walls",
+    "maxZ": 800,
+    "category": "Restricted",
+    "shape": {
+      "center": {
+        "y": 1560,
+        "x": 2735
+      },
+      "type": "circle",
+      "radius": 230
+    },
+    "label": "☢ Fallout Exclusion Zone"
+  },
+  {
+    "minZ": -50,
+    "settings": {
+      "access": {
+        "to": "23:59",
+        "password": "",
+        "keycardItem": "",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "capacity": 0,
+        "keycardEnabled": false,
+        "from": "00:00",
+        "scheduleEnabled": false,
+        "eventOnly": false
+      },
+      "groups": {
+        "incomePerHour": 0,
+        "groups": [],
+        "accessMode": "everyone",
+        "territoryEnabled": false,
+        "enemies": [],
+        "allies": [],
+        "notifyColor": "#69ffec",
+        "capturable": false,
+        "rules": [],
+        "territoryOwner": "",
+        "captureTime": 10,
+        "notifyOnEnter": false
+      },
+      "visual": {
+        "particles": "Snowfall",
+        "timecycle": "None",
+        "soundVolume": 50,
+        "ambientSound": "None",
+        "particleIntensity": 90,
+        "fogDensity": 45,
+        "fogColor": "#dfefff",
+        "enterEffect": "Fade",
+        "postFx": "None"
+      },
+      "gameplay": {
+        "oxygenDrain": false,
+        "gravity": 1,
+        "staminaDrain": true,
+        "drunkEffect": false,
+        "dotType": "Cold",
+        "healHps": 5,
+        "healEnabled": false,
+        "safeZone": false,
+        "dotEnabled": true,
+        "dotDps": 3,
+        "speedMultiplier": 0.9
+      },
+      "triggers": {
+        "webhook": "",
+        "enterMessage": "Extreme cold — keep moving to survive",
+        "onEnter": {
+          "type": "client",
+          "event": ""
+        },
+        "once": false,
+        "requiredItem": "",
+        "onInside": {
+          "event": "",
+          "type": "client",
+          "interval": 5
+        },
+        "onExit": {
+          "type": "client",
+          "event": ""
+        },
+        "requiredJob": "",
+        "exitMessage": "",
+        "cooldown": 0,
+        "chainZone": ""
+      },
+      "economy": {
+        "tollEnabled": false,
+        "tollAmount": 100,
+        "rentEnabled": false,
+        "harvestRate": 1,
+        "harvestResource": "None",
+        "rentAmount": 500,
+        "robberyEnabled": false
+      },
+      "allow": {
+        "voice": true,
+        "bypassGroups": [],
+        "speedLimit": 80,
+        "speedLimitEnabled": false,
+        "itemDrop": true,
+        "weaponUse": true,
+        "itemUse": true,
+        "inventory": true,
+        "phone": true,
+        "vehicleUse": true,
+        "sprint": true,
+        "jump": true
+      },
+      "animals": {
+        "enabled": true,
+        "density": 40,
+        "flock": false,
+        "species": [
+          "Deer",
+          "Boar",
+          "Coyote"
+        ],
+        "behavior": "Neutral",
+        "nightVariants": true
+      },
+      "blip": {
+        "minimapHighlight": true,
+        "enabled": true,
+        "showArea": true,
+        "scale": 1,
+        "label": "Chiliad Whiteout",
+        "sprite": 273
+      },
+      "npc": {
+        "aggression": "Neutral",
+        "corpseCleanup": 60,
+        "spawns": [],
+        "maxWantedLevel": 5,
+        "pedDensity": 100,
+        "policeDispatch": true,
+        "scenarioPeds": true,
+        "npcWeapons": true
+      },
+      "weather": {
+        "cycle": [],
+        "freezeTime": false,
+        "hour": 6,
+        "windDirection": 0,
+        "snowOnGround": true,
+        "enabled": true,
+        "cycleEnabled": false,
+        "sync": "everyone",
+        "windSpeed": 9,
+        "type": "BLIZZARD",
+        "blendTime": 20
+      },
+      "traffic": {
+        "maxSpeed": 0,
+        "density": 100,
+        "emergencyServices": true,
+        "drivingStyle": "Normal",
+        "blockedClasses": [],
+        "emptyRoads": false,
+        "parkedDensity": 100,
+        "bypassGroups": []
+      },
+      "pvp": {
+        "holsterOnEnter": false,
+        "weaponPolicy": "all",
+        "bypassGroups": [],
+        "friendlyFire": false,
+        "headshots": true,
+        "damageMultiplier": 1,
+        "weapons": [],
+        "enabled": false
+      }
+    },
+    "priority": 7,
+    "active": true,
+    "createdAt": 1784236883819,
+    "visible": true,
+    "zoneId": "aty_y9ipyy",
+    "description": "Blizzard + snow + cold DOT + wildlife",
+    "id": "zone_7ltu8y",
+    "color": "#5aa2ff",
+    "preview": "marker",
+    "maxZ": 800,
+    "category": "Environment",
+    "shape": {
+      "center": {
+        "y": 5260.058054793663,
+        "x": 756.4367222044305
+      },
+      "type": "circle",
+      "radius": 573.6347350058668
+    },
+    "label": "❄ Chiliad Whiteout"
+  },
+  {
+    "settings": {
+      "access": {
+        "to": "23:59",
+        "password": "",
+        "keycardItem": "",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "capacity": 0,
+        "keycardEnabled": false,
+        "eventOnly": false,
+        "scheduleEnabled": false,
+        "from": "00:00"
+      },
+      "groups": {
+        "incomePerHour": 0,
+        "notifyColor": "#69ffec",
+        "accessMode": "everyone",
+        "territoryEnabled": false,
+        "enemies": [],
+        "allies": [],
+        "notifyOnEnter": false,
+        "groups": [],
+        "rules": [],
+        "territoryOwner": "",
+        "captureTime": 10,
+        "capturable": false
+      },
+      "weather": {
+        "sync": "everyone",
+        "freezeTime": true,
+        "hour": 1,
+        "windDirection": 0,
+        "blendTime": 15,
+        "enabled": true,
+        "cycleEnabled": false,
+        "snowOnGround": false,
+        "windSpeed": 0,
+        "type": "THUNDER",
+        "cycle": []
+      },
+      "npc": {
+        "aggression": "Neutral",
+        "corpseCleanup": 60,
+        "spawns": [],
+        "maxWantedLevel": 5,
+        "policeDispatch": false,
+        "pedDensity": 0,
+        "scenarioPeds": false,
+        "npcWeapons": true
+      },
+      "gameplay": {
+        "oxygenDrain": false,
+        "speedMultiplier": 1,
+        "staminaDrain": false,
+        "drunkEffect": false,
+        "dotType": "Radiation",
+        "healHps": 5,
+        "healEnabled": false,
+        "gravity": 1,
+        "dotEnabled": false,
+        "dotDps": 5,
+        "safeZone": false
+      },
+      "economy": {
+        "tollEnabled": false,
+        "harvestResource": "None",
+        "tollAmount": 100,
+        "harvestRate": 1,
+        "rentEnabled": false,
+        "rentAmount": 500,
+        "robberyEnabled": false
+      },
+      "allow": {
+        "voice": true,
+        "bypassGroups": [],
+        "speedLimit": 80,
+        "speedLimitEnabled": false,
+        "weaponUse": true,
+        "inventory": true,
+        "itemUse": true,
+        "itemDrop": true,
+        "phone": true,
+        "vehicleUse": true,
+        "sprint": true,
+        "jump": true
+      },
+      "blip": {
+        "enabled": true,
+        "sprite": 84,
+        "scale": 1.2,
+        "label": "The Purge",
+        "minimapHighlight": true,
+        "showArea": true
+      },
+      "animals": {
+        "enabled": false,
+        "density": 50,
+        "flock": false,
+        "species": [],
+        "nightVariants": false,
+        "behavior": "Neutral"
+      },
+      "triggers": {
+        "onVehicleEnter": {
+          "type": "client",
+          "event": ""
+        },
+        "webhook": "",
+        "onVehicleExit": {
+          "type": "client",
+          "event": ""
+        },
+        "onExit": {
+          "type": "client",
+          "event": ""
+        },
+        "onEnter": {
+          "type": "client",
+          "event": ""
+        },
+        "enterMessage": "THE PURGE HAS BEGUN — all crime is legal",
+        "once": false,
+        "requiredItem": "",
+        "onWeaponFire": {
+          "type": "server",
+          "event": ""
+        },
+        "onDeath": {
+          "type": "server",
+          "event": "aty_zones:zoneDeath"
+        },
+        "exitMessage": "",
+        "onInside": {
+          "event": "",
+          "type": "client",
+          "interval": 5
+        },
+        "chainZone": "",
+        "cooldown": 0,
+        "requiredJob": ""
+      },
+      "visual": {
+        "particles": "Embers",
+        "timecycle": "None",
+        "soundVolume": 60,
+        "ambientSound": "City Drone",
+        "particleIntensity": 65,
+        "postFx": "None",
+        "fogColor": "#ff4e4e",
+        "enterEffect": "Flash",
+        "fogDensity": 35
+      },
+      "traffic": {
+        "maxSpeed": 0,
+        "density": 0,
+        "emergencyServices": true,
+        "drivingStyle": "Normal",
+        "emptyRoads": true,
+        "blockedClasses": [],
+        "parkedDensity": 0,
+        "bypassGroups": []
+      },
+      "pvp": {
+        "holsterOnEnter": false,
+        "weaponPolicy": "all",
+        "enabled": true,
+        "friendlyFire": true,
+        "headshots": true,
+        "damageMultiplier": 1.5,
+        "weapons": [],
+        "bypassGroups": []
+      }
+    },
+    "category": "PvP Arena",
+    "active": true,
+    "description": "Free-for-all PvP, 1.5x damage, no cops",
+    "createdAt": 1784236883819,
+    "visible": true,
+    "zoneId": "aty_kmiyfe",
+    "priority": 8,
+    "id": "zone_8xb6db",
+    "color": "#ff4e4e",
+    "preview": "walls",
+    "maxZ": 800,
+    "minZ": -50,
+    "shape": {
+      "w": 526.9308136891041,
+      "h": 372.0021353914019,
+      "x": -13.0342510214534,
+      "type": "box",
+      "y": -1738.488957883346
+    },
+    "label": "💀 The Purge Arena"
+  },
+  {
+    "settings": {
+      "access": {
+        "to": "23:59",
+        "password": "",
+        "keycardItem": "",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "capacity": 30,
+        "keycardEnabled": false,
+        "from": "00:00",
+        "scheduleEnabled": false,
+        "eventOnly": false
+      },
+      "groups": {
+        "incomePerHour": 0,
+        "groups": [],
+        "allies": [],
+        "territoryEnabled": false,
+        "enemies": [],
+        "notifyColor": "#69ffec",
+        "notifyOnEnter": false,
+        "accessMode": "everyone",
+        "rules": [],
+        "territoryOwner": "",
+        "captureTime": 10,
+        "capturable": false
+      },
+      "visual": {
+        "particles": "Fireflies",
+        "timecycle": "drug_flying_base",
+        "soundVolume": 80,
+        "ambientSound": "Club Music",
+        "particleIntensity": 75,
+        "postFx": "DrugsMichaelAliens",
+        "fogColor": "#b07dff",
+        "enterEffect": "Flash",
+        "fogDensity": 20
+      },
+      "npc": {
+        "aggression": "Neutral",
+        "corpseCleanup": 60,
+        "spawns": [],
+        "maxWantedLevel": 5,
+        "pedDensity": 100,
+        "policeDispatch": true,
+        "scenarioPeds": true,
+        "npcWeapons": true
+      },
+      "gameplay": {
+        "oxygenDrain": false,
+        "gravity": 1,
+        "staminaDrain": false,
+        "drunkEffect": true,
+        "dotType": "Radiation",
+        "healHps": 5,
+        "healEnabled": false,
+        "speedMultiplier": 1,
+        "dotEnabled": false,
+        "dotDps": 5,
+        "safeZone": true
+      },
+      "economy": {
+        "tollEnabled": true,
+        "tollAmount": 250,
+        "rentEnabled": false,
+        "harvestRate": 1,
+        "harvestResource": "None",
+        "rentAmount": 500,
+        "robberyEnabled": false
+      },
+      "allow": {
+        "voice": true,
+        "weaponUse": false,
+        "speedLimit": 80,
+        "speedLimitEnabled": false,
+        "inventory": true,
+        "bypassGroups": [],
+        "itemUse": true,
+        "itemDrop": true,
+        "phone": true,
+        "vehicleUse": true,
+        "sprint": true,
+        "jump": true
+      },
+      "triggers": {
+        "webhook": "",
+        "chainZone": "",
+        "onEnter": {
+          "type": "client",
+          "event": "aty_zones:clubEntered"
+        },
+        "once": false,
+        "requiredItem": "",
+        "onInside": {
+          "event": "",
+          "type": "client",
+          "interval": 5
+        },
+        "onExit": {
+          "type": "client",
+          "event": "aty_zones:clubLeft"
+        },
+        "exitMessage": "",
+        "requiredJob": "",
+        "cooldown": 0,
+        "enterMessage": "Welcome to Afterlife"
+      },
+      "blip": {
+        "minimapHighlight": true,
+        "sprite": 614,
+        "enabled": true,
+        "scale": 1,
+        "label": "Afterlife Club",
+        "showArea": true
+      },
+      "weather": {
+        "cycle": [],
+        "freezeTime": false,
+        "hour": 12,
+        "windDirection": 0,
+        "blendTime": 15,
+        "enabled": false,
+        "cycleEnabled": false,
+        "sync": "everyone",
+        "windSpeed": 0,
+        "type": "EXTRASUNNY",
+        "snowOnGround": false
+      },
+      "animals": {
+        "enabled": false,
+        "density": 50,
+        "flock": false,
+        "species": [],
+        "behavior": "Neutral",
+        "nightVariants": false
+      },
+      "traffic": {
+        "maxSpeed": 0,
+        "density": 100,
+        "emergencyServices": true,
+        "drivingStyle": "Normal",
+        "blockedClasses": [],
+        "emptyRoads": false,
+        "parkedDensity": 100,
+        "bypassGroups": []
+      },
+      "pvp": {
+        "enabled": false,
+        "holsterOnEnter": true,
+        "bypassGroups": [],
+        "friendlyFire": false,
+        "headshots": true,
+        "damageMultiplier": 1,
+        "weapons": [],
+        "weaponPolicy": "all"
+      }
+    },
+    "id": "zone_3dmkfl",
+    "priority": 6,
+    "active": true,
+    "createdAt": 1784236883819,
+    "visible": true,
+    "zoneId": "aty_ufm1f9",
+    "minZ": -50,
+    "description": "Drug FX, fireflies, club music, cover charge",
+    "color": "#b07dff",
+    "preview": "none",
+    "maxZ": 800,
+    "category": "Event Area",
+    "shape": {
+      "w": 70,
+      "x": -1405,
+      "h": 60,
+      "y": -605,
+      "type": "box"
+    },
+    "label": "🎶 Afterlife Club"
+  },
+  {
+    "minZ": -50,
+    "settings": {
+      "access": {
+        "to": "23:59",
+        "password": "",
+        "keycardItem": "",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "capacity": 0,
+        "keycardEnabled": false,
+        "from": "00:00",
+        "scheduleEnabled": false,
+        "eventOnly": false
+      },
+      "groups": {
+        "incomePerHour": 0,
+        "groups": [],
+        "accessMode": "everyone",
+        "territoryEnabled": false,
+        "enemies": [],
+        "allies": [],
+        "notifyColor": "#69ffec",
+        "capturable": false,
+        "rules": [],
+        "territoryOwner": "",
+        "captureTime": 10,
+        "notifyOnEnter": false
+      },
+      "visual": {
+        "particles": "Smoke",
+        "timecycle": "None",
+        "soundVolume": 55,
+        "ambientSound": "Forest Ambience",
+        "particleIntensity": 85,
+        "fogDensity": 60,
+        "fogColor": "#ff6a3d",
+        "enterEffect": "Pulse",
+        "postFx": "None"
+      },
+      "gameplay": {
+        "oxygenDrain": true,
+        "gravity": 1,
+        "staminaDrain": true,
+        "drunkEffect": false,
+        "dotType": "Fire",
+        "healHps": 5,
+        "healEnabled": false,
+        "safeZone": false,
+        "dotEnabled": true,
+        "dotDps": 8,
+        "speedMultiplier": 1
+      },
+      "triggers": {
+        "webhook": "",
+        "enterMessage": "WILDFIRE — evacuate immediately",
+        "onEnter": {
+          "type": "client",
+          "event": ""
+        },
+        "once": false,
+        "requiredItem": "",
+        "onInside": {
+          "event": "",
+          "type": "client",
+          "interval": 5
+        },
+        "onExit": {
+          "type": "client",
+          "event": ""
+        },
+        "requiredJob": "",
+        "exitMessage": "",
+        "cooldown": 0,
+        "chainZone": ""
+      },
+      "economy": {
+        "tollEnabled": false,
+        "tollAmount": 100,
+        "rentEnabled": false,
+        "harvestRate": 1,
+        "harvestResource": "None",
+        "rentAmount": 500,
+        "robberyEnabled": false
+      },
+      "allow": {
+        "voice": true,
+        "bypassGroups": [],
+        "speedLimit": 80,
+        "speedLimitEnabled": false,
+        "itemDrop": true,
+        "weaponUse": true,
+        "itemUse": true,
+        "inventory": true,
+        "phone": true,
+        "vehicleUse": true,
+        "sprint": true,
+        "jump": true
+      },
+      "animals": {
+        "enabled": false,
+        "density": 50,
+        "flock": false,
+        "species": [],
+        "behavior": "Neutral",
+        "nightVariants": false
+      },
+      "blip": {
+        "minimapHighlight": true,
+        "enabled": true,
+        "showArea": true,
+        "scale": 1.1,
+        "label": "Wildfire",
+        "sprite": 436
+      },
+      "npc": {
+        "aggression": "Neutral",
+        "corpseCleanup": 60,
+        "spawns": [],
+        "maxWantedLevel": 5,
+        "pedDensity": 100,
+        "policeDispatch": true,
+        "scenarioPeds": true,
+        "npcWeapons": true
+      },
+      "weather": {
+        "cycle": [],
+        "freezeTime": false,
+        "hour": 14,
+        "windDirection": 0,
+        "snowOnGround": false,
+        "enabled": true,
+        "cycleEnabled": false,
+        "sync": "everyone",
+        "windSpeed": 6,
+        "type": "SMOG",
+        "blendTime": 15
+      },
+      "traffic": {
+        "maxSpeed": 0,
+        "density": 0,
+        "emergencyServices": true,
+        "drivingStyle": "Normal",
+        "blockedClasses": [],
+        "emptyRoads": true,
+        "parkedDensity": 0,
+        "bypassGroups": []
+      },
+      "pvp": {
+        "holsterOnEnter": false,
+        "weaponPolicy": "all",
+        "bypassGroups": [],
+        "friendlyFire": false,
+        "headshots": true,
+        "damageMultiplier": 1,
+        "weapons": [],
+        "enabled": false
+      }
+    },
+    "priority": 7,
+    "active": true,
+    "createdAt": 1784236883819,
+    "visible": true,
+    "zoneId": "aty_yedkh9",
+    "description": "Fire DOT, smoke, smog — evacuate",
+    "id": "zone_cq4r6k",
+    "color": "#ff9950",
+    "preview": "walls",
+    "maxZ": 800,
+    "category": "Environment",
+    "shape": {
+      "type": "polygon",
+      "points": [
+        {
+          "y": 2495.7463678733734,
+          "x": -461.55715400782174
+        },
+        {
+          "y": 2615.7463678733734,
+          "x": -141.55715400782174
+        },
+        {
+          "y": 2395.7463678733734,
+          "x": 38.44284599217826
+        },
+        {
+          "y": 2155.7463678733734,
+          "x": -121.55715400782174
+        },
+        {
+          "y": 2175.7463678733734,
+          "x": -461.55715400782174
+        }
+      ]
+    },
+    "label": "🔥 Wildfire Inferno"
+  },
+  {
+    "settings": {
+      "access": {
+        "to": "23:59",
+        "password": "",
+        "keycardItem": "",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "capacity": 0,
+        "keycardEnabled": false,
+        "from": "00:00",
+        "scheduleEnabled": false,
+        "eventOnly": false
+      },
+      "groups": {
+        "incomePerHour": 0,
+        "groups": [],
+        "allies": [],
+        "territoryEnabled": false,
+        "enemies": [],
+        "notifyColor": "#69ffec",
+        "notifyOnEnter": false,
+        "accessMode": "everyone",
+        "rules": [],
+        "territoryOwner": "",
+        "captureTime": 10,
+        "capturable": false
+      },
+      "visual": {
+        "particles": "None",
+        "timecycle": "None",
+        "soundVolume": 60,
+        "ambientSound": "Ocean Waves",
+        "particleIntensity": 50,
+        "postFx": "None",
+        "fogColor": "#ffffff",
+        "enterEffect": "Fade",
+        "fogDensity": 0
+      },
+      "npc": {
+        "aggression": "Neutral",
+        "corpseCleanup": 60,
+        "spawns": [],
+        "maxWantedLevel": 5,
+        "pedDensity": 100,
+        "policeDispatch": true,
+        "scenarioPeds": true,
+        "npcWeapons": true
+      },
+      "gameplay": {
+        "oxygenDrain": false,
+        "gravity": 1,
+        "staminaDrain": false,
+        "drunkEffect": false,
+        "dotType": "Radiation",
+        "healHps": 4,
+        "healEnabled": true,
+        "speedMultiplier": 1,
+        "dotEnabled": false,
+        "dotDps": 5,
+        "safeZone": true
+      },
+      "economy": {
+        "tollEnabled": false,
+        "tollAmount": 100,
+        "rentEnabled": false,
+        "harvestRate": 2,
+        "harvestResource": "Fish",
+        "rentAmount": 500,
+        "robberyEnabled": false
+      },
+      "allow": {
+        "voice": true,
+        "weaponUse": false,
+        "speedLimit": 80,
+        "speedLimitEnabled": false,
+        "inventory": true,
+        "bypassGroups": [],
+        "itemUse": true,
+        "itemDrop": true,
+        "phone": true,
+        "vehicleUse": true,
+        "sprint": true,
+        "jump": true
+      },
+      "triggers": {
+        "webhook": "",
+        "chainZone": "",
+        "onEnter": {
+          "type": "client",
+          "event": ""
+        },
+        "once": false,
+        "requiredItem": "",
+        "onInside": {
+          "event": "",
+          "type": "client",
+          "interval": 5
+        },
+        "onExit": {
+          "type": "client",
+          "event": ""
+        },
+        "exitMessage": "",
+        "requiredJob": "",
+        "cooldown": 0,
+        "enterMessage": "Welcome to Paradise"
+      },
+      "blip": {
+        "minimapHighlight": true,
+        "sprite": 356,
+        "enabled": true,
+        "scale": 1,
+        "label": "Paradise Lagoon",
+        "showArea": true
+      },
+      "weather": {
+        "cycle": [],
+        "freezeTime": true,
+        "hour": 15,
+        "windDirection": 0,
+        "blendTime": 15,
+        "enabled": true,
+        "cycleEnabled": false,
+        "sync": "everyone",
+        "windSpeed": 0,
+        "type": "EXTRASUNNY",
+        "snowOnGround": false
+      },
+      "animals": {
+        "enabled": true,
+        "density": 30,
+        "flock": false,
+        "species": [
+          "Dolphin",
+          "Seagull"
+        ],
+        "behavior": "Friendly",
+        "nightVariants": false
+      },
+      "traffic": {
+        "maxSpeed": 0,
+        "density": 100,
+        "emergencyServices": true,
+        "drivingStyle": "Normal",
+        "blockedClasses": [],
+        "emptyRoads": false,
+        "parkedDensity": 100,
+        "bypassGroups": []
+      },
+      "pvp": {
+        "enabled": false,
+        "holsterOnEnter": true,
+        "bypassGroups": [],
+        "friendlyFire": false,
+        "headshots": true,
+        "damageMultiplier": 1,
+        "weapons": [],
+        "weaponPolicy": "all"
+      }
+    },
+    "id": "zone_bwngfe",
+    "priority": 4,
+    "active": true,
+    "createdAt": 1784236883819,
+    "visible": true,
+    "zoneId": "aty_lmb186",
+    "minZ": -50,
+    "description": "Safe beach, heal, dolphins, fishing spot",
+    "color": "#69ffec",
+    "preview": "marker",
+    "maxZ": 800,
+    "category": "Safe Zone",
+    "shape": {
+      "center": {
+        "y": -5120,
+        "x": 5050
+      },
+      "type": "circle",
+      "radius": 160
+    },
+    "label": "🏝 Paradise Lagoon"
+  }
+]

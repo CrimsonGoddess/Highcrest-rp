@@ -1,0 +1,443 @@
+/* ───────────────────────────────────────────────────────────────────────────
+   aty_lib — notification layer
+   Theme: aty_billing v3 (aty_billing/web/src/styles/theme.css + ToastStack.vue).
+   Tokens and the toast recipe are copied 1:1 from there; change them in both
+   places or the aty_* line stops looking like one product.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* Gilroy as WOFF with TrueType hinting stripped (same files as aty_billing): the
+   original hints merge the i-dot into the stem at ~13px. */
+@font-face {
+  font-family: 'Gilroy';
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/gilroy-medium.woff') format('woff');
+}
+@font-face {
+  font-family: 'Gilroy';
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/gilroy-semibold.woff') format('woff');
+}
+@font-face {
+  font-family: 'Gilroy';
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/gilroy-bold.woff') format('woff');
+}
+
+:root {
+  --font: 'Gilroy', system-ui, sans-serif;
+
+  --card: #141519;
+  --card-3: #212228;
+  --line-2: #2b2c33;
+
+  --t1: #f3f3f5;
+  --t2: #a6a7af;
+  --t3: #767781;
+
+  /* Config.Notify.Accent overrides --accent / --accent-rgb at runtime */
+  --accent: #16f7ef;
+  --accent-rgb: 22, 247, 239;
+  --purple: #9b6bff;
+  --green: #4cd38a;
+  --amber: #f2a93b;
+  --red: #f06363;
+  --blue: #7aa2ff;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-pop: cubic-bezier(0.34, 1.25, 0.5, 1);
+
+  /* min(w/1920, h/1080), same stage rule as aty_billing; set from notify.js */
+  --s: 1;
+  /* no `color-scheme: dark`: in FiveM's CEF it paints the page opaque #121212 */
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+}
+body {
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--t1);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+/* ── layer ── */
+#aty-notify,
+#aty-notify *,
+#aty-notify *::before,
+#aty-notify *::after {
+  box-sizing: border-box;
+}
+#aty-notify {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+#aty-notify.is-hidden {
+  opacity: 0;
+}
+
+/* One stack per position. 350px wide like aty_billing, scaled with the screen. */
+.an-stack {
+  --edge: calc(36px * var(--s));
+  --fx: 26px;
+  --fy: 0px;
+  --lx: 14px;
+  --ly: 0px;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  transform: scale(var(--s));
+}
+.an-stack[data-pos='top-right'] {
+  top: var(--edge);
+  right: var(--edge);
+  transform-origin: top right;
+}
+.an-stack[data-pos='top-left'] {
+  top: var(--edge);
+  left: var(--edge);
+  transform-origin: top left;
+}
+.an-stack[data-pos='top-center'] {
+  top: var(--edge);
+  left: 50%;
+  transform: translateX(-50%) scale(var(--s));
+  transform-origin: top center;
+}
+.an-stack[data-pos='bottom-right'] {
+  bottom: var(--edge);
+  right: var(--edge);
+  flex-direction: column-reverse;
+  transform-origin: bottom right;
+}
+.an-stack[data-pos='bottom-left'] {
+  bottom: var(--edge);
+  left: var(--edge);
+  flex-direction: column-reverse;
+  transform-origin: bottom left;
+}
+.an-stack[data-pos='bottom-center'] {
+  bottom: var(--edge);
+  left: 50%;
+  flex-direction: column-reverse;
+  transform: translateX(-50%) scale(var(--s));
+  transform-origin: bottom center;
+}
+.an-stack[data-pos='center-right'] {
+  top: 50%;
+  right: var(--edge);
+  transform: translateY(-50%) scale(var(--s));
+  transform-origin: center right;
+}
+.an-stack[data-pos='center-left'] {
+  top: 50%;
+  left: var(--edge);
+  transform: translateY(-50%) scale(var(--s));
+  transform-origin: center left;
+}
+/* enter / leave direction: from the nearest screen edge */
+.an-stack[data-pos$='left'] {
+  --fx: -26px;
+  --lx: -14px;
+}
+.an-stack[data-pos='top-center'] {
+  --fx: 0px;
+  --fy: -18px;
+  --lx: 0px;
+  --ly: -10px;
+}
+.an-stack[data-pos='bottom-center'] {
+  --fx: 0px;
+  --fy: 18px;
+  --lx: 0px;
+  --ly: 10px;
+}
+
+/* Slot: carries the 10px rhythm and collapses its own height on the way out,
+   so the rest of the stack slides instead of jumping. */
+.an-slot {
+  padding: 5px 0;
+  transition:
+    height 0.22s var(--ease),
+    padding 0.22s var(--ease);
+}
+.an-slot.is-sizing {
+  overflow: hidden;
+}
+
+/* ── toast (aty_billing ToastStack) ── */
+.an-toast {
+  --c: var(--blue);
+  --ci: 122, 162, 255;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 350px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--line-2);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+  transition:
+    opacity 0.28s ease,
+    transform 0.36s var(--ease-pop);
+}
+.an-toast.is-enter {
+  opacity: 0;
+  transform: translate(var(--fx), var(--fy));
+}
+.an-toast.is-leave {
+  opacity: 0;
+  transform: translate(var(--lx), var(--ly));
+  transition:
+    opacity 0.16s ease,
+    transform 0.16s ease;
+}
+.an-toast.is-bump {
+  animation: an-bump 0.34s var(--ease-pop);
+}
+
+.an-toast.k-success {
+  --c: var(--green);
+  --ci: 76, 211, 138;
+}
+.an-toast.k-error {
+  --c: var(--red);
+  --ci: 240, 99, 99;
+}
+.an-toast.k-warning {
+  --c: var(--amber);
+  --ci: 242, 169, 59;
+}
+.an-toast.k-info {
+  --c: var(--blue);
+  --ci: 122, 162, 255;
+}
+.an-toast.k-accent {
+  --c: var(--accent);
+  --ci: var(--accent-rgb);
+}
+
+/* icon chip (aty_billing .chipi): tone strongest at the border, thinning to the middle */
+.an-chip {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  color: var(--c);
+  background: radial-gradient(
+    circle farthest-side at 50% 50%,
+    rgba(var(--ci), 0.12) 0%,
+    rgba(var(--ci), 0.16) 45%,
+    rgba(var(--ci), 0.3) 100%
+  );
+  box-shadow: inset 0 0 0 1px rgba(var(--ci), 0.24);
+  overflow: hidden;
+}
+.an-chip svg {
+  display: block;
+  width: 17px;
+  height: 17px;
+}
+.an-chip img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 3px;
+  object-fit: contain;
+  box-sizing: border-box;
+}
+
+.an-tx {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.an-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.an-title {
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.an-desc {
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--t3);
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.an-chip[hidden],
+.an-desc[hidden],
+.an-cnt[hidden],
+.an-prog[hidden] {
+  display: none;
+}
+
+/* repeat counter (aty_billing .cnt) */
+.an-cnt {
+  flex-shrink: 0;
+  display: inline-grid;
+  place-items: center;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--t2);
+  background: var(--card-3);
+}
+
+/* progress (aty_billing .prog), in the toast's own hue */
+.an-prog {
+  position: relative;
+  height: 6px;
+  margin-top: 5px;
+  border-radius: 3px;
+  background: var(--card-3);
+  overflow: hidden;
+}
+.an-prog > i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 3px;
+  background: linear-gradient(90deg, rgba(var(--ci), 0.55), var(--c));
+  box-shadow: 0 0 10px rgba(var(--ci), 0.5);
+  transition: width 0.5s var(--ease);
+}
+/* unknown length: a segment sweeping across */
+.an-prog.is-busy > i {
+  width: 38% !important;
+  animation: an-sweep 1.15s var(--ease) infinite;
+}
+
+/* draining timer line */
+.an-timer {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 100%;
+  background: var(--c);
+  transform-origin: left;
+  animation: an-drain linear forwards;
+}
+#aty-notify.is-paused .an-timer {
+  animation-play-state: paused;
+}
+
+/* inline colour codes (~r~ ~g~ ~b~ ~y~ ~o~ ~p~ ~c~ ~h~) */
+.an-tx .c-r {
+  color: var(--red);
+}
+.an-tx .c-g {
+  color: var(--green);
+}
+.an-tx .c-b {
+  color: var(--blue);
+}
+.an-tx .c-y {
+  color: var(--amber);
+}
+.an-tx .c-o {
+  color: #ff9d57;
+}
+.an-tx .c-p {
+  color: var(--purple);
+}
+.an-tx .c-q {
+  color: #ff7ac6;
+}
+.an-tx .c-c {
+  color: var(--t2);
+}
+.an-tx .c-m {
+  color: var(--t3);
+}
+.an-tx .c-w {
+  color: var(--t1);
+}
+.an-tx .is-b {
+  font-weight: 700;
+}
+
+@keyframes an-drain {
+  to {
+    transform: scaleX(0);
+  }
+}
+@keyframes an-bump {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.025);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes an-sweep {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(270%);
+  }
+}
+
+/* Reduced motion: switch transitions OFF instead of shortening them (aty_billing note:
+   a blanket transition-duration turns on transition-property: all everywhere). */
+@media (prefers-reduced-motion: reduce) {
+  #aty-notify *,
+  #aty-notify *::before,
+  #aty-notify *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* browser preview only (?demo): a backdrop so the cards can be judged */
+html.an-dev body {
+  background:
+    radial-gradient(60vw 50vh at 25% 15%, rgba(22, 247, 239, 0.08), transparent 60%),
+    linear-gradient(160deg, #2a2f36 0%, #171a1f 55%, #0d0f12 100%);
+}

@@ -22,6 +22,17 @@ local FILES = {
     '017_highcrest_vip.sql',
     '018_lsc_mech_rename.sql',
     '019_ef_shops_admin.sql',
+    -- aty packs (2026-11-21): tables use utf8mb4_unicode_ci like players.
+    '020_aty_business.sql',
+    '021_aty_busjobv2.sql',
+    '022_aty_dealershipv2.sql',
+    '023_aty_fingerprint.sql',
+    '024_aty_fishing.sql',
+    '025_aty_jobpack.sql',
+    '026_aty_mechanic.sql',
+    '027_aty_restaurant.sql',
+    '028_aty_weed.sql',
+    '029_velthir_tatto.sql',
 }
 
 local function statements(sql)

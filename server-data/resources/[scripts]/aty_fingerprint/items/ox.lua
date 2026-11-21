@@ -1,0 +1,1 @@
+['fingerprint_scanner'] = { label = 'Fingerprint Scanner', weight = 1200, stack = false, close = true, unique = true },
