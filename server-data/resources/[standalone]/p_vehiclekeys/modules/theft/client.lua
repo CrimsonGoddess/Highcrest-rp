@@ -253,7 +253,6 @@ RegisterNUICallback('hotwireResult', function(data, cb)
         if Theft.targetVehicle and DoesEntityExist(Theft.targetVehicle) then
             local netId = NetworkGetNetworkIdFromEntity(Theft.targetVehicle)
             Bridge.Notify.showNotify(locale('hotwire_success'), 'success')
-            require('modules.ignition.client').hotwired[Theft.targetVehicle] = true
             SetVehicleEngineOn(Theft.targetVehicle, true, false, true)
         end
     else

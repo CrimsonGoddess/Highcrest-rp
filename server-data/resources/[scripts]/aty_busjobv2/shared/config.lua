@@ -44,7 +44,7 @@ Config = {
     },
 
     VehicleKey = function(vehicle, plate)
-        -- Highcrest: keys go through p_vehiclekey (its qb-vehiclekeys shim).
+        -- Highcrest: keys go through p_vehiclekeys (its qb-vehiclekeys shim).
         TriggerEvent("qb-vehiclekeys:client:AddKeys", plate)
     end,
 

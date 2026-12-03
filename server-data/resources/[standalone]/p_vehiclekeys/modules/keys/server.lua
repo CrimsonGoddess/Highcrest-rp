@@ -35,6 +35,8 @@ end
 function Keys:createKey(playerId, plate, netId)
     plate = validateVehicle(playerId, plate, netId, 'createKey')
     if not plate then return end
+    -- idempotent: several scripts may hand out the same key (phone + SetOwner)
+    if Bridge.Inventory.getItemCount(playerId, 'car_key', { plate = plate }) > 0 then return end
 
     Bridge.Inventory.addItem(playerId, 'car_key', 1, { plate = plate })
 end

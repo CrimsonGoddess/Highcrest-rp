@@ -54,15 +54,6 @@ Config.Engine = {
     ignoreBikes = true,
 }
 
----@class Config.Ignition
----@field enabled: boolean Key must be put in the car's ignition slot to start it (instead of just being in your pockets)
--- While you're in a driver's seat, the Ignition slot (bottom right of your inventory) is that car's.
-Config.Ignition = {
-    enabled = true,
-    label = 'Ignition',
-    noKeyMessage = 'Put the key in the ignition',
-}
-
 ---@class Config.Theft
 ---@field enabled: boolean Whether to enable vehicle theft/lockpicking system.
 ---@field requiredItem: string The item required to lockpick vehicles.

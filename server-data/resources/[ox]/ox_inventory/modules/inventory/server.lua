@@ -1762,26 +1762,6 @@ local function openBag(playerInv, kind, slot)
 	return inv
 end
 
--- Ignition slot: a stash the vehicle keys resource assigns while you're driving
--- (its own swapItems hook checks the seat and that only the matching key goes in).
-exports('setIgnition', function(playerId, stashId)
-	local playerInv = Inventory(playerId)
-	if not playerInv then return end
-
-	local inv = stashId and Inventory(stashId)
-	playerInv.ignition = inv and inv.id or nil
-
-	TriggerClientEvent('ox_inventory:setIgnition', playerId, inv and {
-		id = inv.id,
-		label = inv.label,
-		type = 'ignition',
-		slots = inv.slots,
-		weight = inv.weight,
-		maxWeight = inv.maxWeight,
-		items = inv.items,
-	} or false)
-end)
-
 ---The inventory behind an open bag window, or false if the bag left its slot.
 local function getBag(playerInv, kind)
 	local bag = playerInv[BAG_KEYS[kind]]
@@ -1838,13 +1818,8 @@ lib.callback.register('ox_inventory:swapItems', function(source, data)
 	local fromBagWindow = BAG_KEYS[data.fromType] and playerInventory[BAG_KEYS[data.fromType]] and true or false
 	local toBagWindow = BAG_KEYS[data.toType] and playerInventory[BAG_KEYS[data.toType]] and true or false
 
-	local fromIgnition = data.fromType == 'ignition'
-	local toIgnition = data.toType == 'ignition'
 
-	if (fromIgnition or toIgnition) and not playerInventory.ignition then return false end
-	if fromIgnition and data.toType == 'newdrop' then return false end
-
-	if data.fromType ~= data.toType and data.toType ~= 'player' and data.fromType ~= 'player' and not fromBagWindow and not toBagWindow and not fromIgnition and not toIgnition then
+	if data.fromType ~= data.toType and data.toType ~= 'player' and data.fromType ~= 'player' and not fromBagWindow and not toBagWindow then
         Utils.LogExploit(source, 'swapItems', 'Triggered event with invalid data', true)
         return
     end
@@ -1854,7 +1829,6 @@ lib.callback.register('ox_inventory:swapItems', function(source, data)
 
 	local function resolve(invType, isBag)
 		if invType == 'player' then return playerInventory end
-		if invType == 'ignition' then return Inventory(playerInventory.ignition) or false end
 		if isBag then return getBag(playerInventory, invType) end
 
 		return Inventory(playerInventory.open)

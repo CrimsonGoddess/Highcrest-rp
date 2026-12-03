@@ -16,7 +16,7 @@ Config = {
       local vehicleId = NetworkGetEntityFromNetworkId(vehicleNetworkId)
       local vehiclePlate = GetVehicleNumberPlateText(vehicleId)
 
-      -- Highcrest: keys go through p_vehiclekey (its qb-vehiclekeys shim).
+      -- Highcrest: keys go through p_vehiclekeys (its qb-vehiclekeys shim).
       TriggerEvent("qb-vehiclekeys:client:AddKeys", vehiclePlate)
     end,
 

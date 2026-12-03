@@ -1,7 +1,6 @@
 require 'modules.utils.client'
 require 'modules.keys.client'
 require 'modules.locks.client'
-require 'modules.ignition.client'
 require 'modules.engine.client'
 require 'modules.theft.client'
 require 'modules.ui.client'

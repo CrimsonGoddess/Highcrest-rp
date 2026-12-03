@@ -2,7 +2,6 @@ local Engine = {}
 local Config = require 'config.shared'
 local Utils = require 'modules.utils.client'
 local Locks = require 'modules.locks.client'
-local Ignition = require 'modules.ignition.client'
 
 lib.onCache('ped', function(value)
     Engine:applyFlags()
@@ -75,16 +74,9 @@ function Engine:toggleEngine()
     local driverPed = GetPedInVehicleSeat(vehicle, -1)
     if driverPed ~= cache.ped then return end
 
-    if Ignition.enabled then
-        -- key must be in this car's ignition (or the car hotwired)
-        if not Ignition:hasKey(vehicle) then
-            return Bridge.Notify.showNotify(Config.Ignition.noKeyMessage or 'Put the key in the ignition', 'error')
-        end
-    else
-        local vehPlate = Utils:trim(GetVehicleNumberPlateText(vehicle))
-        local itemCount = Bridge.Inventory.getItemCount('car_key', {plate = vehPlate})
-        if itemCount < 1 then return end
-    end
+    local vehPlate = Utils:trim(GetVehicleNumberPlateText(vehicle))
+    local itemCount = Bridge.Inventory.getItemCount('car_key', {plate = vehPlate})
+    if itemCount < 1 then return end
 
     local engineOn = GetIsVehicleEngineRunning(vehicle)
     SetVehicleEngineOn(vehicle, not engineOn, false, true)

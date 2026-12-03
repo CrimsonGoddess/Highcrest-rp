@@ -151,6 +151,12 @@ local function hasKeyForEntity(vehicle)
     return hasKey(GetVehicleNumberPlateText(vehicle))
 end
 
+-- QBCore-standard event that most garage, job and shop scripts fire to hand the driver a key
+RegisterNetEvent('vehiclekeys:client:SetOwner', function(plate)
+    if type(plate) ~= 'string' then return end
+    TriggerServerEvent('p_vehiclekeys/createKey', Utils:trim(plate), nil)
+end)
+
 if shouldShim('qb-vehiclekeys') then
     registerExport('qb-vehiclekeys', 'HasKeys', function(plate)
         return hasKey(plate)
